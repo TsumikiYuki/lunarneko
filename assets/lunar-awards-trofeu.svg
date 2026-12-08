@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe7b8"/>
+      <stop offset=".45" stop-color="#ffb3e1"/>
+      <stop offset="1" stop-color="#b57cff"/>
+    </linearGradient>
+    <linearGradient id="d" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a1446"/>
+      <stop offset="1" stop-color="#1a0824"/>
+    </linearGradient>
+  </defs>
+  <!-- alças -->
+  <path d="M52 52 H26 C22 92 40 112 66 116" fill="none" stroke="url(#g)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M148 52 H174 C178 92 160 112 134 116" fill="none" stroke="url(#g)" stroke-width="10" stroke-linecap="round"/>
+  <!-- taça -->
+  <path d="M46 34 H154 V64 C154 104 130 130 100 134 C70 130 46 104 46 64 Z" fill="url(#g)"/>
+  <!-- orelhinhas de gato -->
+  <path d="M60 34 L70 14 L82 34 Z M118 34 L130 14 L140 34 Z" fill="url(#g)"/>
+  <!-- lua crescente -->
+  <circle cx="100" cy="80" r="26" fill="url(#d)"/>
+  <circle cx="110" cy="72" r="22" fill="url(#g)"/>
+  <!-- estrela -->
+  <path d="M78 66 l3 7 7 1 -5 5 1.5 7 -6.5 -3.5 -6.5 3.5 1.5 -7 -5 -5 7 -1 Z" fill="#fff4dc"/>
+  <!-- haste e base -->
+  <rect x="90" y="132" width="20" height="30" rx="4" fill="url(#g)"/>
+  <path d="M64 162 H136 L144 186 H56 Z" fill="url(#g)"/>
+  <rect x="48" y="186" width="104" height="18" rx="6" fill="url(#g)"/>
+  <!-- brilhos -->
+  <path d="M30 18 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2 Z M172 124 l1.6 4.4 4.4 1.6 -4.4 1.6 -1.6 4.4 -1.6 -4.4 -4.4 -1.6 4.4 -1.6 Z" fill="#ffe7b8"/>
+</svg>

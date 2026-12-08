@@ -549,3 +549,56 @@ code { font-family: ui-monospace, "Cascadia Code", Consolas, monospace; color: v
 .legal .legal-group { margin: 40px 0 0; font-family: "Cinzel", serif; font-size: 14px; letter-spacing: .2em; text-transform: uppercase; color: var(--pink); }
 .legal .legal-group:first-child { margin-top: 0; }
 .legal-group + section { border-top: 0; }
+
+/* trailers lado a lado */
+.trailers { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px; max-width: 1120px; margin: 0 auto; }
+.trailer-item { margin: 0; }
+.trailer-item .trailer { max-width: none; }
+.trailer-item figcaption { margin-top: 14px; text-align: center; color: var(--muted); font-size: 15px; }
+.trailer-num { display: inline-block; margin-right: 8px; padding: 3px 12px; border-radius: 999px; font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #2a0e33; background: var(--grad); }
+@media (max-width: 860px) { .trailers { grid-template-columns: 1fr; } }
+
+/* Lunar Awards */
+.awards-hero { position: relative; min-height: 92vh; display: grid; place-items: center; text-align: center; padding: 140px 20px 80px; overflow: hidden; isolation: isolate; }
+.awards-hero::before { content: ""; position: absolute; inset: -20%; z-index: -1; background: radial-gradient(circle at 50% 42%, rgba(255, 196, 120, .16), transparent 34%), radial-gradient(circle at 50% 45%, rgba(232, 120, 220, .22), transparent 55%); animation: awardsGlow 8s ease-in-out infinite; }
+.awards-rays { position: absolute; left: 50%; top: 44%; width: 1200px; height: 1200px; transform: translate(-50%, -50%); z-index: -1; background: repeating-conic-gradient(from 0deg, rgba(255, 214, 160, .07) 0deg 4deg, transparent 4deg 18deg); -webkit-mask-image: radial-gradient(circle, #000 0%, transparent 55%); mask-image: radial-gradient(circle, #000 0%, transparent 55%); animation: awardsSpin 90s linear infinite; }
+.awards-trophy { width: clamp(110px, 16vw, 160px); height: auto; margin: 0 auto 10px; filter: drop-shadow(0 0 30px rgba(255, 200, 130, .55)); animation: float 6s ease-in-out infinite; }
+.awards-edition { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 18px; padding: 6px 18px; border-radius: 999px; border: 1px solid rgba(255, 214, 160, .4); color: #ffdca8; background: rgba(255, 200, 130, .08); font-family: var(--font-serif); letter-spacing: .25em; font-size: 13px; text-transform: uppercase; }
+.awards-title { font-family: var(--font-title); font-size: clamp(46px, 9vw, 112px); line-height: 1.02; background: linear-gradient(120deg, #ffe2b0 0%, #ffb3e1 40%, #e9a3ff 70%, #b57cff 100%); -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 0 28px rgba(255, 143, 208, .35)); }
+.awards-lead { max-width: 600px; margin: 20px auto 0; font-size: clamp(17px, 2vw, 21px); color: var(--text); }
+.awards-hero .hero-actions { justify-content: center; margin-top: 34px; }
+@keyframes awardsGlow { 0%, 100% { opacity: .85; } 50% { opacity: 1; transform: scale(1.04); } }
+@keyframes awardsSpin { to { transform: translate(-50%, -50%) rotate(360deg); } }
+
+.awards-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.awards-step { position: relative; padding: 30px 26px; border-radius: var(--radius); background: var(--card); border: 1px solid var(--card-border); }
+.awards-step b { display: block; font-family: var(--font-title); font-size: 34px; line-height: 1; margin-bottom: 14px; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.awards-step h3 { font-size: 19px; margin-bottom: 8px; }
+.awards-step p { color: var(--muted); font-size: 15px; }
+@media (max-width: 860px) { .awards-steps { grid-template-columns: 1fr; } }
+
+.thanks { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px; align-items: start; }
+.thanks-card { position: relative; padding: 30px 28px 28px; border-radius: 24px; border: 1px solid var(--card-border); background: radial-gradient(ellipse at top left, rgba(232, 120, 220, .14), transparent 60%), var(--card); transition: transform .3s, box-shadow .3s, border-color .3s; }
+.thanks-card:hover { transform: translateY(-4px); border-color: rgba(255, 143, 208, .4); box-shadow: var(--glow); }
+.thanks-card::after { content: "”"; position: absolute; right: 22px; top: 2px; font-family: var(--font-title); font-size: 120px; line-height: 1; color: rgba(255, 143, 208, .14); pointer-events: none; }
+.thanks-head { display: flex; align-items: center; gap: 14px; margin-bottom: 20px; }
+.thanks-avatar { flex: none; width: 50px; height: 50px; border-radius: 50%; display: grid; place-items: center; font-family: var(--font-serif); font-weight: 600; font-size: 20px; color: #2a0e33; background: var(--grad); box-shadow: var(--glow); }
+.thanks-who { display: flex; flex-direction: column; gap: 2px; }
+.thanks-who strong { font-size: 17px; }
+.thanks-who span { color: var(--pink); font-size: 13px; font-weight: 600; }
+.thanks-via { margin-left: auto; padding: 4px 12px; border-radius: 999px; font-size: 12px; font-weight: 600; color: var(--lilac); border: 1px solid var(--card-border); background: rgba(217, 160, 255, .08); white-space: nowrap; }
+.chat { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.chat p { padding: 11px 16px; border-radius: 6px 18px 18px 18px; background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 179, 225, .16); font-size: 16px; }
+.chat p:first-child { border-radius: 18px 18px 18px 6px; }
+.letter { margin: 0; padding: 4px 0 0 18px; border-left: 2px solid var(--pink); font-size: 17px; font-style: italic; color: var(--text); }
+.thanks-foot { margin-top: 18px; color: var(--muted); font-size: 13px; }
+@media (max-width: 860px) { .thanks { grid-template-columns: 1fr; } }
+
+/* banner Lunar Awards no início */
+.awards-banner { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 28px; padding: clamp(26px, 4vw, 40px); border-radius: 26px; border: 1px solid rgba(255, 214, 160, .3); background: radial-gradient(ellipse at left, rgba(255, 200, 130, .16), transparent 55%), radial-gradient(ellipse at right, rgba(181, 124, 255, .16), transparent 55%), var(--card); transition: transform .3s, box-shadow .3s; }
+.awards-banner:hover { transform: translateY(-4px); box-shadow: 0 0 40px rgba(255, 200, 130, .25); }
+.awards-banner img { width: 84px; height: auto; filter: drop-shadow(0 0 18px rgba(255, 200, 130, .5)); }
+.awards-banner h2 { font-family: var(--font-title); font-size: clamp(26px, 3.6vw, 40px); background: linear-gradient(120deg, #ffe2b0, #ffb3e1 50%, #e9a3ff); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.awards-banner p:not(.eyebrow) { color: var(--muted); margin-top: 6px; }
+.awards-banner .eyebrow { margin-bottom: 6px; }
+@media (max-width: 760px) { .awards-banner { grid-template-columns: 1fr; text-align: center; } .awards-banner img { margin: 0 auto; } }
