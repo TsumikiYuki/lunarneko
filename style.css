@@ -544,3 +544,8 @@ code { font-family: ui-monospace, "Cascadia Code", Consolas, monospace; color: v
 @media (max-width: 960px) { .cast, .vn-features { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 620px) { .cast, .vn-features { grid-template-columns: 1fr; } }
 .pill-dev { color: var(--pink-soft); background: rgba(255, 143, 208, .12); border-color: rgba(255, 143, 208, .3); }
+.legal h3 { font-family: var(--font-body); font-size: 17px; font-weight: 600; color: var(--text); margin: 22px 0 8px; }
+.legal h2 + p + h3, .legal h2 + h3 { margin-top: 14px; }
+.legal .legal-group { margin: 40px 0 0; font-family: "Cinzel", serif; font-size: 14px; letter-spacing: .2em; text-transform: uppercase; color: var(--pink); }
+.legal .legal-group:first-child { margin-top: 0; }
+.legal-group + section { border-top: 0; }
