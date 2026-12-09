@@ -19,7 +19,7 @@ const PROJETOS = [
     nome: "As coisas que não dizemos",
     tipo: "jogo",
     status: "dev",
-    descricao: "Nosso maior projeto: uma visual novel psicológica em Governador Valadares, MG, sobre pessoas, escolhas e as coisas que escondemos.",
+    descricao: "Nosso maior projeto: uma visual novel psicológica para PC em Governador Valadares, MG, sobre um psicólogo recém-formado, suas pacientes e as coisas que escondemos.",
     tags: ["Visual Novel", "Drama", "Psicológico"],
     imagem: "assets/projetos/as-coisas-que-nao-dizemos/rio_doce.jpg",
     pagina: "projetos/as-coisas-que-nao-dizemos.html"
