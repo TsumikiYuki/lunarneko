@@ -19,7 +19,204 @@
   <meta name="twitter:description" content="Lunar Neko é um estúdio independente de jogos e software, feito com carinho sob o céu estrelado.">
   <meta name="twitter:image" content="https://lunarneko.com.br/assets/og-image.jpg">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Organization","name":"Lunar Neko","alternateName":"Lunar Neko Games","url":"https://lunarneko.com.br/","logo":"https://lunarneko.com.br/assets/logo-completo.png","description":"Estúdio independente brasileiro de jogos e software.","sameAs":["https://x.com/lunarnekobr","https://discord.gg/G4x75J5","https://www.youtube.com/@Lunarnekogames","https://www.instagram.com/lunarnekobr/"]}
+{
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://lunarneko.com.br/#tsumiki",
+        "name": "Tsumiki Yuki",
+        "alternateName": [
+          "Tsumiki",
+          "Tsumiki VTuber",
+          "TsumikiYuki"
+        ],
+        "url": "https://www.youtube.com/@TsumikiYuki",
+        "image": "https://lunarneko.com.br/assets/tsumiki.jpg",
+        "description": "Tsumiki Yuki é uma VTuber e youtuber brasileira, criadora da Lunar Neko e do Lunar Awards.",
+        "jobTitle": [
+          "VTuber",
+          "Youtuber",
+          "Desenvolvedora de jogos indie"
+        ],
+        "nationality": {
+          "@type": "Country",
+          "name": "Brasil"
+        },
+        "worksFor": {
+          "@id": "https://lunarneko.com.br/#lunarneko"
+        },
+        "sameAs": [
+          "https://www.youtube.com/@TsumikiYuki",
+          "https://www.youtube.com/@tsumikivtuber",
+          "https://www.youtube.com/@TsumikiMl",
+          "https://myanimelist.net/profile/TsumikiYuki"
+        ]
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://lunarneko.com.br/#lunarneko",
+        "name": "Lunar Neko",
+        "alternateName": [
+          "Lunar Neko Games",
+          "Lunar Neko Software",
+          "lunarnekobr"
+        ],
+        "url": "https://lunarneko.com.br/",
+        "logo": "https://lunarneko.com.br/assets/logo-simbolo.png",
+        "image": "https://lunarneko.com.br/assets/og-image.jpg",
+        "description": "Estúdio brasileiro independente de jogos e softwares.",
+        "founder": {
+          "@id": "https://lunarneko.com.br/#tsumiki"
+        },
+        "sameAs": [
+          "https://x.com/lunarnekobr",
+          "https://www.instagram.com/lunarnekobr/",
+          "https://www.youtube.com/@Lunarnekogames",
+          "https://discord.gg/G4x75J5"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://lunarneko.com.br/#website",
+        "name": "Lunar Neko",
+        "url": "https://lunarneko.com.br/",
+        "inLanguage": "pt-BR",
+        "publisher": {
+          "@id": "https://lunarneko.com.br/#lunarneko"
+        }
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://lunarneko.com.br/projetos/as-coisas-que-nao-dizemos.html#jogo",
+        "name": "As coisas que não dizemos",
+        "url": "https://lunarneko.com.br/projetos/as-coisas-que-nao-dizemos.html",
+        "image": "https://lunarneko.com.br/assets/projetos/as-coisas-que-nao-dizemos/abertura.jpg",
+        "description": "Visual novel psicológica de drama cotidiano ambientada em Governador Valadares (MG). Caio, um psicólogo recém-formado, abre seu primeiro consultório e conhece pacientes que escondem segredos.",
+        "genre": [
+          "Visual novel",
+          "Drama",
+          "Psicológico"
+        ],
+        "gamePlatform": "PC",
+        "operatingSystem": "Windows",
+        "applicationCategory": "Game",
+        "inLanguage": "pt-BR",
+        "creativeWorkStatus": "Em desenvolvimento",
+        "trailer": [
+          {
+            "@type": "VideoObject",
+            "name": "As coisas que não dizemos - Trailer",
+            "description": "Primeiro trailer da visual novel brasileira As coisas que não dizemos, da Lunar Neko.",
+            "embedUrl": "https://www.youtube.com/embed/NdwRu_sf5LM",
+            "contentUrl": "https://www.youtube.com/watch?v=NdwRu_sf5LM",
+            "url": "https://youtu.be/NdwRu_sf5LM",
+            "thumbnailUrl": "https://i.ytimg.com/vi/NdwRu_sf5LM/hqdefault.jpg",
+            "uploadDate": "2026-09-02T21:24:11-07:00"
+          },
+          {
+            "@type": "VideoObject",
+            "name": "Conheça Cecília: a primeira personagem namorável | As coisas que não dizemos",
+            "description": "Segundo trailer de As coisas que não dizemos, apresentando a personagem Cecília.",
+            "embedUrl": "https://www.youtube.com/embed/CMTM8tUD1dg",
+            "contentUrl": "https://www.youtube.com/watch?v=CMTM8tUD1dg",
+            "url": "https://youtu.be/CMTM8tUD1dg",
+            "thumbnailUrl": "https://i.ytimg.com/vi/CMTM8tUD1dg/hqdefault.jpg",
+            "uploadDate": "2026-11-26T13:24:21-08:00"
+          }
+        ],
+        "author": {
+          "@id": "https://lunarneko.com.br/#tsumiki"
+        },
+        "publisher": {
+          "@id": "https://lunarneko.com.br/#lunarneko"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://lunarneko.com.br/projetos/tsumiki-bot.html#bot",
+        "name": "Tsumiki Bot",
+        "alternateName": "Tsumiki",
+        "url": "https://lunarneko.com.br/projetos/tsumiki-bot.html",
+        "description": "Bot para Discord da Lunar Neko, usado por mais de 10 mil pessoas.",
+        "applicationCategory": "CommunicationApplication",
+        "applicationSubCategory": "Bot para Discord",
+        "operatingSystem": "Discord",
+        "inLanguage": "pt-BR",
+        "installUrl": "https://discord.com/oauth2/authorize?client_id=826428423219052584",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "BRL"
+        },
+        "sameAs": [
+          "https://top.gg/bot/826428423219052584"
+        ],
+        "author": {
+          "@id": "https://lunarneko.com.br/#tsumiki"
+        },
+        "publisher": {
+          "@id": "https://lunarneko.com.br/#lunarneko"
+        },
+        "subjectOf": [
+          {
+            "@type": "WebPage",
+            "name": "Política de privacidade do Tsumiki Bot",
+            "url": "https://lunarneko.com.br/projetos/tsumiki-bot-privacidade.html"
+          },
+          {
+            "@type": "WebPage",
+            "name": "Termos de uso do Tsumiki Bot",
+            "url": "https://lunarneko.com.br/projetos/tsumiki-bot-termos.html"
+          }
+        ]
+      },
+      {
+        "@type": "Event",
+        "@id": "https://lunarneko.com.br/lunar-awards.html#2026",
+        "name": "Game Lunar Awards 2026",
+        "alternateName": [
+          "Lunar Awards 2026",
+          "Lunar Game Awards"
+        ],
+        "url": "https://lunarneko.com.br/lunar-awards.html",
+        "description": "Premiação anual de criadores e jogos independentes, com votação aberta ao público.",
+        "image": "https://lunarneko.com.br/assets/og-image.jpg",
+        "startDate": "2026-12-01",
+        "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "location": {
+          "@type": "VirtualLocation",
+          "url": "https://lunarneko.com.br/lunar-awards.html"
+        },
+        "organizer": {
+          "@id": "https://lunarneko.com.br/#lunarneko"
+        },
+        "subjectOf": [
+          {
+            "@type": "VideoObject",
+            "name": "Game Lunar Awards 2026 indicados",
+            "description": "Os indicados do Game Lunar Awards 2026.",
+            "embedUrl": "https://www.youtube.com/embed/RvRmy-XtQW8",
+            "contentUrl": "https://www.youtube.com/watch?v=RvRmy-XtQW8",
+            "url": "https://youtu.be/RvRmy-XtQW8",
+            "thumbnailUrl": "https://i.ytimg.com/vi/RvRmy-XtQW8/hqdefault.jpg",
+            "uploadDate": "2026-11-18T05:14:48-08:00"
+          },
+          {
+            "@type": "VideoObject",
+            "name": "Quem levou o JOGO INDIE DO ANO? | Game Lunar Awards 2026",
+            "description": "O resultado do Game Lunar Awards 2026.",
+            "embedUrl": "https://www.youtube.com/embed/rXfvfdJBL34",
+            "contentUrl": "https://www.youtube.com/watch?v=rXfvfdJBL34",
+            "url": "https://youtu.be/rXfvfdJBL34",
+            "thumbnailUrl": "https://i.ytimg.com/vi/rXfvfdJBL34/hqdefault.jpg",
+            "uploadDate": "2026-12-01T10:45:58-08:00"
+          }
+        ]
+      }
+    ]
+  }
   </script>
   <meta name="theme-color" content="#07050c">
   <link rel="icon" href="assets/favicon.png" type="image/png">
