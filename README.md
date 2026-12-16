@@ -24,3 +24,17 @@ assets/           logo, favicon, imagem de prévia e imagens dos projetos
 ## Ver no computador
 
 É só abrir o `index.html` no navegador. Qualquer mudança enviada para a branch `main` é publicada automaticamente.
+
+## Idiomas (PT, EN, ES, JA, ZH)
+
+O português é a versão principal, na raiz. As pastas `en/`, `es/`, `ja/` e `zh/`
+são **geradas** — não edite nelas.
+
+1. Edite a página em português normalmente.
+2. Rode `python3 tools/i18n/build.py`.
+3. Se aparecerem trechos sem tradução, adicione-os em `i18n/<idioma>.txt`
+   (o ID de 8 letras aparece no aviso e em `i18n/pt.txt`) e rode de novo.
+   `python3 tools/i18n/build.py --check` confere se está tudo traduzido.
+
+O script também atualiza as tags hreflang, canonical/og:url e o `sitemap.xml`.
+Textos dos cards de projeto e da interface ficam em `script.js` (`traducoes` e `UI`).

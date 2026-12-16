@@ -12,11 +12,57 @@
    foco:   parte da imagem que aparece no card, ex. "center 70%" (opcional)
    reserva: imagem usada se a principal não carregar (opcional)
    pagina: página exclusiva do projeto, ex. "projetos/meu-jogo.html"
+   traducoes: nome/descricao/tags em outros idiomas (en, es, ja, zh).
+              O que faltar aparece em português.
    ---------------------------------------------------------- */
 const GJ = "https://m.gjcdn.net/game-screenshot/";
+
+/* ----------------------------------------------------------
+   IDIOMAS
+   O site principal é em português. As versões traduzidas ficam em
+   /en/, /es/, /ja/ e /zh/ e são geradas por tools/i18n/build.py.
+   LANG é o idioma da página atual; ROOT é a raiz do site (onde está este arquivo).
+   ---------------------------------------------------------- */
+const LANG = (document.documentElement.lang || "pt").slice(0, 2).toLowerCase();
+const ROOT = new URL(".", (document.currentScript && document.currentScript.src) || location.href).href;
+const LANG_NAMES = { pt: "Português", en: "English", es: "Español", ja: "日本語", zh: "中文" };
+const UI = {
+  pt: { status: { dev: "Em desenvolvimento", breve: "Em breve", lancado: "Lançado" }, tipo: { jogo: "Jogo", software: "Software" },
+        capa: "Capa de", conhecer: "Conhecer o projeto →", embreve: "Em breve ✦", proxima: "Próxima estrela",
+        proximaTexto: "Novos jogos e softwares estão a caminho. Fique de olho no nosso Discord!",
+        abrir: "Abrir menu", fechar: "Fechar menu", lbFechar: "Fechar", lbAnt: "Anterior", lbProx: "Próxima",
+        visitas: "visitas", idioma: "Idioma", sugestao: "Este site também está em português.", trocar: "Ver em português" },
+  en: { status: { dev: "In development", breve: "Coming soon", lancado: "Released" }, tipo: { jogo: "Game", software: "Software" },
+        capa: "Cover of", conhecer: "See the project →", embreve: "Coming soon ✦", proxima: "Next star",
+        proximaTexto: "New games and software are on the way. Keep an eye on our Discord!",
+        abrir: "Open menu", fechar: "Close menu", lbFechar: "Close", lbAnt: "Previous", lbProx: "Next",
+        visitas: "visits", idioma: "Language", sugestao: "This site is also available in English.", trocar: "View in English" },
+  es: { status: { dev: "En desarrollo", breve: "Próximamente", lancado: "Lanzado" }, tipo: { jogo: "Juego", software: "Software" },
+        capa: "Portada de", conhecer: "Conocer el proyecto →", embreve: "Próximamente ✦", proxima: "Próxima estrella",
+        proximaTexto: "Nuevos juegos y software están en camino. ¡No pierdas de vista nuestro Discord!",
+        abrir: "Abrir menú", fechar: "Cerrar menú", lbFechar: "Cerrar", lbAnt: "Anterior", lbProx: "Siguiente",
+        visitas: "visitas", idioma: "Idioma", sugestao: "Este sitio también está en español.", trocar: "Ver en español" },
+  ja: { status: { dev: "開発中", breve: "近日公開", lancado: "公開中" }, tipo: { jogo: "ゲーム", software: "ソフトウェア" },
+        capa: "カバー画像：", conhecer: "プロジェクトを見る →", embreve: "近日公開 ✦", proxima: "次の星",
+        proximaTexto: "新しいゲームやソフトウェアを準備中です。Discordをチェックしてね！",
+        abrir: "メニューを開く", fechar: "メニューを閉じる", lbFechar: "閉じる", lbAnt: "前へ", lbProx: "次へ",
+        visitas: "回の訪問", idioma: "言語", sugestao: "このサイトは日本語でもご覧いただけます。", trocar: "日本語で見る" },
+  zh: { status: { dev: "开发中", breve: "即将推出", lancado: "已发布" }, tipo: { jogo: "游戏", software: "软件" },
+        capa: "封面：", conhecer: "查看项目 →", embreve: "即将推出 ✦", proxima: "下一颗星",
+        proximaTexto: "新的游戏和软件正在路上。记得关注我们的 Discord！",
+        abrir: "打开菜单", fechar: "关闭菜单", lbFechar: "关闭", lbAnt: "上一张", lbProx: "下一张",
+        visitas: "次访问", idioma: "语言", sugestao: "本网站也有中文版。", trocar: "查看中文版" }
+};
+const T = UI[LANG] || UI.pt;
 const PROJETOS = [
   {
     nome: "As coisas que não dizemos",
+    traducoes: {
+      en: { nome: "The Things We Don't Say", descricao: "Our biggest project: a psychological visual novel for PC set in Governador Valadares, Brazil, about a newly graduated psychologist, his patients and the things we hide.", tags: ["Visual Novel", "Drama", "Psychological"] },
+      es: { nome: "Las cosas que no decimos", descricao: "Nuestro mayor proyecto: una novela visual psicológica para PC ambientada en Governador Valadares, Brasil, sobre un psicólogo recién graduado, sus pacientes y las cosas que escondemos.", tags: ["Novela visual", "Drama", "Psicológico"] },
+      ja: { nome: "言わないこと", descricao: "私たちの一番大きなプロジェクト。ブラジル・ガヴァナドール・ヴァラダレスを舞台に、新米心理士と患者たち、そして私たちが隠していることを描くPC向け心理ビジュアルノベル。", tags: ["ビジュアルノベル", "ドラマ", "心理"] },
+      zh: { nome: "我们不说的事", descricao: "我们最大的项目：一款以巴西瓦拉达里斯州长城为舞台的 PC 心理视觉小说，讲述一位刚毕业的心理咨询师、他的来访者，以及我们藏在心底的事。", tags: ["视觉小说", "剧情", "心理"] }
+    },
     tipo: "jogo",
     status: "dev",
     descricao: "Nosso maior projeto: uma visual novel psicológica para PC em Governador Valadares, MG, sobre um psicólogo recém-formado, suas pacientes e as coisas que escondemos.",
@@ -26,6 +72,12 @@ const PROJETOS = [
   },
   {
     nome: "Quando as cortinas se fecham",
+    traducoes: {
+      en: { descricao: "Mystery and paranormal investigation: an actress is murdered in the middle of a play, and it's up to you to find the killer. (Game in Portuguese)", tags: ["Mystery", "Puzzle", "Adventure"] },
+      es: { descricao: "Misterio e investigación paranormal: una actriz es asesinada en plena obra y te toca descubrir quién es el asesino. (Juego en portugués)", tags: ["Misterio", "Puzle", "Aventura"] },
+      ja: { descricao: "ミステリーと超常調査。舞台の最中に女優が殺され、犯人を突き止めるのはあなた。（ゲームはポルトガル語）", tags: ["ミステリー", "パズル", "アドベンチャー"] },
+      zh: { descricao: "悬疑与超自然调查：一位女演员在演出中途遇害，找出凶手的任务交给了你。（游戏为葡萄牙语）", tags: ["悬疑", "解谜", "冒险"] }
+    },
     tipo: "jogo",
     status: "lancado",
     descricao: "Mistério e investigação paranormal: uma atriz é assassinada no meio da peça e cabe a você descobrir quem é o assassino.",
@@ -36,6 +88,12 @@ const PROJETOS = [
   },
   {
     nome: "A cavaleira da távola redonda",
+    traducoes: {
+      en: { descricao: "Our very first game! A medieval RPG in which Saber sets out on a dangerous journey to prove she is worthy of the throne. (Game in Portuguese)", tags: ["RPG", "Action", "Adventure"] },
+      es: { descricao: "¡Nuestro primer juego! Un RPG medieval en el que Saber emprende un viaje peligroso para demostrar que es digna del trono. (Juego en portugués)", tags: ["RPG", "Acción", "Aventura"] },
+      ja: { descricao: "私たちの最初のゲーム！セイバーが王位にふさわしいことを証明するため、危険な旅に出る中世RPG。（ゲームはポルトガル語）", tags: ["RPG", "アクション", "アドベンチャー"] },
+      zh: { descricao: "我们的第一款游戏！一款中世纪 RPG，Saber 踏上危险的旅程，证明自己配得上王位。（游戏为葡萄牙语）", tags: ["RPG", "动作", "冒险"] }
+    },
     tipo: "jogo",
     status: "lancado",
     descricao: "Nosso primeiro jogo! Um RPG medieval em que Saber parte em uma jornada perigosa para provar que é digna do trono.",
@@ -46,6 +104,12 @@ const PROJETOS = [
   },
   {
     nome: "Tsumiki Bot",
+    traducoes: {
+      en: { descricao: "A Discord bot like no other: PvP duels, minigames, shipping, music, anime search and much more to liven up your server. (Bot in Portuguese)", tags: ["Discord bot", "Minigames", "Anime"] },
+      es: { descricao: "Un bot de Discord distinto a todo: duelos PvP, minijuegos, ship, música, búsqueda de animes y mucho más para animar tu servidor. (Bot en portugués)", tags: ["Bot de Discord", "Minijuegos", "Anime"] },
+      ja: { descricao: "ほかにはないDiscordボット。PvP対戦、ミニゲーム、相性占い、音楽、アニメ検索など、サーバーを盛り上げる機能がいっぱい。（ボットはポルトガル語）", tags: ["Discordボット", "ミニゲーム", "アニメ"] },
+      zh: { descricao: "与众不同的 Discord 机器人：PvP 对决、小游戏、CP 配对、音乐、动漫搜索等等，让你的服务器热闹起来。（机器人为葡萄牙语）", tags: ["Discord 机器人", "小游戏", "动漫"] }
+    },
     tipo: "software",
     status: "lancado",
     descricao: "Um bot de Discord diferente de tudo: duelos PvP, minijogos, ship, busca de animes do Mal Traduzido e muito mais para animar o seu servidor.",
@@ -56,8 +120,8 @@ const PROJETOS = [
   }
 ];
 
-const STATUS_LABEL = { dev: "Em desenvolvimento", breve: "Em breve", lancado: "Lançado" };
-const TIPO_LABEL = { jogo: "Jogo", software: "Software" };
+const STATUS_LABEL = T.status;
+const TIPO_LABEL = T.tipo;
 
 function escapeHtml(s) {
   return String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -66,10 +130,12 @@ function escapeHtml(s) {
 function renderProjects() {
   const grid = document.getElementById("projectsGrid");
   if (!grid) return;
-  const cards = PROJETOS.map(p => {
+  const cards = PROJETOS.map(orig => {
+    const p = Object.assign({}, orig, (orig.traducoes || {})[LANG]);
+    const asset = u => /^https?:/.test(u) ? u : new URL(u, ROOT).href;
     const cover = p.imagem
-      ? `<img src="${escapeHtml(p.imagem)}" alt="Capa de ${escapeHtml(p.nome)}" loading="lazy"${p.reserva ? ` data-fallback="${escapeHtml(p.reserva)}"` : ""}${p.foco ? ` style="object-position:${escapeHtml(p.foco)}"` : ""}>`
-      : `<img class="placeholder" src="assets/logo-simbolo.png" alt="">`;
+      ? `<img src="${escapeHtml(asset(p.imagem))}" alt="${T.capa} ${escapeHtml(p.nome)}" loading="lazy"${p.reserva ? ` data-fallback="${escapeHtml(asset(p.reserva))}"` : ""}${p.foco ? ` style="object-position:${escapeHtml(p.foco)}"` : ""}>`
+      : `<img class="placeholder" src="${ROOT}assets/logo-simbolo.png" alt="">`;
     const tag = p.pagina ? "a" : "article";
     const href = p.pagina ? ` href="${escapeHtml(p.pagina)}"` : "";
     return `
@@ -83,7 +149,7 @@ function renderProjects() {
           <h3>${escapeHtml(p.nome)}</h3>
           <p>${escapeHtml(p.descricao)}</p>
           <div class="tags">${(p.tags || []).map(t => `<span>${escapeHtml(t)}</span>`).join("")}</div>
-          ${p.pagina ? `<span class="project-link">Conhecer o projeto →</span>` : `<span class="project-link" aria-disabled="true">Em breve ✦</span>`}
+          ${p.pagina ? `<span class="project-link">${T.conhecer}</span>` : `<span class="project-link" aria-disabled="true">${T.embreve}</span>`}
         </div>
       </${tag}>`;
   });
@@ -92,12 +158,12 @@ function renderProjects() {
   cards.push(`
       <article class="project project-teaser reveal">
         <div class="project-cover">
-          <img class="placeholder" src="assets/logo-simbolo.png" alt="">
+          <img class="placeholder" src="${ROOT}assets/logo-simbolo.png" alt="">
         </div>
         <div class="project-body">
-          <h3>Próxima estrela</h3>
-          <p>Novos jogos e softwares estão a caminho. Fique de olho no nosso Discord!</p>
-          <span class="project-link" aria-disabled="true">Em breve ✦</span>
+          <h3>${T.proxima}</h3>
+          <p>${T.proximaTexto}</p>
+          <span class="project-link" aria-disabled="true">${T.embreve}</span>
         </div>
       </article>`);
   grid.innerHTML = cards.join("");
@@ -210,7 +276,7 @@ function setupNav() {
   toggle.addEventListener("click", () => {
     const open = links.classList.toggle("open");
     toggle.setAttribute("aria-expanded", open);
-    toggle.setAttribute("aria-label", open ? "Fechar menu" : "Abrir menu");
+    toggle.setAttribute("aria-label", open ? T.fechar : T.abrir);
   });
   links.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
     links.classList.remove("open");
@@ -244,10 +310,10 @@ function setupGallery() {
   if (!links.length) return;
   const box = document.createElement("div");
   box.className = "lightbox";
-  box.innerHTML = `<button class="lb-close" aria-label="Fechar">×</button>
-    <button class="lb-prev" aria-label="Anterior">‹</button>
+  box.innerHTML = `<button class="lb-close" aria-label="${T.lbFechar}">×</button>
+    <button class="lb-prev" aria-label="${T.lbAnt}">‹</button>
     <img alt="">
-    <button class="lb-next" aria-label="Próxima">›</button>`;
+    <button class="lb-next" aria-label="${T.lbProx}">›</button>`;
   document.body.appendChild(box);
   const img = box.querySelector("img");
   let i = 0;
@@ -292,10 +358,68 @@ function setupVisitCounter() {
       try { sessionStorage.setItem("ln-visita", "1"); } catch (e) {}
       const p = document.createElement("p");
       p.className = "footer-small visit-counter";
-      p.innerHTML = "✦ <strong>" + d.value.toLocaleString("pt-BR") + "</strong> visitas";
+      p.innerHTML = "✦ <strong>" + d.value.toLocaleString(document.documentElement.lang || "pt-BR") + "</strong> " + T.visitas;
       footer.appendChild(p);
     })
     .catch(() => {});
+}
+
+/* ---------- seletor de idioma ----------
+   Monta o menu a partir das tags <link rel="alternate" hreflang> do <head>,
+   que o tools/i18n/build.py escreve em todas as páginas. */
+function setupLanguages() {
+  const alts = [...document.querySelectorAll('link[rel="alternate"][hreflang]')]
+    .filter(l => l.hreflang !== "x-default")
+    .map(l => ({ code: l.hreflang.slice(0, 2).toLowerCase(), href: l.href }));
+  if (alts.length < 2) return;
+  const save = code => { try { localStorage.setItem("ln-lang", code); } catch (e) {} };
+  // mantém a mesma seção (#ancora) ao trocar de idioma
+  const withHash = href => href.split("#")[0] + location.hash;
+
+  const nav = document.getElementById("nav");
+  const toggle = document.getElementById("navToggle");
+  if (nav && toggle) {
+    const wrap = document.createElement("div");
+    wrap.className = "lang-switch";
+    wrap.innerHTML = `<button class="lang-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-label="${T.idioma}: ${LANG_NAMES[LANG]}">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
+        <span>${LANG.toUpperCase()}</span></button>
+      <div class="lang-menu" role="menu">${alts.map(a =>
+        `<a role="menuitem" href="${a.href}" hreflang="${a.code}" lang="${a.code}" data-lang="${a.code}"${a.code === LANG ? ' aria-current="true"' : ""}>${LANG_NAMES[a.code] || a.code}</a>`).join("")}</div>`;
+    const tools = document.createElement("div");
+    tools.className = "nav-tools";
+    tools.append(wrap, toggle);
+    nav.appendChild(tools);
+    const btn = wrap.querySelector(".lang-btn");
+    btn.addEventListener("click", e => {
+      e.stopPropagation();
+      const open = wrap.classList.toggle("open");
+      btn.setAttribute("aria-expanded", open);
+    });
+    document.addEventListener("click", () => { wrap.classList.remove("open"); btn.setAttribute("aria-expanded", "false"); });
+    wrap.querySelectorAll("a").forEach(a => a.addEventListener("click", e => {
+      save(a.dataset.lang);
+      e.preventDefault();
+      location.href = withHash(a.href);
+    }));
+  }
+
+  // sugere o idioma do navegador uma vez (sem redirecionar sozinho)
+  let saved = null;
+  try { saved = localStorage.getItem("ln-lang"); } catch (e) {}
+  if (saved) return;
+  const wanted = (navigator.languages || [navigator.language || ""]).map(l => l.slice(0, 2).toLowerCase());
+  const pick = wanted.find(c => alts.some(a => a.code === c));
+  if (!pick || pick === LANG) return;
+  const alt = alts.find(a => a.code === pick);
+  const t = UI[pick];
+  const bar = document.createElement("div");
+  bar.className = "lang-suggest";
+  bar.lang = pick;
+  bar.innerHTML = `<span>${t.sugestao}</span> <a href="${alt.href}">${t.trocar} →</a><button type="button" aria-label="${t.lbFechar}">×</button>`;
+  bar.querySelector("a").addEventListener("click", e => { save(pick); e.preventDefault(); location.href = withHash(alt.href); });
+  bar.querySelector("button").addEventListener("click", () => { save(LANG); bar.remove(); });
+  document.body.appendChild(bar);
 }
 
 const yearEl = document.getElementById("year");
@@ -306,4 +430,5 @@ setupNav();
 setupReveal();
 setupGallery();
 setupVisitCounter();
+setupLanguages();
 startSky();

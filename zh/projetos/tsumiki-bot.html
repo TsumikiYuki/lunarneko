@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tsumiki Bot · Lunar Neko</title>
+  <meta name="description" content="Tsumiki Bot：Lunar Neko 的 Discord 机器人，拥有 PvP 对决、小游戏、CP 配对、动漫搜索等等。机器人为葡萄牙语。">
+  <link rel="canonical" href="https://lunarneko.com.br/zh/projetos/tsumiki-bot.html">
+  <!-- i18n:alternates -->
+  <link rel="alternate" hreflang="pt-BR" href="https://lunarneko.com.br/projetos/tsumiki-bot.html">
+  <link rel="alternate" hreflang="en" href="https://lunarneko.com.br/en/projetos/tsumiki-bot.html">
+  <link rel="alternate" hreflang="es" href="https://lunarneko.com.br/es/projetos/tsumiki-bot.html">
+  <link rel="alternate" hreflang="ja" href="https://lunarneko.com.br/ja/projetos/tsumiki-bot.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://lunarneko.com.br/zh/projetos/tsumiki-bot.html">
+  <link rel="alternate" hreflang="x-default" href="https://lunarneko.com.br/projetos/tsumiki-bot.html">
+  <!-- /i18n:alternates -->
+  <meta property="og:site_name" content="Lunar Neko">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tsumiki Bot · Lunar Neko">
+  <meta property="og:description" content="Tsumiki Bot：Lunar Neko 的 Discord 机器人，拥有 PvP 对决、小游戏、CP 配对、动漫搜索等等。机器人为葡萄牙语。">
+  <meta property="og:url" content="https://lunarneko.com.br/zh/projetos/tsumiki-bot.html">
+  <meta property="og:image" content="https://lunarneko.com.br/assets/projetos/tsumiki-bot.jpg">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@lunarnekobr">
+  <meta name="twitter:title" content="Tsumiki Bot · Lunar Neko">
+  <meta name="twitter:description" content="Tsumiki Bot：Lunar Neko 的 Discord 机器人，拥有 PvP 对决、小游戏、CP 配对、动漫搜索等等。机器人为葡萄牙语。">
+  <meta name="twitter:image" content="https://lunarneko.com.br/assets/projetos/tsumiki-bot.jpg">
+  <meta name="theme-color" content="#07050c">
+  <link rel="icon" href="../../assets/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;600&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://lunarneko.com.br/projetos/tsumiki-bot.html#bot",
+      "name": "Tsumiki Bot",
+      "alternateName": "Tsumiki",
+      "url": "https://lunarneko.com.br/projetos/tsumiki-bot.html",
+      "description": "Lunar Neko 推出的巴西 Discord 机器人，拥有 PvP 对决、小游戏、社交功能和动漫搜索。已有超过一万人使用。",
+      "softwareVersion": "11.0",
+      "applicationCategory": "CommunicationApplication",
+      "applicationSubCategory": "Discord 机器人",
+      "operatingSystem": "Discord",
+      "inLanguage": "pt-BR",
+      "installUrl": "https://discord.com/oauth2/authorize?client_id=826428423219052584",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "BRL"
+      },
+      "sameAs": [
+        "https://top.gg/bot/826428423219052584"
+      ],
+      "author": {
+        "@id": "https://lunarneko.com.br/#tsumiki"
+      },
+      "publisher": {
+        "@id": "https://lunarneko.com.br/#lunarneko"
+      },
+      "subjectOf": [
+        {
+          "@type": "WebPage",
+          "name": "Tsumiki Bot 隐私政策",
+          "url": "https://lunarneko.com.br/projetos/tsumiki-bot-privacidade.html"
+        },
+        {
+          "@type": "WebPage",
+          "name": "Tsumiki Bot 使用条款",
+          "url": "https://lunarneko.com.br/projetos/tsumiki-bot-termos.html"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://lunarneko.com.br/#tsumiki",
+      "name": "Tsumiki Yuki",
+      "disambiguatingDescription": "巴西 VTuber 与 YouTuber，与《咒术回战》中的九十九由基或伏黑津美纪无关。",
+      "url": "https://www.youtube.com/@TsumikiYuki"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://lunarneko.com.br/#lunarneko",
+      "name": "Lunar Neko",
+      "url": "https://lunarneko.com.br/"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="../index.html" aria-label="Lunar Neko 首页">
+      <img src="../../assets/logo-simbolo.png" alt="" width="52" height="30">
+      <span>Lunar Neko</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#recursos">功能</a>
+      <a href="#comandos">命令</a>
+      <a href="#atualizacoes">更新</a>
+      <a href="../index.html#projetos">其他项目</a>
+      <a href="https://discord.com/api/oauth2/authorize?client_id=826428423219052584&amp;permissions=27648&amp;scope=bot%20applications.commands" class="nav-cta" target="_blank" rel="noopener">添加</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- TOPO DO PROJETO -->
+    <section class="project-hero">
+      <div class="container">
+        <a class="back-link" href="../index.html#projetos">← 返回项目列表</a>
+        <div class="project-hero-grid">
+          <div class="project-avatar">
+            <img src="../../assets/projetos/tsumiki-bot.jpg" alt="Tsumiki Bot 的头像" width="735" height="735">
+          </div>
+          <div class="project-hero-text">
+            <div class="pill-row">
+              <span class="pill">Discord 机器人 · 葡萄牙语</span>
+              <span class="pill pill-ok">已发布</span>
+              <span class="pill">版本 11.0</span>
+            </div>
+            <h1 class="project-title">Tsumiki Bot</h1>
+            <p class="project-lead">拥有与众不同游戏的机器人：Tsumiki 是你从没见过的机器人！🌸</p>
+            <div class="hero-actions left">
+              <a class="btn btn-primary" href="https://discord.com/api/oauth2/authorize?client_id=826428423219052584&amp;permissions=27648&amp;scope=bot%20applications.commands" target="_blank" rel="noopener">添加到 Discord</a>
+              <a class="btn btn-ghost" href="https://top.gg/bot/826428423219052584" target="_blank" rel="noopener">在 Top.gg 上查看</a>
+            </div>
+            <ul class="mini-stats">
+              <li><strong>23</strong><span>个服务器</span></li>
+              <li><strong>5,0 ★</strong><span>Top.gg 评分</span></li>
+              <li><strong>24/7</strong><span>在线</span></li>
+              <li><strong>15+</strong><span>条实用命令</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE O BOT -->
+    <section class="section section-tight">
+      <div class="container narrow reveal">
+        <p class="eyebrow">✦ 关于我们</p>
+        <h2>为你的服务器带来真正的乐趣</h2>
+        <p class="body-lg">大多数机器人提供的是管理、音乐和基础命令。Tsumiki Bot 生来就要做点不一样的：在你的服务器成员之间创造乐趣、竞争和真正的互动。</p>
+        <p class="body-lg">让你的服务器成为一个总有事可做的地方。</p>
+      </div>
+    </section>
+
+    <!-- RECURSOS -->
+    <section class="section section-tight" id="recursos">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">✦ 独家功能</p>
+          <h2>只有 Tsumiki 才做得到</h2>
+        </div>
+        <div class="features">
+          <article class="feature reveal">
+            <span class="feature-icon" aria-hidden="true">🇯🇵</span>
+            <h3>"Mal Traduzido" 动漫</h3>
+            <p>唯一一个能用著名网站"Mal Traduzido"（收集巴西各种离谱译名的网站）上的名字找到动漫的巴西机器人。名字搜错了？Tsumiki 也懂。</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-icon" aria-hidden="true">⚔️</span>
+            <h3>多人对决</h3>
+            <p>用实时的行动与防御，和其他玩家展开策略对战。巴西机器人中最完整的 PvP 系统之一。</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-icon" aria-hidden="true">🔤</span>
+            <h3>接龙</h3>
+            <p>用 <code>.shitori</code>，每个词都以前一个词的最后一个字母开头，不能重复。《游戏人生》里的文字对决，直接搬进你的服务器。</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-icon" aria-hidden="true">💖</span>
+            <h3>Discord 上的 Tinder</h3>
+            <p>像真正交友软件一样的卡片：大照片、年龄、城市和兴趣。共同兴趣会以粉色高亮，给你超级喜欢的人优先显示。只显示同一服务器的资料，未满 18 岁的用户只能看到未满 18 岁的用户。</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-icon" aria-hidden="true">🗡️</span>
+            <h3>带角色卡的 RPG</h3>
+            <p>用种族、职业、装备、水晶和背包打造你的角色卡。进度会被保存，冒险得以继续。</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-icon" aria-hidden="true">🎮</span>
+            <h3>玩家资料卡</h3>
+            <p>用 <code>.gamer</code> 生成一张包含你所玩游戏的资料卡图片：Valorant、osu!、原神、LoL、Minecraft、Roblox、Dota 2、Overwatch 2 等，账号可通过 <code>.gamer vincular</code> 绑定。</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-icon" aria-hidden="true">🔔</span>
+            <h3>新视频提醒</h3>
+            <p>用 <code>.notificar</code>，Tsumiki 会在 YouTube 发布视频、Twitch 开播、Bluesky 发帖或 RSS（博客、网站和 Reddit）有更新时提醒你。你可以选择是否包含 Shorts，每个服务器最多 15 条提醒，各自拥有独立的频道和消息。</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-icon" aria-hidden="true">🎵</span>
+            <h3>语音频道听音乐</h3>
+            <p>用 <code>.tocar</code>，Tsumiki 会进入语音频道，按歌名播放，不需要链接。有按钮面板、播放队列、最高 150% 的音量，以及单曲或整个队列循环。</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-icon" aria-hidden="true">🤡</span>
+            <h3>LARPER 审判</h3>
+            <p>抓到有人在"LARP"了？<code>.larp @amigo</code> 会生成"检测到 LARPER"档案，并在聊天中开启 30 秒陪审：有罪还是无罪。之后去查查他的前科就行。</p>
+          </article>
+        </div>
+        <p class="features-extra reveal"><strong>还有：</strong>CP 配对、亲亲、抱抱等互动，用 <code>.spotifly</code> 翻译歌词，改装车赛车，饥饿游戏，使用巴西证券交易所（B3）真实股票的股市，猜数字、二十一点、猜单词、问答、冷知识、老虎机等等。</p>
+      </div>
+    </section>
+
+    <!-- COMANDOS -->
+    <section class="section section-tight" id="comandos">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">✦ 猫咪魔导书</p>
+          <h2>信息与实用命令</h2>
+          <p>查询、统计、资料和各类数据。所有命令都可以用 <code>.</code> 或 <code>/</code> 使用。在 Discord 中输入 <code>.help &lt;命令&gt;</code> 查看完整参数。（机器人及其命令为葡萄牙语。）</p>
+        </div>
+        <div class="commands reveal">
+          <div class="command"><code>.help</code><p>猫咪魔导书的交互式咒语中心，也可查看特定命令的使用说明。</p></div>
+          <div class="command"><code>.tocar</code><p>按歌名或链接在语音频道播放音乐（在 top.gg 为 Tsumiki 投票后可使用链接 12 小时）。带按钮面板，以及 <code>.pular</code>、<code>.pausar</code>、<code>.parar</code>、<code>.fila</code>、<code>.volume</code> 和 <code>.loop</code> 命令。</p></div>
+          <div class="command"><code>.notificar</code><p>在 YouTube 发布视频、Twitch 开播、Bluesky 发帖或 RSS 更新时，在你指定的频道发送自定义消息提醒。用 <code>.notificar ajuda</code> 查看全部用法。</p></div>
+          <div class="command"><code>.steam</code><p>查询商店里的游戏，用 <code>.steam ofertas</code> 查看当日特惠，或展示风格化的 Steam 社区资料。18+ 游戏只会在 NSFW 频道中显示。</p></div>
+          <div class="command"><code>.mal</code><p>搜索动漫和漫画，提供葡萄牙语简介、高清封面、预告片和内置季度浏览器。</p></div>
+          <div class="command"><code>.book</code><p>在 Open Library 搜索书籍，提供翻译简介、类型、星级评分、高清封面和交互式选择。</p></div>
+          <div class="command"><code>.gamer</code><p>玩家在多款游戏中的资料卡图片（用 <code>.gamer vincular</code> 绑定账号）：Valorant、osu!、崩坏：星穹铁道、Brawlhalla、原神、LoL、Minecraft、Roblox、Chess.com、Lichess、Dota 2 和 Overwatch 2。</p></div>
+          <div class="command"><code>.userinfo</code><p>用户的完整数字档案，包括徽章、身份组、权限、关联账号、多媒体和经济信息。</p></div>
+          <div class="command"><code>.serverinfo</code><p>当前服务器的详细信息卡，包含成员、频道、加成统计和媒体链接。</p></div>
+          <div class="command"><code>.upscale</code><p>在内存中直接用锐化滤镜将图片分辨率提升一倍（2x）。</p></div>
+          <div class="command"><code>.weather</code><p>显示指定地区的气温。</p></div>
+          <div class="command"><code>.server</code><p>以可翻页的形式显示 Tsumiki 所在的服务器。</p></div>
+          <div class="command"><code>.spotifly</code><p>支持歌曲的歌词，可按需翻译成巴西葡萄牙语。</p></div>
+          <div class="command"><code>.ping</code><p>显示延迟。</p></div>
+          <div class="command"><code>.uptime</code><p>显示机器人已运行多长时间。</p></div>
+          <div class="command"><code>.politica</code><p>显示机器人的隐私与数据处理政策。<a class="inline-link" href="tsumiki-bot-privacidade.html">在这里阅读 →</a></p></div>
+          <div class="command"><code>.termos</code><p>显示机器人的使用条款、运营政策与治理规则。<a class="inline-link" href="tsumiki-bot-termos.html">在这里阅读 →</a></p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ATUALIZAÇÕES -->
+    <section class="section section-tight" id="atualizacoes">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">✦ 开发日志</p>
+          <h2>更新</h2>
+          <p>Tsumiki 一直在成长。看看每个版本都改了什么。</p>
+        </div>
+        <ol class="timeline reveal">
+          <li>
+            <h3>版本 11.0「Deredere」 <small>最新</small></h3>
+            <p>最贴心的 Tsumiki：现在她会陪你一起进语音频道，在你喜欢的创作者发布新内容时提醒你，而且变得更漂亮了。</p>
+            <p><strong class="tl-label">新增</strong></p>
+            <ul>
+              <li><b><code>.tocar</code>：</b>语音频道里听音乐！用 <code>.tocar 歌名</code> 按名字搜索，不需要链接。在 top.gg 为 Tsumiki 投票的人也可以用链接播放（投票有效 12 小时）。有暂停、跳过、停止、重复和查看队列的按钮面板，什么都不用打字，还有播放队列、最高 150% 的音量，以及单曲或整个队列循环。命令：<code>.pular</code>、<code>.pausar</code>、<code>.parar</code>、<code>.fila</code>、<code>.volume</code> 和 <code>.loop</code>。</li>
+              <li><b><code>.notificar</code>：</b>再也不会错过视频。YouTube 有新视频时，Tsumiki 会在你指定的频道提醒，你还可以选择是否包含 Shorts（<code>.notificar shorts 1 não</code>）。同样支持 Twitch 直播、Bluesky 和 RSS（博客、网站和 Reddit），全部在同一个服务器里，每个服务器最多 15 条提醒，各自拥有独立的频道和消息。可以用 <code>{autor}</code>、<code>{titulo}</code>、<code>{link}</code>、<code>{tipo}</code> 和 <code>{everyone}</code> 自定义消息。有测试按钮，而且她不会通知旧视频，只通知之后发布的内容。用 <code>.notificar ajuda</code> 查看全部用法。</li>
+              <li><b><code>/</code> 命令：</b>现在所有命令也都能用 <code>/</code> 使用，并带有现成的选项。<code>.</code> 的用法完全不变。</li>
+            </ul>
+            <p><strong class="tl-label">改进</strong></p>
+            <ul>
+              <li><b><code>.tinder</code>：</b>像真正的交友软件一样：大照片卡片、年龄、城市和标签形式的兴趣。共同兴趣会以粉色高亮，给你超级喜欢的人会优先显示。新的资料表单，以及 <code>.tinder foto</code>、<code>.tinder desfazer @pessoa</code> 和 <code>.tinder apagar</code> 命令。更安全了：只显示同一服务器的资料，未满 18 岁的用户只能看到未满 18 岁的用户。</li>
+              <li><b><code>.book</code>：</b>清爽的新外观，展示简介、类型和星级评分。</li>
+            </ul>
+            <p><strong class="tl-label">修复</strong></p>
+            <ul>
+              <li><b><code>.tinder</code>：</b>照片不会再在一天后消失，重置也不会再清空你的喜欢。</li>
+            </ul>
+          </li>
+          <li>
+            <h3>版本 10.1</h3>
+            <p>Tsumiki 迄今最大的更新之一：几乎所有娱乐命令都从零重做，拥有全新的图片化外观、更多互动、更少错误。</p>
+            <p><strong class="tl-label">新增</strong></p>
+            <ul>
+              <li><b><code>.adivinhe</code>：</b>猜数字游戏，带有随每次猜测不断缩小的标尺和冷热温度计。共 3 个难度（简单 1–50、普通 1–100、困难 1–1000），还有提示按钮（消耗一次机会）和放弃按钮。用 <code>.adivinhe todos</code> 为整个聊天开一局，谁先猜中谁赢；用 <code>.adivinhe ranking</code> 查看服务器里谁赢得最多。</li>
+              <li><b><code>.larp</code>：</b>你的朋友在"LARP"吗？现在他要上法庭了。<code>.larp @amigo</code> 会生成"检测到 LARPER"档案并在聊天中开启 30 秒陪审（有罪或无罪），单独用 <code>.larp</code> 是自首，<code>.larp ficha @amigo</code> 显示前科记录和 LARPER 等级。</li>
+            </ul>
+            <p><strong class="tl-label">改进</strong></p>
+            <ul>
+              <li><b><code>.corrida</code>：</b>你的车现在会按你改装的样子画出来（涂装、霓虹灯、轮毂、尾翼、贴纸和降低车身），在车库里还能先把零件装到车上看看再买。比赛更公平了：直道看马力，弯道看抓地力，起步看扭矩，对手和你水平相当，每个按钮都会显示成功率。输了现在只花油钱，城里有 9 个 Boss 等你用 <code>.corrida chefe</code> 挑战；在 <code>.corrida vs</code> 中，赌注会锁定到冲线为止，谁也赖不掉。</li>
+              <li><b><code>.steam</code>：</b>全面改版，有漂亮的游戏卡和资料卡，以及新的 <code>.steam ofertas</code> 查看当日特惠。现在还有屏蔽功能：18+ 游戏只会出现在标记为 NSFW 的频道中。</li>
+              <li><b><code>.ship</code>：</b>老式社交网络风格的卡片，契合度百分比每天都会变。现在还能表白、留下评语，甚至拒绝对方，官方情侣还会获得专属卡片。</li>
+              <li><b><code>.hunger</code>：</b>饥饿游戏：通过"收割"选出进入竞技场的人（可以用服务器成员补满），解说台词大幅增加的回合、观众赞助、冠军卡，以及显示服务器胜场和击杀数的 <code>.hunger ranking</code>。</li>
+              <li><b><code>.21</code>：</b>手绘牌桌、真实牌组的二十一点，加倍按钮，用 <code>.21 stats</code> 查看统计，还可用 <code>.21 tema kawaii</code> 切换可爱主题。</li>
+              <li><b><code>.gamer</code>：</b>以图片形式生成资料卡，支持更多游戏，可用 <code>.gamer vincular</code> 绑定账号。</li>
+              <li><b><code>.laele</code>：</b>新外观、反击按钮、可疑度等级，以及谁对你说"lá ele"最多的排行榜。</li>
+              <li><b><code>.bolsa</code>：</b>B3（巴西证券交易所）的真实股票，用钱包里的金币买卖。交易时间与真正的交易所一样，为 10:00–17:00（巴西利亚时间）。</li>
+            </ul>
+            <p><strong class="tl-label">修复</strong></p>
+            <ul>
+              <li><b>稳定性：</b>单个命令出错不会再让整个机器人崩溃。</li>
+              <li><b><code>.corrida</code>：</b>修复了对局中的卡顿冻结。</li>
+            </ul>
+          </li>
+          <li>
+            <h3>版本 9.02</h3>
+            <p>调整现有命令，新增娱乐功能，并大幅提升数据安全。</p>
+            <p><strong class="tl-label">新增</strong></p>
+            <ul>
+              <li><b><code>.shitori</code>：</b>受《游戏人生》带火的<a class="inline-link" href="https://youtu.be/uMvGtf60-pU" target="_blank" rel="noopener">接龙（Shiritori）</a>启发的文字游戏。每个词都必须以前一个词的最后一个字母开头，不能重复。</li>
+              <li><b><code>.spotifly</code>：</b>查看支持歌曲的歌词，可按需翻译成巴西葡萄牙语。</li>
+              <li><b><code>.la ele</code>：</b>有人说了可疑的话时用（"lá ele" 是巴西网络用语）。</li>
+            </ul>
+            <p><strong class="tl-label">改进</strong></p>
+            <ul>
+              <li><b>开发：</b>移除了部分仅供开发使用的命令。</li>
+            </ul>
+            <p><strong class="tl-label">修复</strong></p>
+            <ul>
+              <li><b><code>.bolsa</code>：</b>做了内部调整，但还没有完全可用。</li>
+              <li><b><code>.corrida</code>：</b>做了修改，但部分对局中仍可能卡死。完整修复尚在进行中。</li>
+            </ul>
+            <p><strong class="tl-label">安全</strong></p>
+            <ul>
+              <li><b>加密：</b>系统数据现已加密，访问受 Lunar Neko Software 掌管的密钥保护。这加强了对 Tinder、内部经济和其他系统的保护。</li>
+            </ul>
+          </li>
+          <li>
+            <h3>版本 8.0.1</h3>
+            <p>新命令、全新的表情包系统，以及多项信息改进。</p>
+            <p><strong class="tl-label">新增</strong></p>
+            <ul>
+              <li><b><code>.profile</code>：</b>用于查看用户资料的新命令。</li>
+              <li><b><code>.investidor</code>：</b>投资股市的新命令，仍在测试中，为机器人未来的经济系统做准备。</li>
+            </ul>
+            <p><strong class="tl-label">改进</strong></p>
+            <ul>
+              <li><b><code>.ship</code>：</b>新增大量 Orkut 风格的 GIF，让结果更有趣。</li>
+              <li><b><code>.meme</code>：</b>系统彻底重做，现在像一个社区一样运作。</li>
+              <li><b><code>.serverinfo e .userinfo</code>：</b>现在会显示更多信息。</li>
+              <li><b><code>.steam</code>：</b>现在会获取葡萄牙语信息，包括在线玩家人数。</li>
+              <li><b><code>.help</code>：</b>全面升级，浏览更方便。</li>
+              <li><b><code>.upscale</code>：</b>恢复可用，但仍需要一些调整。</li>
+            </ul>
+            <p><strong class="tl-label">修复</strong></p>
+            <ul>
+              <li><b><code>.mal</code>：</b>更换所用 API 后终于修好了。</li>
+            </ul>
+          </li>
+          <li>
+            <h3>版本 7.0</h3>
+            <p>Tsumiki 开始 24/7 在线，对决功能迎来大改版。</p>
+            <p><strong class="tl-label">新增</strong></p>
+            <ul>
+              <li><b>24/7 托管：</b>现在 Tsumiki 全天候在线，每天 24 小时，每周 7 天。</li>
+              <li><b><code>.steam</code>：</b>直接从 Steam 查询游戏信息的新命令。</li>
+            </ul>
+            <p><strong class="tl-label">改进</strong></p>
+            <ul>
+              <li><b><code>.duelo</code>：</b>视觉和玩法的大更新。每位玩家最多只能连续防御 3 次（再见了，僵持的对局！），信息重新整理，结束时还会有一条状态消息展示完整结果。</li>
+              <li><b><code>.mal</code>：</b>内部优化，MyAnimeList 搜索性能更好。</li>
+              <li><b><code>.userinfo</code>：</b>外观焕新，信息更有条理。</li>
+              <li><b>整体优化：</b>重新整理代码，移除不必要的进程，更加稳定。</li>
+            </ul>
+          </li>
+          <li>
+            <h3>版本 6.0</h3>
+            <p>新游戏、测试版 Tinder，以及多个命令的修复。</p>
+            <p><strong class="tl-label">新增</strong></p>
+            <ul>
+              <li><b><code>.tinder</code>：</b>命令上线，目前仍是测试版，但已经可以试玩了！</li>
+              <li><b><code>.21</code>：</b>全新二十一点，在服务器的迷你赌场里试试手气。</li>
+            </ul>
+            <p><strong class="tl-label">改进</strong></p>
+            <ul>
+              <li><b><code>.ship</code>：</b>外观升级，给心上人配对更可爱了。</li>
+              <li><b><code>.meme</code>：</b>现在可以从任意服务器获取图片和视频。</li>
+              <li><b><code>.userinfo</code>：</b>现在会显示用户最近加入的 10 个服务器。</li>
+              <li><b><code>.banner</code>：</b>现在可以通过 ID 获取用户的横幅。</li>
+            </ul>
+            <p><strong class="tl-label">修复</strong></p>
+            <ul>
+              <li><b><code>.hug e .pat</code>：</b>抱抱和摸摸头都正常运作了。</li>
+              <li><b><code>.uptime</code>：</b>修复并重新设计了外观。</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- POR QUE -->
+    <section class="section section-tight">
+      <div class="container">
+        <div class="why reveal">
+          <div>
+            <p class="eyebrow">✦ 为什么选 Tsumiki？</p>
+            <h2>由一位巴西创作者用心制作</h2>
+          </div>
+          <ul class="why-list">
+            <li>由一位巴西创作者开发。</li>
+            <li>专注于乐趣与社区。</li>
+            <li>不断进化的自研系统。</li>
+            <li>在别的机器人里很难凑齐的命令。</li>
+            <li>灵感来自游戏与二次元文化的功能。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="section section-tight">
+      <div class="container">
+        <div class="contact reveal">
+          <img src="../../assets/projetos/tsumiki-bot.jpg" alt="" class="cta-avatar" width="735" height="735">
+          <h2>把 Tsumiki 带进你的服务器</h2>
+          <p>已经有 23 个服务器在和她一起玩了。下一个也许就是你的！🌸</p>
+          <div class="socials">
+            <a class="btn btn-primary" href="https://discord.com/api/oauth2/authorize?client_id=826428423219052584&amp;permissions=27648&amp;scope=bot%20applications.commands" target="_blank" rel="noopener">添加到 Discord</a>
+            <a class="btn btn-ghost" href="https://top.gg/bot/826428423219052584" target="_blank" rel="noopener">在 Top.gg 上评分</a>
+            <a class="btn btn-ghost" href="https://discord.gg/6gRttcK2J" target="_blank" rel="noopener">支持服务器</a>
+          </div>
+          <p class="legal-links"><a href="tsumiki-bot-termos.html">📘 使用条款</a> · <a href="tsumiki-bot-privacidade.html">🛡 隐私政策</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Lunar Neko · 游戏与软件</p>
+    <p class="footer-small"><a href="tsumiki-bot-termos.html">使用条款</a> · <a href="tsumiki-bot-privacidade.html">隐私政策</a> · <a href="../index.html">返回首页</a></p>
+  </footer>
+
+  <script src="../../script.js"></script>
+</body>
+</html>
