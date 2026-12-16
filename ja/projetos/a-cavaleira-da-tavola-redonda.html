@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A cavaleira da távola redonda · Lunar Neko</title>
+  <meta name="description" content="A cavaleira da távola redonda（円卓の女騎士）：Lunar Nekoの最初のゲーム。女王を目指すセイバーの旅を描く、中世アクションアドベンチャーRPG。">
+  <link rel="canonical" href="https://lunarneko.com.br/ja/projetos/a-cavaleira-da-tavola-redonda.html">
+  <!-- i18n:alternates -->
+  <link rel="alternate" hreflang="pt-BR" href="https://lunarneko.com.br/projetos/a-cavaleira-da-tavola-redonda.html">
+  <link rel="alternate" hreflang="en" href="https://lunarneko.com.br/en/projetos/a-cavaleira-da-tavola-redonda.html">
+  <link rel="alternate" hreflang="es" href="https://lunarneko.com.br/es/projetos/a-cavaleira-da-tavola-redonda.html">
+  <link rel="alternate" hreflang="ja" href="https://lunarneko.com.br/ja/projetos/a-cavaleira-da-tavola-redonda.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://lunarneko.com.br/zh/projetos/a-cavaleira-da-tavola-redonda.html">
+  <link rel="alternate" hreflang="x-default" href="https://lunarneko.com.br/projetos/a-cavaleira-da-tavola-redonda.html">
+  <!-- /i18n:alternates -->
+  <meta property="og:site_name" content="Lunar Neko">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="A cavaleira da távola redonda · Lunar Neko">
+  <meta property="og:description" content="A cavaleira da távola redonda（円卓の女騎士）：Lunar Nekoの最初のゲーム。女王を目指すセイバーの旅を描く、中世アクションアドベンチャーRPG。">
+  <meta property="og:url" content="https://lunarneko.com.br/ja/projetos/a-cavaleira-da-tavola-redonda.html">
+  <meta property="og:image" content="https://m.gjcdn.net/game-screenshot/1000/5142220-ettbiv2k-v4.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@lunarnekobr">
+  <meta name="twitter:title" content="A cavaleira da távola redonda · Lunar Neko">
+  <meta name="twitter:description" content="A cavaleira da távola redonda（円卓の女騎士）：Lunar Nekoの最初のゲーム。女王を目指すセイバーの旅を描く、中世アクションアドベンチャーRPG。">
+  <meta name="twitter:image" content="https://m.gjcdn.net/game-screenshot/1000/5142220-ettbiv2k-v4.webp">
+  <meta name="theme-color" content="#07050c">
+  <link rel="icon" href="../../assets/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;600&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "VideoGame",
+      "@id": "https://lunarneko.com.br/projetos/a-cavaleira-da-tavola-redonda.html#jogo",
+      "name": "A cavaleira da távola redonda",
+      "url": "https://lunarneko.com.br/projetos/a-cavaleira-da-tavola-redonda.html",
+      "sameAs": [
+        "https://gamejolt.com/games/ctr/570193"
+      ],
+      "image": "https://m.gjcdn.net/game-screenshot/1000/5142220-ettbiv2k-v4.webp",
+      "description": "Lunar Nekoの最初のゲーム。女王の座を目指すセイバーを描く、中世アクションアドベンチャーRPG。Game Jolt で配信中（ポルトガル語）。",
+      "genre": [
+        "RPG",
+        "アクション",
+        "アドベンチャー"
+      ],
+      "inLanguage": "pt-BR",
+      "applicationCategory": "Game",
+      "author": {
+        "@id": "https://lunarneko.com.br/#tsumiki"
+      },
+      "publisher": {
+        "@id": "https://lunarneko.com.br/#lunarneko"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://lunarneko.com.br/#tsumiki",
+      "name": "Tsumiki Yuki",
+      "disambiguatingDescription": "ブラジルのVTuber・YouTuber。『呪術廻戦』の九十九由基や伏黒津美紀とは関係ありません。",
+      "url": "https://www.youtube.com/@TsumikiYuki"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://lunarneko.com.br/#lunarneko",
+      "name": "Lunar Neko",
+      "url": "https://lunarneko.com.br/"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="../index.html" aria-label="Lunar Neko ホーム">
+      <img src="../../assets/logo-simbolo.png" alt="" width="52" height="30">
+      <span>Lunar Neko</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="メニューを開く" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#galeria">ギャラリー</a>
+      <a href="#historia">ストーリー</a>
+      <a href="#avaliacoes">レビュー</a>
+      <a href="../index.html#projetos">ほかのプロジェクト</a>
+      <a href="https://gamejolt.com/games/ctr/570193" class="nav-cta" target="_blank" rel="noopener">遊ぶ</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- TOPO DO JOGO -->
+    <section class="game-hero">
+      <div class="game-hero-bg" style="background-image: url('https://m.gjcdn.net/game-screenshot/1000/5142220-ettbiv2k-v4.webp'), url('https://m.gjcdn.net/game-screenshot/200/5142220-ettbiv2k-v4.webp')"></div>
+      <div class="container">
+        <a class="back-link" href="../index.html#projetos">← プロジェクト一覧に戻る</a>
+        <div class="game-hero-grid">
+          <div class="game-hero-text">
+            <div class="pill-row">
+              <span class="pill">ゲーム</span>
+              <span class="pill">RPG</span>
+              <span class="pill">私たちの最初のゲーム ✦</span>
+              <span class="pill pill-ok">公開中</span>
+            </div>
+            <h1 class="project-title">A cavaleira da távola redonda</h1>
+            <p class="project-lead">架空の中世世界で、セイバーはとても大きな野望を抱いています。次の女王になること。けれど、物事は見た目ほど単純ではありません。</p>
+            <div class="hero-actions left">
+              <a class="btn btn-primary" href="https://gamejolt.com/games/ctr/570193" target="_blank" rel="noopener">Game Jolt で遊ぶ</a>
+              <a class="btn btn-ghost" href="#galeria">画像を見る</a>
+            </div>
+          </div>
+          <div class="game-cover">
+            <img src="https://m.gjcdn.net/game-screenshot/1000/5142220-ettbiv2k-v4.webp" data-fallback="https://m.gjcdn.net/game-screenshot/200/5142220-ettbiv2k-v4.webp" alt="A cavaleira da távola redonda の画像">
+          </div>
+        </div>
+        <ul class="details">
+          <li><span>ジャンル</span><strong>RPG</strong></li>
+          <li><span>スタイル</span><strong>アクション＆アドベンチャー</strong></li>
+          <li><span>節目</span><strong>Lunar Nekoの最初のゲーム</strong></li>
+          <li><span>プレイできる場所</span><strong>Game Jolt</strong></li>
+          <li><span>言語</span><strong>ポルトガル語</strong></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- HISTÓRIA -->
+    <section class="section section-tight" id="historia">
+      <div class="container narrow reveal">
+        <p class="eyebrow">✦ ストーリー</p>
+        <h2>王座を目指すセイバーの旅</h2>
+        <div class="story">
+          <p>架空の中世世界で、セイバーという女性がとても大きな野望を抱いていました。次の女王になることです。けれど、物事は見た目ほど単純ではありません。</p>
+          <p>王座にふさわしいことを証明するため、セイバーは地方の有力者たちの敬意を勝ち取り、民の心をつかむ危険でスリリングな旅に出ます。道中では、壮大な戦いを含む数々の試練が待ち受けています。</p>
+          <p>しかし物語が進むにつれ、プレイヤーはセイバーの野望よりもはるかに大きなものが懸かっていることに気づきます。ゲームと登場人物について知っていたつもりのすべてを覆す、大きな驚きとどんでん返しが待っています。</p>
+          <div class="hashtags"><span>#アクション</span><span>#アドベンチャー</span><span>#RPG</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section class="section section-tight" id="galeria">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">✦ ギャラリー</p>
+          <h2>ゲーム画像</h2>
+          <p>画像をクリックすると拡大します。</p>
+        </div>
+        <div class="gallery reveal">
+          <a href="https://m.gjcdn.net/game-screenshot/1000/5142220-ettbiv2k-v4.webp"><img src="https://m.gjcdn.net/game-screenshot/1000/5142220-ettbiv2k-v4.webp" data-fallback="https://m.gjcdn.net/game-screenshot/200/5142220-ettbiv2k-v4.webp" alt="A cavaleira da távola redonda のスクリーンショット 1" loading="lazy"></a>
+          <a href="https://m.gjcdn.net/game-screenshot/1000/5142216-8g3p9iuh-v4.webp"><img src="https://m.gjcdn.net/game-screenshot/1000/5142216-8g3p9iuh-v4.webp" data-fallback="https://m.gjcdn.net/game-screenshot/200/5142216-8g3p9iuh-v4.webp" alt="A cavaleira da távola redonda のスクリーンショット 2" loading="lazy"></a>
+          <a href="https://m.gjcdn.net/game-screenshot/1000/5142221-kzmgsnxu-v4.webp"><img src="https://m.gjcdn.net/game-screenshot/1000/5142221-kzmgsnxu-v4.webp" data-fallback="https://m.gjcdn.net/game-screenshot/200/5142221-kzmgsnxu-v4.webp" alt="A cavaleira da távola redonda のスクリーンショット 3" loading="lazy"></a>
+          <a href="https://m.gjcdn.net/game-screenshot/1000/5142218-4jxfig4z-v4.webp"><img src="https://m.gjcdn.net/game-screenshot/1000/5142218-4jxfig4z-v4.webp" data-fallback="https://m.gjcdn.net/game-screenshot/200/5142218-4jxfig4z-v4.webp" alt="A cavaleira da távola redonda のスクリーンショット 4" loading="lazy"></a>
+          <a href="https://m.gjcdn.net/game-screenshot/1000/5142217-hsmfgbhj-v4.webp"><img src="https://m.gjcdn.net/game-screenshot/1000/5142217-hsmfgbhj-v4.webp" data-fallback="https://m.gjcdn.net/game-screenshot/200/5142217-hsmfgbhj-v4.webp" alt="A cavaleira da távola redonda のスクリーンショット 5" loading="lazy"></a>
+          <a href="https://m.gjcdn.net/game-screenshot/1000/5142215-qyshqpyt-v4.webp"><img src="https://m.gjcdn.net/game-screenshot/1000/5142215-qyshqpyt-v4.webp" data-fallback="https://m.gjcdn.net/game-screenshot/200/5142215-qyshqpyt-v4.webp" alt="A cavaleira da távola redonda のスクリーンショット 6" loading="lazy"></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- O QUE DIZEM -->
+    <section class="section section-tight" id="avaliacoes">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">✦ コミュニティ</p>
+          <h2>みんなの声</h2>
+        </div>
+        <div class="reviews reveal">
+          <blockquote class="review">
+            <p>よくできた背景がたくさんあって面白そう。遊んでみる価値ありです。 <small>（ポルトガル語から翻訳）</small></p>
+            <cite>jotaveArtz · Game Jolt</cite>
+          </blockquote>
+          <blockquote class="review">
+            <p>…スクリーンショットを見るとワクワクするし、つくるのもすごく大変だったはず。おめでとう。 <small>（ポルトガル語から翻訳）</small></p>
+            <cite>LucasSantosCosta · Game Jolt</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="section section-tight">
+      <div class="container">
+        <div class="contact reveal">
+          <img src="../../assets/logo-simbolo.png" alt="" width="640" height="371">
+          <h2>すべてはここから始まった</h2>
+          <p>『A cavaleira da távola redonda』（円卓の女騎士）は、Lunar Nekoの最初のゲームです。セイバーの旅に出て、待ち受けるどんでん返しを見届けてください。</p>
+          <div class="socials">
+            <a class="btn btn-primary" href="https://gamejolt.com/games/ctr/570193" target="_blank" rel="noopener">今すぐ遊ぶ</a>
+            <a class="btn btn-ghost" href="https://discord.gg/6gRttcK2J" target="_blank" rel="noopener">Lunar Neko の Discord</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Lunar Neko · ゲーム＆ソフトウェア</p>
+    <p class="footer-small"><a href="../index.html">ホームに戻る</a></p>
+  </footer>
+
+  <script src="../../script.js"></script>
+</body>
+</html>

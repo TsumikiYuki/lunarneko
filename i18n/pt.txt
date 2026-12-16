@@ -1,0 +1,2518 @@
+# Catálogo gerado por tools/i18n/build.py: NÃO edite à mão.
+# Cada bloco é um texto do site em português. Traduções ficam em <idioma>.txt com o mesmo código.
+
+## 06eeb884
+# index.html, projetos/as-coisas-que-nao-dizemos.html
+Meta da Steam
+
+## 096a7576
+# index.html, projetos/as-coisas-que-nao-dizemos.html
+QR code do LivePix: livepix.gg/tsumiki
+
+## 0ef834d1
+# index.html
+Aqui você acompanha tudo o que estamos construindo, dos primeiros rascunhos aos lançamentos.
+
+## 0f1db42f
+# index.html, lunar-awards.html
+Quem levou o JOGO INDIE DO ANO? | Game Lunar Awards 2026
+
+## 135a8f80
+# index.html
+Ver projetos
+
+## 14a89d1f
+# index.html
+Quer saber mais sobre algum projeto, acompanhar as novidades ou só dar um oi? Vem pra nossa comunidade, a lua está sempre acordada.
+
+## 186b7be9
+# index.html
+Ver a premiação
+
+## 19a0fad9
+# index.html
+A Lunar Neko nasceu da vontade de criar coisas bonitas e divertidas: jogos com personalidade e ferramentas que facilitam a vida. Cada projeto é feito com cuidado, atenção aos detalhes e um pouquinho de magia noturna.
+
+## 1c97d155
+# index.html, projetos/as-coisas-que-nao-dizemos.html
+Terceiro trailer de As coisas que não dizemos, agora em português, inglês, espanhol, japonês e chinês.
+
+## 2033c865
+# index.html
+Games e Software
+
+## 23930282
+# index.html, lunar-awards.html
+Sobre
+
+## 23ae2402
+# index.html
+Jogos e softwares da Lunar Neko. Novas estrelas aparecem por aqui em breve.
+
+## 253d697a
+# index.html, projetos/as-coisas-que-nao-dizemos.html
+Segundo trailer de As coisas que não dizemos, apresentando a personagem Cecília.
+
+## 27c5ef5f
+# index.html
+ideias na fila
+
+## 28b595f4
+# index.html, projetos/as-coisas-que-nao-dizemos.html
+Apoie
+
+## 2ae76d4e
+# index.html
+Projetos
+
+## 33f18747
+# index.html
+Visual novel · PC · Em desenvolvimento · Governador Valadares, MG 🇧🇷
+
+## 37afbcb1
+# index.html, projetos/quando-as-cortinas-se-fecham.html
+Mistério
+
+## 398ed329
+# index.html
+Games
+
+## 3b59f175
+# index.html
+Desenvolvedora de jogos indie
+
+## 3b832cc0
+# index.html
+Entrar no Discord
+
+## 41e9cfbd
+# index.html
+em desenvolvimento
+
+## 44f48c53
+# index.html, lunar-awards.html
+O resultado do Game Lunar Awards 2026.
+
+## 46160676
+# index.html
+Constelação de projetos
+
+## 47b6e6e2
+# index.html, projetos/tsumiki-bot.html
+Bot brasileiro para Discord da Lunar Neko, com duelos PvP, minigames, recursos sociais e busca de animes. Usado por mais de 10 mil pessoas.
+
+## 47e21a4a
+# index.html
+Conhecer o jogo e ver o trailer
+
+## 53cad14e
+# index.html
+Ajude a levar "As coisas que não dizemos" para a Steam
+
+## 553745b0
+# index.html, projetos/as-coisas-que-nao-dizemos.html
+Drama
+
+## 55cb86e2
+# index.html
+Um estúdio pequeno com sonhos do tamanho do céu
+
+## 56661c07
+# index.html, projetos/tsumiki-bot-termos.html
+Contato
+
+## 584b0174
+# index.html, projetos/as-coisas-que-nao-dizemos.html
+Psicológico
+
+## 5abbf99a
+# index.html, projetos/a-cavaleira-da-tavola-redonda.html, projetos/as-coisas-que-nao-dizemos.html, projetos/quando-as-cortinas-se-fecham.html, projetos/tsumiki-bot.html
+VTuber e youtuber brasileira, sem relação com as personagens Yuki Tsukumo ou Tsumiki Fushiguro de Jujutsu Kaisen.
+
+## 5bec1d9b
+# index.html, lunar-awards.html, projetos/a-cavaleira-da-tavola-redonda.html, projetos/as-coisas-que-nao-dizemos.html, projetos/quando-as-cortinas-se-fecham.html, projetos/tsumiki-bot-privacidade.html, projetos/tsumiki-bot-termos.html, projetos/tsumiki-bot.html
+Lunar Neko, início
+
+## 5e6d300a
+# index.html, projetos/as-coisas-que-nao-dizemos.html
+As coisas que não dizemos - Trailer
+
+## 62d5f547
+# index.html
+O awards que premia os indie de verdade. Veja os indicados, os vencedores e o recado de quem levou o troféu.
+
+## 62e43291
+# index.html
+Tsumiki Yuki é uma VTuber e youtuber brasileira, criadora da Lunar Neko e do Lunar Awards.
+
+## 63c34e38
+# index.html, lunar-awards.html, projetos/a-cavaleira-da-tavola-redonda.html, projetos/as-coisas-que-nao-dizemos.html, projetos/quando-as-cortinas-se-fecham.html, projetos/tsumiki-bot.html
+© <span id="year"></span> Lunar Neko · Games e Software
+
+## 65436e56
+# index.html
+Dois céus, uma lua
+
+## 6a969b07
+# index.html
+Brasil
+
+## 6b2f8e77
+# index.html, projetos/as-coisas-que-nao-dizemos.html
+Primeiro trailer da visual novel brasileira As coisas que não dizemos, da Lunar Neko.
+
+## 6fbec78e
+# index.html
+Pequenos mundos feitos à mão, sob a luz da lua.
+
+## 72767e19
+# index.html, projetos/tsumiki-bot.html
+✦ Sobre
+
+## 731f9f38
+# index.html
+Jogos indie aconchegantes e cheios de charme, com atmosfera, arte cuidadosa e mecânicas que dá vontade de jogar só mais uma vez.
+
+## 73b2b04d
+# index.html, projetos/as-coisas-que-nao-dizemos.html
+Apoiar no LivePix
+
+## 742ded40
+# index.html, projetos/a-cavaleira-da-tavola-redonda.html
+Primeiro jogo da Lunar Neko: um RPG de ação e aventura medieval em que Saber busca se tornar rainha. Disponível no Game Jolt.
+
+## 74a3ced9
+# index.html
+O que fazemos
+
+## 77d467c4
+# index.html
+✦ Nosso maior projeto
+
+## 79ce8577
+# index.html
+Youtuber
+
+## 7ecfdd77
+# index.html, projetos/as-coisas-que-nao-dizemos.html
+Ou aponte a câmera do celular
+
+## 80b14ac0
+# index.html
+As coisas que não dizemos
+
+## 84cdd4cd
+# index.html, lunar-awards.html
+Os indicados do Game Lunar Awards 2026.
+
+## 889cf585
+# index.html, projetos/as-coisas-que-nao-dizemos.html
+R$ 11,16
+
+## 89caf56c
+# index.html
+Estúdio brasileiro independente de jogos e softwares.
+
+## 8bcbc5b8
+# index.html, projetos/a-cavaleira-da-tavola-redonda.html
+Aventura
+
+## 8f121a64
+# index.html, projetos/tsumiki-bot.html
+Termos de uso do Tsumiki Bot
+
+## 93e6285c
+# index.html
+Conhecer o estúdio
+
+## 98cc74a1
+# index.html, projetos/quando-as-cortinas-se-fecham.html
+Investigação
+
+## 9ad05227
+# index.html
+Software
+
+## 9e485af3
+# index.html, projetos/as-coisas-que-nao-dizemos.html
+Fiz um jogo sozinha e preciso de R$ 500 para lançar na Steam
+
+## a2a35616
+# index.html
+O primeiro consultório de um psicólogo recém-formado, suas pacientes e tudo aquilo que ninguém diz em voz alta. Capítulos 1 e 2 já escritos.
+
+## a3cbf605
+# index.html, lunar-awards.html
+Premiação anual de criadores e jogos independentes, com votação aberta ao público.
+
+## a3d399e1
+# index.html
+✦ Projetos
+
+## a4114a83
+# index.html
+Todos
+
+## a6914e3e
+# index.html, projetos/as-coisas-que-nao-dizemos.html
+Visual novel
+
+## ac669ac7
+# index.html, projetos/tsumiki-bot.html
+Política de privacidade do Tsumiki Bot
+
+## acc7e03b
+# index.html
+projetos lançados
+
+## b2b9f460
+# index.html, lunar-awards.html
+Game Lunar Awards 2026 indicados
+
+## b49f1381
+# index.html, projetos/quando-as-cortinas-se-fecham.html
+Jogo brasileiro de mistério em que você é um detetive paranormal investigando o assassinato de uma atriz durante uma peça de teatro.
+
+## b6f7be58
+# index.html, projetos/as-coisas-que-nao-dizemos.html
+As coisas que não dizemos | Agora em 5 idiomas | Trailer
+
+## b78430fc
+# index.html, lunar-awards.html, projetos/a-cavaleira-da-tavola-redonda.html, projetos/as-coisas-que-nao-dizemos.html, projetos/quando-as-cortinas-se-fecham.html, projetos/tsumiki-bot-privacidade.html, projetos/tsumiki-bot-termos.html, projetos/tsumiki-bot.html
+Abrir menu
+
+## c03e3800
+# index.html
+Lunar Neko é um estúdio independente de jogos e software, feito com carinho sob o céu estrelado.
+
+## c07c73b8
+# index.html
+Filtrar projetos
+
+## c7a0c221
+# index.html
+Jogos
+
+## c88fb1b4
+# index.html
+Para publicar o jogo na Steam precisamos juntar R$ 500 para a taxa de lançamento. Qualquer valor ajuda, e todo apoio vai direto para o jogo.
+
+## c99aa68d
+# index.html
+Feito com ✦ sob o céu estrelado
+
+## d621dc82
+# index.html, projetos/a-cavaleira-da-tavola-redonda.html
+Ação
+
+## d9a9e9c5
+# index.html
+✦ Premiação anual
+
+## dd136abb
+# index.html, projetos/as-coisas-que-nao-dizemos.html
+Conheça Cecília: a primeira personagem namorável | As coisas que não dizemos
+
+## df50451c
+# index.html, projetos/as-coisas-que-nao-dizemos.html
+arrecadados de R$ 500
+
+## e35310ab
+# index.html
+Rolar para baixo
+
+## e9baec99
+# index.html
+✦ Apoie a Lunar Neko
+
+## eb1e2725
+# index.html
+Ferramentas e aplicativos práticos, bonitos e fáceis de usar, feitos para resolver problemas reais sem complicação.
+
+## ed6f2f59
+# index.html, projetos/as-coisas-que-nao-dizemos.html
+Em desenvolvimento
+
+## ee1b9ffe
+# index.html
+Vamos conversar?
+
+## f3bf4979
+# index.html, projetos/tsumiki-bot.html
+Bot para Discord
+
+## f8caa05f
+# index.html
+Lunar Neko · Games e Software
+
+## f9ebd204
+# index.html
+✦ O que fazemos
+
+## fe1575a8
+# index.html
+Logo da Lunar Neko: uma lua crescente com uma nuvem e um gatinho alcançando uma estrela
+
+## ff8be036
+# index.html, projetos/as-coisas-que-nao-dizemos.html
+Visual novel psicológica de drama cotidiano ambientada em Governador Valadares (MG). Caio, um psicólogo recém-formado, abre seu primeiro consultório e conhece pacientes que escondem segredos.
+
+## 026d28b6
+# lunar-awards.html
+✦ O resultado
+
+## 0295a10b
+# lunar-awards.html
+✦ Palavra dos vencedores
+
+## 099384ea
+# lunar-awards.html
+via e-mail
+
+## 0a4c45be
+# lunar-awards.html
+Game Lunar Awards: a premiação anual da Lunar Neko que celebra os jogos indie de verdade. Veja os indicados, os vencedores de 2026 e o recado de quem levou o troféu.
+
+## 112ad4c4
+# lunar-awards.html
+Até a próxima edição
+
+## 19f0aef8
+# lunar-awards.html
+✦ Os indicados
+
+## 1f55e411
+# lunar-awards.html
+Game Lunar Awards 2026: resultado
+
+## 248e57e1
+# lunar-awards.html
+✦ Sobre o prêmio
+
+## 25929f24
+# lunar-awards.html
+Indicados
+
+## 2ff07201
+# lunar-awards.html
+Game Lunar Awards 2026: indicados
+
+## 30b97520
+# lunar-awards.html
+joevenocontato · 2 de dezembro de 2026
+
+## 3ca2b5ca
+# lunar-awards.html
+Troféu do Lunar Awards: uma taça com orelhinhas de gato, uma lua crescente e uma estrela
+
+## 3df20643
+# lunar-awards.html
+Dev de Aviãozinho do Tráfico
+
+## 489cf64f
+# lunar-awards.html
+<a href="index.html">Voltar para o início</a>
+
+## 5e73175f
+# lunar-awards.html, projetos/a-cavaleira-da-tavola-redonda.html, projetos/as-coisas-que-nao-dizemos.html
+Discord da Lunar Neko
+
+## 5e8e3b1f
+# lunar-awards.html
+Quem levou o Jogo Indie do Ano?
+
+## 655b3dd7
+# lunar-awards.html
+A premiação anual da Lunar Neko. O awards que premia os indie de verdade.
+
+## 673413af
+# lunar-awards.html
+via Discord
+
+## 69f48d8b
+# lunar-awards.html
+Todo ano, a Lunar Neko olha para a cena independente e escolhe os jogos que mais brilharam. Sem orçamento milionário, sem marketing gigante: só criatividade, esforço e muita personalidade.
+
+## 7062b397
+# lunar-awards.html
+Vencedores
+
+## 778fc6de
+# lunar-awards.html
+Uma honra gigantesca o projeto ter levado tantos prêmios, a série aviãozinho tem um conceito bem nichado, então ver ela recebendo tanto amor significa i mundo pra gente :D muito muito obrigado :D
+
+## 856ef22d
+# lunar-awards.html
+Vencedor no Lunar Awards 2026
+
+## 891043c1
+# lunar-awards.html
+O recado de quem levou o troféu
+
+## 8b99b36f
+# lunar-awards.html
+As categorias são anunciadas uma a uma, até o grande prêmio: o Jogo Indie do Ano.
+
+## 972f60d3
+# lunar-awards.html
+✦ Edição 2026 ✦
+
+## 998cd453
+# lunar-awards.html
+Conheça os indicados de 2026
+
+## 9a16b882
+# lunar-awards.html
+Ver os indicados
+
+## a10aa256
+# lunar-awards.html
+Fez ou conhece um jogo indie que merece brilhar? Acompanhe a Lunar Neko para não perder o próximo Lunar Awards.
+
+## a7a4fb91
+# lunar-awards.html
+Premiação
+
+## a8c9ca8f
+# lunar-awards.html
+▶ Quem levou o Jogo Indie do Ano?
+
+## aad91b49
+# lunar-awards.html
+Os jogos indie que marcaram o ano são revelados no vídeo de indicados.
+
+## adb0d852
+# lunar-awards.html
+A premiação anual da Lunar Neko que celebra os jogos indie de verdade.
+
+## ba1cf538
+# lunar-awards.html
+Dev de Rinha das Waifus
+
+## c10f34b4
+# lunar-awards.html
+Indicação
+
+## c7589dbf
+# lunar-awards.html
+Resultado
+
+## cf112034
+# lunar-awards.html, projetos/as-coisas-que-nao-dizemos.html
+Inscreva-se no YouTube
+
+## d49c3f67
+# lunar-awards.html
+Olha, fico de verdade feliz com a noticia! Só de ser reconhecido e saber que tem gente que curtiu meu jogo me deixa muito alegre e animado em continuar me esforçando!
+
+## dbfc532a
+# lunar-awards.html
+Avisamos os devs vencedores, e as respostas aqueceram o nosso coração.
+
+## e1843346
+# lunar-awards.html
+Celebração
+
+## e3f17435
+# lunar-awards.html
+Game Lunar Awards 2026 · Lunar Neko
+
+## e87a411f
+# lunar-awards.html
+Uma noite para celebrar quem faz jogos com o coração
+
+## eafb0264
+# lunar-awards.html
+Os vencedores recebem a notícia, e a gente divulga o trabalho de quem faz a cena acontecer.
+
+## f17e1702
+# lunar-awards.html
+Boa tarde! 🥹
+
+## 00943388
+# projetos/a-cavaleira-da-tavola-redonda.html, projetos/quando-as-cortinas-se-fecham.html
+Idioma
+
+## 053aa1d8
+# projetos/a-cavaleira-da-tavola-redonda.html, projetos/quando-as-cortinas-se-fecham.html
+Português
+
+## 110a7f6b
+# projetos/a-cavaleira-da-tavola-redonda.html
+…pelas imagens parece empolgante, e também deve ter dado um trabalho danado para fazer, parabéns.
+
+## 15de3b00
+# projetos/a-cavaleira-da-tavola-redonda.html
+O jogo aparenta ser legal, mostrando vários cenários bem feitos, vale dar uma chance.
+
+## 1d784b43
+# projetos/a-cavaleira-da-tavola-redonda.html, projetos/quando-as-cortinas-se-fecham.html
+Estilo
+
+## 379d5729
+# projetos/a-cavaleira-da-tavola-redonda.html
+Captura de tela 2 de A cavaleira da távola redonda
+
+## 39fe6ee7
+# projetos/a-cavaleira-da-tavola-redonda.html
+#rpg
+
+## 3b453d60
+# projetos/a-cavaleira-da-tavola-redonda.html
+A cavaleira da távola redonda foi o primeiro jogo da Lunar Neko. Embarque na jornada de Saber e descubra a reviravolta que espera por você.
+
+## 3ef26521
+# projetos/a-cavaleira-da-tavola-redonda.html
+O que estão dizendo
+
+## 453ec562
+# projetos/a-cavaleira-da-tavola-redonda.html
+jotaveArtz · Game Jolt
+
+## 46007731
+# projetos/a-cavaleira-da-tavola-redonda.html, projetos/quando-as-cortinas-se-fecham.html
+Clique em uma imagem para ampliar.
+
+## 4acb771e
+# projetos/a-cavaleira-da-tavola-redonda.html
+✦ Comunidade
+
+## 4c91c96a
+# projetos/a-cavaleira-da-tavola-redonda.html
+Imagem de A cavaleira da távola redonda
+
+## 4cc92d6e
+# projetos/a-cavaleira-da-tavola-redonda.html, projetos/quando-as-cortinas-se-fecham.html
+Jogo
+
+## 4efded38
+# projetos/a-cavaleira-da-tavola-redonda.html
+Em um mundo medieval fictício, uma mulher chamada Saber tem um objetivo muito ambicioso: se tornar a próxima rainha. No entanto, as coisas não são tão simples quanto parecem.
+
+## 50976b46
+# projetos/a-cavaleira-da-tavola-redonda.html, projetos/as-coisas-que-nao-dizemos.html, projetos/quando-as-cortinas-se-fecham.html, projetos/tsumiki-bot.html
+← Voltar aos projetos
+
+## 51dc38c0
+# projetos/a-cavaleira-da-tavola-redonda.html
+Onde tudo começou
+
+## 542ad79d
+# projetos/a-cavaleira-da-tavola-redonda.html, projetos/as-coisas-que-nao-dizemos.html, projetos/quando-as-cortinas-se-fecham.html
+<a href="../index.html">Voltar para o início</a>
+
+## 546d13cd
+# projetos/a-cavaleira-da-tavola-redonda.html
+Ação e aventura
+
+## 5723767e
+# projetos/a-cavaleira-da-tavola-redonda.html, projetos/quando-as-cortinas-se-fecham.html
+✦ Galeria
+
+## 5be09d9c
+# projetos/a-cavaleira-da-tavola-redonda.html, projetos/quando-as-cortinas-se-fecham.html, projetos/tsumiki-bot.html
+Lançado
+
+## 5d73d17f
+# projetos/a-cavaleira-da-tavola-redonda.html
+A jornada de Saber rumo ao trono
+
+## 6ee29c51
+# projetos/a-cavaleira-da-tavola-redonda.html
+Determinada a provar que é digna do trono, Saber parte em uma jornada perigosa e emocionante para ganhar o respeito dos líderes locais e conquistar o coração do povo. Ela enfrenta inúmeros desafios ao longo do caminho, incluindo batalhas épicas.
+
+## 72ded581
+# projetos/a-cavaleira-da-tavola-redonda.html, projetos/quando-as-cortinas-se-fecham.html
+Ver imagens
+
+## 83b3d437
+# projetos/a-cavaleira-da-tavola-redonda.html, projetos/quando-as-cortinas-se-fecham.html
+#aventura
+
+## 8c44e482
+# projetos/a-cavaleira-da-tavola-redonda.html
+Captura de tela 5 de A cavaleira da távola redonda
+
+## 96dcc168
+# projetos/a-cavaleira-da-tavola-redonda.html, projetos/quando-as-cortinas-se-fecham.html
+Galeria
+
+## 9c8af031
+# projetos/a-cavaleira-da-tavola-redonda.html
+Em um mundo medieval fictício, Saber tem um objetivo muito ambicioso: se tornar a próxima rainha. Mas as coisas não são tão simples quanto parecem.
+
+## 9ed7c1ca
+# projetos/a-cavaleira-da-tavola-redonda.html
+Captura de tela 4 de A cavaleira da távola redonda
+
+## 9fdf1533
+# projetos/a-cavaleira-da-tavola-redonda.html, projetos/quando-as-cortinas-se-fecham.html
+Jogar agora
+
+## a21abebb
+# projetos/a-cavaleira-da-tavola-redonda.html, projetos/quando-as-cortinas-se-fecham.html, projetos/tsumiki-bot.html
+Outros projetos
+
+## ac849fe6
+# projetos/a-cavaleira-da-tavola-redonda.html, projetos/as-coisas-que-nao-dizemos.html, projetos/quando-as-cortinas-se-fecham.html
+Gênero
+
+## b0e5a153
+# projetos/a-cavaleira-da-tavola-redonda.html
+#ação
+
+## bda96f03
+# projetos/a-cavaleira-da-tavola-redonda.html
+Captura de tela 6 de A cavaleira da távola redonda
+
+## bf38aa53
+# projetos/a-cavaleira-da-tavola-redonda.html
+Marco
+
+## bf49e7f0
+# projetos/a-cavaleira-da-tavola-redonda.html, projetos/quando-as-cortinas-se-fecham.html
+Imagens do jogo
+
+## c751b223
+# projetos/a-cavaleira-da-tavola-redonda.html
+Captura de tela 1 de A cavaleira da távola redonda
+
+## c7b9fad9
+# projetos/a-cavaleira-da-tavola-redonda.html
+Avaliações
+
+## cf66c347
+# projetos/a-cavaleira-da-tavola-redonda.html
+A cavaleira da távola redonda · Lunar Neko
+
+## cf7448e9
+# projetos/a-cavaleira-da-tavola-redonda.html
+Nosso primeiro jogo ✦
+
+## d08d28d5
+# projetos/a-cavaleira-da-tavola-redonda.html
+Captura de tela 3 de A cavaleira da távola redonda
+
+## da3160f7
+# projetos/a-cavaleira-da-tavola-redonda.html, projetos/as-coisas-que-nao-dizemos.html, projetos/quando-as-cortinas-se-fecham.html
+História
+
+## dfb59338
+# projetos/a-cavaleira-da-tavola-redonda.html, projetos/quando-as-cortinas-se-fecham.html
+Jogar no Game Jolt
+
+## e022df2c
+# projetos/a-cavaleira-da-tavola-redonda.html
+A cavaleira da távola redonda
+
+## e03266e8
+# projetos/a-cavaleira-da-tavola-redonda.html, projetos/quando-as-cortinas-se-fecham.html
+Onde jogar
+
+## e0725294
+# projetos/a-cavaleira-da-tavola-redonda.html
+Mas, conforme a história avança, o jogador percebe que há algo muito maior em jogo do que apenas a ambição de Saber. Há uma grande surpresa e reviravolta na trama que pode mudar tudo o que você pensava saber sobre o jogo e seus personagens.
+
+## e6502d7e
+# projetos/a-cavaleira-da-tavola-redonda.html, projetos/as-coisas-que-nao-dizemos.html, projetos/quando-as-cortinas-se-fecham.html
+✦ A história
+
+## edab7cd5
+# projetos/a-cavaleira-da-tavola-redonda.html, projetos/quando-as-cortinas-se-fecham.html
+Jogar
+
+## ef396fad
+# projetos/a-cavaleira-da-tavola-redonda.html
+Primeiro jogo da Lunar Neko
+
+## f8a883ff
+# projetos/a-cavaleira-da-tavola-redonda.html
+A cavaleira da távola redonda: o primeiro jogo da Lunar Neko. Um RPG medieval de ação e aventura sobre Saber e sua jornada para se tornar rainha.
+
+## f8dc9711
+# projetos/a-cavaleira-da-tavola-redonda.html
+LucasSantosCosta · Game Jolt
+
+## 00b9206a
+# projetos/as-coisas-que-nao-dizemos.html
+Governador Valadares, segunda-feira, 07:15 da manhã. O calor já entra pela fresta da cortina. Depois de quatro anos estudando Freud, Skinner, Lacan e Rogers, Caio, um psicólogo recém-formado, está prestes a viver o primeiro dia no seu próprio consultório. Não existe mais professor para corrigir seus erros, nem supervisor para dizer o que fazer.
+
+## 01a96ac0
+# projetos/as-coisas-que-nao-dizemos.html
+#drama
+
+## 0290166b
+# projetos/as-coisas-que-nao-dizemos.html
+“Eles não mentem, Caio. Eles não te abandonam quando você fica difícil de amar.”
+
+## 05068ced
+# projetos/as-coisas-que-nao-dizemos.html
+Fiz este jogo sozinha, e para publicar na Steam preciso juntar R$ 500 para a taxa de lançamento. Qualquer valor ajuda, e todo apoio vai direto para o jogo.
+
+## 07478f54
+# projetos/as-coisas-que-nao-dizemos.html
+Trilha sonora original
+
+## 0a3f2eb8
+# projetos/as-coisas-que-nao-dizemos.html
+Os acontecimentos, personagens e situações da história são fictícios. Alguns locais podem corresponder a lugares reais de Governador Valadares, usados apenas para ambientação. O jogo aborda temas psicológicos e emocionais.
+
+## 0bb31d3d
+# projetos/as-coisas-que-nao-dizemos.html
+A ponte sobre o Rio Doce
+
+## 10ecb80c
+# projetos/as-coisas-que-nao-dizemos.html
+Recepção da clínica
+
+## 11cc1065
+# projetos/as-coisas-que-nao-dizemos.html
+A rua de casa à noite
+
+## 148c8e18
+# projetos/as-coisas-que-nao-dizemos.html
+Valentina <small>19 anos</small>
+
+## 153b10f5
+# projetos/as-coisas-que-nao-dizemos.html
+Mariana
+
+## 15bd1cd0
+# projetos/as-coisas-que-nao-dizemos.html
+“Quando a dor fica pesada demais para caber na carne... ela cria dentes e asas, Caio.”
+
+## 19e28b37
+# projetos/as-coisas-que-nao-dizemos.html
+O consultório
+
+## 1ac6f44f
+# projetos/as-coisas-que-nao-dizemos.html
+As coisas que<br>não dizemos
+
+## 1ea40b47
+# projetos/as-coisas-que-nao-dizemos.html
+Trailer 2 de As coisas que não dizemos: Conheça Cecília
+
+## 1f963df8
+# projetos/as-coisas-que-nao-dizemos.html
+<strong>Capítulo 1: O Primeiro Dia.</strong> Você dá nome à clínica, conhece Rebeca na recepção e atende a primeira paciente: Lorena, que não vai a lugar nenhum sem o corgi Bartô. Depois do expediente, a cidade se abre: o Mercado Municipal, uma tarde de conversa com Tsumiki na sorveteria, a ponte sobre o Rio Doce e uma reflexão noturna no quarto.
+
+## 2205b0e5
+# projetos/as-coisas-que-nao-dizemos.html
+Cenário: O quarto de Caio
+
+## 2241d3ea
+# projetos/as-coisas-que-nao-dizemos.html
+Lugares reais da cidade, transformados no palco da história. Clique para ampliar.
+
+## 27ca86ea
+# projetos/as-coisas-que-nao-dizemos.html
+Cecília
+
+## 2ae238de
+# projetos/as-coisas-que-nao-dizemos.html
+Cenário: O quarto à noite
+
+## 2b415f23
+# projetos/as-coisas-que-nao-dizemos.html
+Cada escuta, cada palavra e cada silêncio mudam o rumo das sessões e das relações com cada personagem.
+
+## 2ba02781
+# projetos/as-coisas-que-nao-dizemos.html
+Conteúdo atual
+
+## 2c5e32db
+# projetos/as-coisas-que-nao-dizemos.html
+Jogue em português, inglês, espanhol, japonês ou chinês simplificado.
+
+## 2f2cb4e1
+# projetos/as-coisas-que-nao-dizemos.html
+#psicológico
+
+## 2fb6dad4
+# projetos/as-coisas-que-nao-dizemos.html
+Prontuário de memórias
+
+## 3097658d
+# projetos/as-coisas-que-nao-dizemos.html
+Recepcionista da clínica
+
+## 3200a75b
+# projetos/as-coisas-que-nao-dizemos.html
+Sofia <small>21 anos</small>
+
+## 3325dc74
+# projetos/as-coisas-que-nao-dizemos.html
+Cada consulta rende honorários que você pode gastar no Mercado Municipal da cidade.
+
+## 377062a7
+# projetos/as-coisas-que-nao-dizemos.html
+Honorários e mercado
+
+## 3c285b4e
+# projetos/as-coisas-que-nao-dizemos.html
+Agora sou eu. Eu... e a dor de outra pessoa.
+
+## 3c392a30
+# projetos/as-coisas-que-nao-dizemos.html
+✦ Cenários
+
+## 3c60ccfb
+# projetos/as-coisas-que-nao-dizemos.html
+“As pessoas não vêm aqui para encontrar a verdade, doutor. Vêm para que alguém assine uma licença para a dor delas.”
+
+## 3d158030
+# projetos/as-coisas-que-nao-dizemos.html
+A rua de casa
+
+## 4115775f
+# projetos/as-coisas-que-nao-dizemos.html
+Cinco idiomas
+
+## 444581f0
+# projetos/as-coisas-que-nao-dizemos.html
+“Dizer que o pecado mora na mente não ajuda muito quem tem a mente em chamas, ajuda, doutor?”
+
+## 46614aba
+# projetos/as-coisas-que-nao-dizemos.html
+Escolha o nome do protagonista e batize a sua clínica logo no primeiro dia. A forma como você a chama diz muito sobre quem você é.
+
+## 46ed867d
+# projetos/as-coisas-que-nao-dizemos.html
+Confidente & criadora de mundos
+
+## 46f0b787
+# projetos/as-coisas-que-nao-dizemos.html
+As coisas que não dizemos: visual novel psicológica da Lunar Neko para PC, ambientada em Governador Valadares, MG. Acompanhe o primeiro consultório de um psicólogo recém-formado, suas pacientes e as coisas que todo mundo esconde.
+
+## 4c07ccfe
+# projetos/as-coisas-que-nao-dizemos.html
+Cenários
+
+## 5271a037
+# projetos/as-coisas-que-nao-dizemos.html
+✦ Rumo à Steam
+
+## 55373365
+# projetos/as-coisas-que-nao-dizemos.html
+Idiomas
+
+## 59786103
+# projetos/as-coisas-que-nao-dizemos.html
+Português, inglês, espanhol, japonês e chinês
+
+## 59fb09d6
+# projetos/as-coisas-que-nao-dizemos.html
+Quem você vai conhecer
+
+## 5afe8048
+# projetos/as-coisas-que-nao-dizemos.html
+A galeria de artes
+
+## 5f05a525
+# projetos/as-coisas-que-nao-dizemos.html
+O quarto à noite
+
+## 61103950
+# projetos/as-coisas-que-nao-dizemos.html
+Cenário: O Mercado Municipal
+
+## 656686cd
+# projetos/as-coisas-que-nao-dizemos.html
+▶ Assistir aos trailers
+
+## 677fa4d3
+# projetos/as-coisas-que-nao-dizemos.html
+Nosso maior projeto ✦
+
+## 694a44fd
+# projetos/as-coisas-que-nao-dizemos.html
+Criada sob rígida disciplina eclesial, carrega um crucifixo e um véu, mas adora desconcertar Caio com ironias provocativas.
+
+## 699d201b
+# projetos/as-coisas-que-nao-dizemos.html
+Perdeu a visão na adolescência. Carrega seu bastão de madeira e um pequeno balde de cerâmica com sementes, e recusa qualquer olhar de piedade.
+
+## 6a20fb1e
+# projetos/as-coisas-que-nao-dizemos.html
+Tsumiki
+
+## 6d2ab0b9
+# projetos/as-coisas-que-nao-dizemos.html
+Cenário: A rua de casa
+
+## 6efcc0c0
+# projetos/as-coisas-que-nao-dizemos.html
+Sua clínica, seu nome
+
+## 6f66add5
+# projetos/as-coisas-que-nao-dizemos.html
+Feito para jogar com calma
+
+## 717a0229
+# projetos/as-coisas-que-nao-dizemos.html
+A sorveteria
+
+## 7761d2ff
+# projetos/as-coisas-que-nao-dizemos.html
+Cenário: A galeria de artes
+
+## 792ba986
+# projetos/as-coisas-que-nao-dizemos.html
+Personagens
+
+## 7941d9a8
+# projetos/as-coisas-que-nao-dizemos.html
+Ajude a levar o jogo para a Steam
+
+## 7d91eac0
+# projetos/as-coisas-que-nao-dizemos.html
+Arte na parede
+
+## 7e0e4517
+# projetos/as-coisas-que-nao-dizemos.html
+Cenário: A sorveteria
+
+## 7fb35cdb
+# projetos/as-coisas-que-nao-dizemos.html
+PC (Windows), 100% offline
+
+## 82794a5f
+# projetos/as-coisas-que-nao-dizemos.html
+Cenário: Recepção da clínica
+
+## 84554e74
+# projetos/as-coisas-que-nao-dizemos.html
+Uma nova história está prestes a começar
+
+## 845a1377
+# projetos/as-coisas-que-nao-dizemos.html
+<span class="trailer-num">Trailer 3</span> Agora em 5 idiomas: português, inglês, espanhol, japonês e chinês
+
+## 85b2dfb7
+# projetos/as-coisas-que-nao-dizemos.html
+O Mercado Municipal
+
+## 86795f2c
+# projetos/as-coisas-que-nao-dizemos.html
+Visual Novel
+
+## 86cd3347
+# projetos/as-coisas-que-nao-dizemos.html
+Dentro da sorveteria
+
+## 8a596453
+# projetos/as-coisas-que-nao-dizemos.html
+A primeira funcionária contratada por Caio para cuidar da entrada da clínica. Fala em tom calmo, quase hipnótico, sempre atenta a cada ligação, e percebe as sutilezas da cidade e dos pacientes antes mesmo que entrem no consultório.
+
+## 9012901f
+# projetos/as-coisas-que-nao-dizemos.html
+Ver o trailer novo no YouTube
+
+## 91b5ab13
+# projetos/as-coisas-que-nao-dizemos.html
+Galeria de artes
+
+## 91b88413
+# projetos/as-coisas-que-nao-dizemos.html
+“E se a gente fizer de outro jeito?”
+
+## 9a846860
+# projetos/as-coisas-que-nao-dizemos.html
+"Entre as teorias dos livros e o abismo de uma alma viva... aquilo que guardamos em silêncio é exatamente o que nos define." 🇧🇷
+
+## a00721c0
+# projetos/as-coisas-que-nao-dizemos.html
+Capítulos 1 e 2
+
+## a09b6afc
+# projetos/as-coisas-que-nao-dizemos.html
+✦ O jogo
+
+## a1e52553
+# projetos/as-coisas-que-nao-dizemos.html
+<span class="trailer-num">Trailer 2</span> Conheça Cecília, a primeira personagem namorável
+
+## a2821ece
+# projetos/as-coisas-que-nao-dizemos.html
+Visual novel psicológica
+
+## a4234bd0
+# projetos/as-coisas-que-nao-dizemos.html
+Rebeca <small>24 anos</small>
+
+## a7f51efd
+# projetos/as-coisas-que-nao-dizemos.html
+Lorena
+
+## acda089a
+# projetos/as-coisas-que-nao-dizemos.html
+“Se você me tratar como um passarinho com a asa quebrada, doutor, eu vou embora pela mesma porta por onde entrei.”
+
+## ae8c0129
+# projetos/as-coisas-que-nao-dizemos.html
+"As coisas que não dizemos" é uma visual novel psicológica e de drama cotidiano sobre o que escondemos, o tempo da clínica e a complexidade das relações humanas. A história continua nos próximos capítulos.
+
+## aee84cf6
+# projetos/as-coisas-que-nao-dizemos.html
+Jogo para PC, 100% offline. Vários slots de save, salvamento rápido, histórico de falas, modo automático e pular texto.
+
+## b1714980
+# projetos/as-coisas-que-nao-dizemos.html
+Cenário: A ponte sobre o Rio Doce
+
+## b3505f59
+# projetos/as-coisas-que-nao-dizemos.html
+“Porque pintar parece que você está dizendo que sabe o que está fazendo. Eu ainda não sei.”
+
+## b438014c
+# projetos/as-coisas-que-nao-dizemos.html
+Governador Valadares como você nunca viu
+
+## b5ec22fa
+# projetos/as-coisas-que-nao-dizemos.html
+Músicas próprias como “Saudades em Valadares”, “Verão em Suspenso”, “A Mágica de um Belo Quadro” e “Além do Rio Doce”.
+
+## b7241147
+# projetos/as-coisas-que-nao-dizemos.html
+Valentina
+
+## b7fd9d91
+# projetos/as-coisas-que-nao-dizemos.html
+Rebeca
+
+## bae7d5be
+# projetos/as-coisas-que-nao-dizemos.html
+Status
+
+## bda054b1
+# projetos/as-coisas-que-nao-dizemos.html
+PC (Windows)
+
+## be85bb53
+# projetos/as-coisas-que-nao-dizemos.html
+Trailer 3 de As coisas que não dizemos: agora em 5 idiomas
+
+## bfed584f
+# projetos/as-coisas-que-nao-dizemos.html
+Escolhas que importam
+
+## c1961cf4
+# projetos/as-coisas-que-nao-dizemos.html
+#visualnovel
+
+## c740e771
+# projetos/as-coisas-que-nao-dizemos.html
+Governador Valadares, MG
+
+## c815d82b
+# projetos/as-coisas-que-nao-dizemos.html
+✦ Trailers oficiais
+
+## ca459e50
+# projetos/as-coisas-que-nao-dizemos.html
+Cada pessoa que entra na vida de Caio carrega uma história. Algumas querem ser ouvidas. Outras, nem tanto.
+
+## ccafacf0
+# projetos/as-coisas-que-nao-dizemos.html
+Plataforma
+
+## cf359b29
+# projetos/as-coisas-que-nao-dizemos.html
+#feitoemMG
+
+## d0b52b92
+# projetos/as-coisas-que-nao-dizemos.html
+O que te espera
+
+## d0f125b0
+# projetos/as-coisas-que-nao-dizemos.html
+A primeira paciente da clínica. Uma jovem inteligente e gentil que carrega seu corgi Bartô para quase todo lugar e cuida de animais abandonados como forma de afeto.
+
+## d273680b
+# projetos/as-coisas-que-nao-dizemos.html
+Anote o que descobre sobre cada pessoa. O prontuário guarda o que elas disseram, e o que deixaram de dizer.
+
+## d621c258
+# projetos/as-coisas-que-nao-dizemos.html
+Cenário: Dentro da sorveteria
+
+## d6c897e0
+# projetos/as-coisas-que-nao-dizemos.html
+Cenário: O consultório
+
+## d7d6e124
+# projetos/as-coisas-que-nao-dizemos.html
+O quarto de Caio
+
+## d9c5fb62
+# projetos/as-coisas-que-nao-dizemos.html
+Acompanhe o desenvolvimento
+
+## dba61d8c
+# projetos/as-coisas-que-nao-dizemos.html
+Tsumiki <small>22 anos</small>
+
+## dc81691d
+# projetos/as-coisas-que-nao-dizemos.html
+Sofia
+
+## dd1ef014
+# projetos/as-coisas-que-nao-dizemos.html
+Trabalha na galeria da mãe, numa rua menos movimentada do centro. Vive com uma mancha de tinta perto do pulso e diz que desenha, mas não pinta. Tem opiniões próprias sobre arte e não elogia automaticamente as escolhas dos outros.
+
+## dd400002
+# projetos/as-coisas-que-nao-dizemos.html
+Cenário: A rua de casa à noite
+
+## ddecdc41
+# projetos/as-coisas-que-nao-dizemos.html
+Lorena <small>20 anos</small>
+
+## df87b28c
+# projetos/as-coisas-que-nao-dizemos.html
+Trailers, bastidores e novidades de "As coisas que não dizemos" saem primeiro no nosso YouTube e no Discord.
+
+## e06777ca
+# projetos/as-coisas-que-nao-dizemos.html
+Paciente da clínica
+
+## e09158b4
+# projetos/as-coisas-que-nao-dizemos.html
+Dona de uma mente inquieta que nunca enxerga as coisas apenas pelo que são, mas pelo que poderiam ser. Transforma ideias pequenas em mundos inteiros, sistemas e histórias.
+
+## e3bfafb1
+# projetos/as-coisas-que-nao-dizemos.html
+Figura misteriosa de traços angélicos e olhar afiado, associada a lendas urbanas noturnas e aos segredos mais obscuros da cidade.
+
+## e5ab16b7
+# projetos/as-coisas-que-nao-dizemos.html
+Ambientação
+
+## e8a1f4db
+# projetos/as-coisas-que-nao-dizemos.html
+<strong>Capítulo 2: Pessoas &amp; Contradições.</strong> No segundo dia chegam Sofia, que recusa qualquer olhar de piedade, e Valentina, com suas máscaras e ironias. Lorena volta, e nem tudo continua igual. No fim do expediente, uma galeria de artes numa rua tranquila do centro apresenta Cecília e três quadros que podem acabar na parede da sua clínica.
+
+## ebb5b2b9
+# projetos/as-coisas-que-nao-dizemos.html
+Mariana <small>19 anos</small>
+
+## f2beb03c
+# projetos/as-coisas-que-nao-dizemos.html
+Trailer 1 de As coisas que não dizemos
+
+## f33a9ab0
+# projetos/as-coisas-que-nao-dizemos.html
+A enigmática menina anjo
+
+## f3aa0ed0
+# projetos/as-coisas-que-nao-dizemos.html
+Na galeria de Cecília, três quadros esperam por você. O que você escolher pode acabar pendurado no consultório.
+
+## fc0ee098
+# projetos/as-coisas-que-nao-dizemos.html
+<span class="trailer-num">Trailer 1</span> O primeiro olhar sobre a história de Caio
+
+## fd1e77ba
+# projetos/as-coisas-que-nao-dizemos.html
+As coisas que não dizemos · Lunar Neko
+
+## fe780f11
+# projetos/as-coisas-que-nao-dizemos.html
+✦ Personagens
+
+## 040370d4
+# projetos/quando-as-cortinas-se-fecham.html
+A primeira demo foi lançada para os assinantes do nosso apoia.se.
+
+## 1d9b4a2c
+# projetos/quando-as-cortinas-se-fecham.html
+#puzzle
+
+## 46eb2515
+# projetos/quando-as-cortinas-se-fecham.html
+Puzzle, estratégia e aventura
+
+## 52e1d111
+# projetos/quando-as-cortinas-se-fecham.html
+Um crime no palco, segredos nas sombras
+
+## 55ca89aa
+# projetos/quando-as-cortinas-se-fecham.html
+Reescrita das falas da apresentação teatral
+
+## 58af47a8
+# projetos/quando-as-cortinas-se-fecham.html
+As cortinas já vão se fechar…
+
+## 5e02ba68
+# projetos/quando-as-cortinas-se-fecham.html
+Adicionada floresta ao redor da cidade
+
+## 6747d2e2
+# projetos/quando-as-cortinas-se-fecham.html
+Prepare-se para uma jornada emocionante, cheia de reviravoltas e descobertas chocantes.
+
+## 689a7bc7
+# projetos/quando-as-cortinas-se-fecham.html
+Primeira demo
+
+## 6d1ee184
+# projetos/quando-as-cortinas-se-fecham.html
+Captura de tela 1 de Quando as cortinas se fecham
+
+## 6d2b2559
+# projetos/quando-as-cortinas-se-fecham.html
+Uma atriz é assassinada no meio da apresentação. Como detetive paranormal, cabe a você descobrir o que realmente aconteceu naquela noite.
+
+## 7912a5bc
+# projetos/quando-as-cortinas-se-fecham.html
+Melhorias visuais, incluindo animação de cura e fora de batalha
+
+## 81adddb9
+# projetos/quando-as-cortinas-se-fecham.html
+"Quando as cortinas se fecham" é um jogo de mistério e investigação em que a protagonista, uma atriz de teatro, é assassinada durante uma apresentação. Como detetive paranormal, cabe a você desvendar o mistério por trás desse crime e descobrir quem é o assassino.
+
+## 834f3f82
+# projetos/quando-as-cortinas-se-fecham.html
+Mistério e investigação
+
+## 868469b7
+# projetos/quando-as-cortinas-se-fecham.html
+Versão 0.2.1
+
+## 90955242
+# projetos/quando-as-cortinas-se-fecham.html
+Imagem de Quando as cortinas se fecham
+
+## 979675e5
+# projetos/quando-as-cortinas-se-fecham.html
+Adicionada interação com objetos
+
+## a00d72dd
+# projetos/quando-as-cortinas-se-fecham.html
+Captura de tela 4 de Quando as cortinas se fecham
+
+## afc49ed4
+# projetos/quando-as-cortinas-se-fecham.html
+Captura de tela 2 de Quando as cortinas se fecham
+
+## b5de27f6
+# projetos/quando-as-cortinas-se-fecham.html
+10 dias trabalhando duro, de 3 a 5 horas por dia, para chegar até aqui.
+
+## b71207db
+# projetos/quando-as-cortinas-se-fecham.html
+Entre no teatro, reúna as pistas e descubra o assassino. Para acompanhar as novidades e as versões exclusivas, junte-se a nós no Discord do jogo.
+
+## bafb047d
+# projetos/quando-as-cortinas-se-fecham.html
+Versão 0.2.0 <small>Exclusiva para apoiadores</small>
+
+## cfeb11c0
+# projetos/quando-as-cortinas-se-fecham.html, projetos/tsumiki-bot.html
+Atualizações
+
+## d9cbd694
+# projetos/quando-as-cortinas-se-fecham.html
+Quando as cortinas se fecham
+
+## da2e717f
+# projetos/quando-as-cortinas-se-fecham.html
+Explore o teatro e interrogue os suspeitos para reunir pistas e desvendar o que realmente aconteceu naquela noite fatídica. Mas tenha cuidado, pois há mais segredos escondidos nas sombras do teatro do que você pode imaginar.
+
+## e1072705
+# projetos/quando-as-cortinas-se-fecham.html
+Captura de tela 3 de Quando as cortinas se fecham
+
+## e3ee5b28
+# projetos/quando-as-cortinas-se-fecham.html
+Versão 0.2.2 <small>Exclusiva para apoiadores</small>
+
+## e45ff280
+# projetos/quando-as-cortinas-se-fecham.html
+Corrigidos bugs
+
+## e4a184bf
+# projetos/quando-as-cortinas-se-fecham.html
+#mistério
+
+## ee524652
+# projetos/quando-as-cortinas-se-fecham.html
+#estratégia
+
+## eecf5dbf
+# projetos/quando-as-cortinas-se-fecham.html
+Novos mapas, itens exclusivos, diálogos aprofundados e melhorias visuais.
+
+## f1142e1a
+# projetos/quando-as-cortinas-se-fecham.html
+Versão atual
+
+## f5975215
+# projetos/quando-as-cortinas-se-fecham.html, projetos/tsumiki-bot.html
+✦ Diário de desenvolvimento
+
+## f6048948
+# projetos/quando-as-cortinas-se-fecham.html
+Quando as cortinas se fecham: jogo de mistério e investigação paranormal da Lunar Neko. Uma atriz é assassinada durante a peça, e só você pode descobrir o culpado.
+
+## fb651e0b
+# projetos/quando-as-cortinas-se-fecham.html
+Quando as cortinas se fecham · Lunar Neko
+
+## fc485101
+# projetos/quando-as-cortinas-se-fecham.html
+Discord do jogo
+
+## 024b9261
+# projetos/tsumiki-bot-privacidade.html
+<b>Nunca pede</b> senha, token, e-mail ou documento;
+
+## 08b7a062
+# projetos/tsumiki-bot-privacidade.html
+<b>Não vende</b> nem aluga dados de ninguém;
+
+## 11b5b242
+# projetos/tsumiki-bot-privacidade.html
+Como protegemos o que é guardado e como você controla isso.
+
+## 1884ba13
+# projetos/tsumiki-bot-privacidade.html
+O <code>.gamer</code> e o <code>.steam</code> buscam o nick informado em APIs públicas dos jogos (Steam, Riot, Faceit, Roblox, Chess.com, Lichess, OpenDota, Overwatch, Fortnite, Apex, Supercell/RoyaleAPI e outras). Comandos de anime, livro, clima, música (Spotify/iTunes/letras) mandam só o termo pesquisado.
+
+## 19fdc250
+# projetos/tsumiki-bot-privacidade.html
+3. Dados de servidores
+
+## 1a97b71a
+# projetos/tsumiki-bot-privacidade.html
+Se você usar <code>.gamer vincular</code>, o bot guarda o <b>nick/ID público</b> que você informou para cada jogo e a data. Você pode tirar quando quiser com <code>.gamer desvincular &lt;jogo|tudo&gt;</code>.
+
+## 27f6ecfd
+# projetos/tsumiki-bot-privacidade.html, projetos/tsumiki-bot-termos.html
+Suporte
+
+## 2bbcfc77
+# projetos/tsumiki-bot-privacidade.html
+🔐 Segurança
+
+## 2c2284f0
+# projetos/tsumiki-bot-privacidade.html
+📊 Estatísticas de uso
+
+## 30913ac9
+# projetos/tsumiki-bot-privacidade.html
+Política de Privacidade
+
+## 30b38b0f
+# projetos/tsumiki-bot-privacidade.html
+<span>3</span>Dados de servidores
+
+## 368399ca
+# projetos/tsumiki-bot-privacidade.html
+Quais dados a Tsumiki usa, por que usa, onde guarda e como você pode pedir pra apagar.
+
+## 387aa929
+# projetos/tsumiki-bot-privacidade.html
+🔔 Notificações (.notificar)
+
+## 3c4d2e12
+# projetos/tsumiki-bot-privacidade.html
+A busca ou link que você pede em <code>.tocar</code> vai para um <b>servidor Lavalink</b>, que procura e transmite o áudio (YouTube, SoundCloud etc.). Pra tocar por <b>link</b>, o bot manda seu <b>ID do Discord ao top.gg</b> só pra conferir se você votou.
+
+## 3dfd9998
+# projetos/tsumiki-bot-privacidade.html
+Nome, <b>idade</b>, cidade/UF, bio e interesses que você escreveu;
+
+## 470aab63
+# projetos/tsumiki-bot-privacidade.html
+Ela vale só para as funções do bot e não substitui a <b>Política de Privacidade do Discord</b>.
+
+## 483446ad
+# projetos/tsumiki-bot-privacidade.html
+Fichas de RPG/campanha (raça, classe, itens, cristais, ouro).
+
+## 53aa61f3
+# projetos/tsumiki-bot-privacidade.html, projetos/tsumiki-bot-termos.html
+← Voltar para o Tsumiki Bot
+
+## 55922652
+# projetos/tsumiki-bot-privacidade.html
+🎵 Música (Lavalink e top.gg)
+
+## 57dbcd63
+# projetos/tsumiki-bot-privacidade.html
+Termos
+
+## 58dd5f42
+# projetos/tsumiki-bot-privacidade.html
+🖼️ Imagens e memes
+
+## 5a836d80
+# projetos/tsumiki-bot-privacidade.html
+Para responder comandos o bot usa seu <b>ID</b>, nome de usuário/apelido e avatar públicos, e IDs de servidor e canal. Quando um comando roda, o servidor de hospedagem registra em log técnico o nome do comando e sua tag, só para achar erros.
+
+## 5b8169a9
+# projetos/tsumiki-bot-privacidade.html
+🔔 Notificações
+
+## 5e5c8cd2
+# projetos/tsumiki-bot-privacidade.html
+Os bancos de dados do bot ficam <b>criptografados em repouso com AES-256-GCM</b>, numa hospedagem privada (Shard Cloud). Só a desenvolvedora tem acesso. Nenhum sistema é 100% invulnerável, mas fazemos o possível.
+
+## 5f1fadaf
+# projetos/tsumiki-bot-privacidade.html
+👩‍💻 Quem cuida do bot
+
+## 5f47da96
+# projetos/tsumiki-bot-privacidade.html
+<b>Não monta</b> perfis de publicidade;
+
+## 62b8e081
+# projetos/tsumiki-bot-privacidade.html
+Saldo virtual, carteira, ações da <code>.bolsa</code>, garagem e veículos;
+
+## 63ed38fa
+# projetos/tsumiki-bot-privacidade.html
+A Tsumiki é desenvolvida e mantida por <b>Tsumiki (TsumikiYuki)</b>. Dúvidas, correções ou pedidos sobre seus dados: <a href="https://discord.gg/6gRttcK2J" target="_blank" rel="noopener">servidor de suporte</a> ou e-mail <a href="mailto:tsumikiprofissional@gmail.com">tsumikiprofissional@gmail.com</a>.
+
+## 648f443d
+# projetos/tsumiki-bot-privacidade.html
+O Discord exige idade mínima (13 anos no Brasil). No <code>.tinder</code> a idade separa menores e adultos, e mentir a idade pode levar à remoção do perfil. Não peça nem envie dados pessoais a desconhecidos.
+
+## 650b47cb
+# projetos/tsumiki-bot-privacidade.html
+© <span id="year"></span> Tsumiki · Privacidade e Proteção de Dados
+
+## 6656b907
+# projetos/tsumiki-bot-privacidade.html
+Quando a Tsumiki entra num servidor, ela manda <b>uma</b> mensagem de apresentação no canal de comandos e anota o ID do servidor, o ID do canal e a data, para não mandar de novo.
+
+## 679e5f20
+# projetos/tsumiki-bot-privacidade.html
+Quando os termos mudam, o bot pode mandar uma DM para o <b>dono de cada servidor</b>. Fica registrado o ID e a tag do dono, o nome e ID do servidor e a data do envio.
+
+## 69c0c97a
+# projetos/tsumiki-bot-privacidade.html
+1. Resumo
+
+## 6b07b19a
+# projetos/tsumiki-bot-privacidade.html
+<span>1</span>Resumo
+
+## 6b4b3ea3
+# projetos/tsumiki-bot-privacidade.html
+<span>4</span>Serviços externos
+
+## 6f93997f
+# projetos/tsumiki-bot-privacidade.html
+🎮 Jogos e buscas
+
+## 7288a16e
+# projetos/tsumiki-bot-privacidade.html
+A foto que você enviar é <b>baixada e guardada no servidor do bot</b> (links do Discord expiram). Sem foto, usamos seu avatar;
+
+## 7780d9e0
+# projetos/tsumiki-bot-privacidade.html
+O Tinder é <b>global</b>: seu perfil pode aparecer para pessoas de outros servidores. Menores de 18 só veem e são vistos por menores de 18; adultos só veem adultos.
+
+## 7abd34b0
+# projetos/tsumiki-bot-privacidade.html
+Política de Privacidade · Tsumiki Bot
+
+## 7d2c9c98
+# projetos/tsumiki-bot-privacidade.html
+📨 Avisos de atualização
+
+## 7ec30542
+# projetos/tsumiki-bot-privacidade.html
+⚠️ <em>A economia é 100% virtual e não vale dinheiro de verdade.</em>
+
+## 82764618
+# projetos/tsumiki-bot-privacidade.html
+🎵 Música
+
+## 86ea46fa
+# projetos/tsumiki-bot-privacidade.html
+Curtidas, superlikes, matches e IDs dos servidores onde você usou.
+
+## 88b09754
+# projetos/tsumiki-bot-privacidade.html
+🧒 Menores de idade
+
+## 89e6ceb7
+# projetos/tsumiki-bot-privacidade.html
+5. Segurança e direitos
+
+## 8ca3fcce
+# projetos/tsumiki-bot-privacidade.html
+O que fica salvo sobre você quando você usa os comandos.
+
+## 8dc09ae5
+# projetos/tsumiki-bot-privacidade.html
+Para saber o que melhorar, o bot conta quantas vezes cada comando foi usado, em que horário e dia (horário de Brasília), e mantém um ranking dos <b>servidores e usuários que mais usam</b> (ID, nome e número de usos, até 600 de cada). Só a desenvolvedora vê isso.
+
+## 91fc58c8
+# projetos/tsumiki-bot-privacidade.html
+⚖️ Seus direitos (LGPD)
+
+## 949b5f00
+# projetos/tsumiki-bot-privacidade.html
+<span>2</span>Seus dados
+
+## 99e2a2b6
+# projetos/tsumiki-bot-privacidade.html
+⏳ Por quanto tempo
+
+## 9f5e3afc
+# projetos/tsumiki-bot-privacidade.html
+Esta política explica quais dados a <b>Tsumiki</b> usa, por que usa, onde guarda e como você pode pedir pra apagar.
+
+## 9f6de37d
+# projetos/tsumiki-bot-privacidade.html
+Memes sugeridos, aprovados ou importados de canais de memes pela desenvolvedora são hospedados no <b>Catbox</b>, com autor e data. Imagens do <code>.upscale</code> e do <code>.tinder</code> são processadas no próprio servidor do bot. Não envie arquivos com dados pessoais.
+
+## a2827903
+# projetos/tsumiki-bot-privacidade.html
+<a href="tsumiki-bot.html">Tsumiki Bot</a> · <a href="tsumiki-bot-termos.html">Termos de Uso</a> · <a href="../index.html">Lunar Neko</a>
+
+## a62e7cf3
+# projetos/tsumiki-bot-privacidade.html
+O <code>.notificar</code> consulta de tempos em tempos o RSS do <b>YouTube</b>, a API da <b>Twitch</b>, o <b>Bluesky</b> e os sites RSS cadastrados. Só o canal/endereço configurado é enviado, nenhum dado de membros.
+
+## a6ff13e2
+# projetos/tsumiki-bot-privacidade.html
+4. Serviços externos
+
+## a7b8830c
+# projetos/tsumiki-bot-privacidade.html
+🎮 Contas de jogo (.gamer)
+
+## aac30758
+# projetos/tsumiki-bot-privacidade.html
+<span>5</span>Segurança e direitos
+
+## aeffcb94
+# projetos/tsumiki-bot-privacidade.html
+Algumas funções precisam buscar coisas fora do Discord. Enviamos só o necessário.
+
+## b834f9c4
+# projetos/tsumiki-bot-privacidade.html
+🛡 Tsumiki Bot
+
+## b9671e94
+# projetos/tsumiki-bot-privacidade.html
+🪪 Dados do Discord
+
+## c0a37843
+# projetos/tsumiki-bot-privacidade.html
+Configurações e registros ligados ao servidor, não a uma pessoa.
+
+## c1d342c7
+# projetos/tsumiki-bot-privacidade.html
+2. Seus dados
+
+## c6ca1e6c
+# projetos/tsumiki-bot-privacidade.html
+💰 Perfil, economia e jogos
+
+## c88f5cec
+# projetos/tsumiki-bot-privacidade.html
+A fila, o volume e o loop ficam só na memória enquanto a música toca. Nada disso é salvo.
+
+## c919e919
+# projetos/tsumiki-bot-privacidade.html
+Os dados ficam enquanto forem úteis para a função (seu perfil, seu progresso, a configuração do servidor). A staff pode apagar uma notificação com <code>.notificar remover</code>. Partidas e música não são guardadas.
+
+## cd621276
+# projetos/tsumiki-bot-privacidade.html
+Nível, XP, bio, títulos e cores do perfil;
+
+## cec5a350
+# projetos/tsumiki-bot-privacidade.html, projetos/tsumiki-bot-termos.html
+Seções
+
+## d08c6ae4
+# projetos/tsumiki-bot-privacidade.html
+<b>Não grava</b> áudio dos canais de voz (na música ela só envia som).
+
+## d76a4d6d
+# projetos/tsumiki-bot-privacidade.html
+Partidas rápidas (<code>.21</code>, <code>.adivinhe</code>, <code>.hunger</code>, <code>.calc</code>...) ficam só na memória e somem quando acabam.
+
+## d83982c6
+# projetos/tsumiki-bot-privacidade.html
+🚫 O que a Tsumiki NÃO faz
+
+## df2a98f2
+# projetos/tsumiki-bot-privacidade.html
+<b>Não lê nem guarda</b> as conversas do servidor: ela só olha mensagens que começam com o prefixo <code>.</code> ou comandos de barra;
+
+## e6f0ac97
+# projetos/tsumiki-bot-privacidade.html, projetos/tsumiki-bot-termos.html
+Última atualização: 4 de dezembro de 2026
+
+## eb31b78e
+# projetos/tsumiki-bot-privacidade.html
+👋 Boas-vindas
+
+## eef5ff46
+# projetos/tsumiki-bot-privacidade.html
+<em>Não coloque no perfil nada que você não queira mostrar.</em>
+
+## f0a50f2e
+# projetos/tsumiki-bot-privacidade.html
+💞 Tinder (opcional)
+
+## fb70bfab
+# projetos/tsumiki-bot-privacidade.html
+Só existe se você criar um perfil em <code>.tinder</code>:
+
+## fc5c69e3
+# projetos/tsumiki-bot-privacidade.html
+Você pode pedir <b>confirmação, acesso, correção ou exclusão</b> dos seus dados. Abra um ticket no <a href="https://discord.gg/6gRttcK2J" target="_blank" rel="noopener">servidor de suporte</a> ou mande e-mail com seu <b>ID do Discord</b>. Algumas coisas você mesmo apaga: <code>.gamer desvincular tudo</code> e <code>.tinder apagar</code> (apaga o perfil, a foto e os matches).
+
+## fff0095f
+# projetos/tsumiki-bot-privacidade.html
+Quando a staff configura <code>.notificar</code>, o bot guarda: o canal do YouTube/Twitch/Bluesky ou link RSS, o <b>ID do canal do Discord</b> onde avisar, a mensagem personalizada, <b>quem criou e quando</b>, e a lista de vídeos/lives já avisados (pra não repetir).
+
+## 02d475a4
+# projetos/tsumiki-bot-termos.html
+<span>3</span>Administradores
+
+## 03a71785
+# projetos/tsumiki-bot-termos.html
+15. Acesso aos servidores
+
+## 03af7090
+# projetos/tsumiki-bot-termos.html
+⚙️ Funcionamento
+
+## 0c38f2b7
+# projetos/tsumiki-bot-termos.html
+Quem adiciona o bot escolhe as permissões dele e cuida da moderação do próprio servidor. Se não concordar com estes termos, é só remover o bot, sem problema nenhum.
+
+## 0cb23287
+# projetos/tsumiki-bot-termos.html
+📘 Começo
+
+## 102a35da
+# projetos/tsumiki-bot-termos.html
+3. Administradores
+
+## 103a9c46
+# projetos/tsumiki-bot-termos.html
+Dúvidas, denúncias ou sugestões: <a href="https://discord.gg/6gRttcK2J" target="_blank" rel="noopener">servidor de suporte</a>. Sobre seus dados, veja <a href="tsumiki-bot-privacidade.html"><code>.politica</code></a>.
+
+## 119ed08c
+# projetos/tsumiki-bot-termos.html
+O bot segue os <a href="https://discord.com/terms" target="_blank" rel="noopener">Termos de Serviço do Discord</a>, a <a href="https://discord.com/developers/docs/policies-and-agreements/developer-policy" target="_blank" rel="noopener">Política de Desenvolvedores do Discord</a> e a LGPD.
+
+## 11daab0c
+# projetos/tsumiki-bot-termos.html
+<span>16</span>Suspensão
+
+## 18fc3c56
+# projetos/tsumiki-bot-termos.html
+Estes termos podem mudar para acompanhar novas funções ou regras. A data no topo mostra a última versão. Continuar usando o bot depois de uma mudança significa que você concorda com a nova versão.
+
+## 21707797
+# projetos/tsumiki-bot-termos.html
+Termos de Uso
+
+## 240ed381
+# projetos/tsumiki-bot-termos.html
+<span>14</span>Métricas
+
+## 26718cf6
+# projetos/tsumiki-bot-termos.html
+<a href="tsumiki-bot.html">Tsumiki Bot</a> · <a href="tsumiki-bot-privacidade.html">Política de Privacidade</a> · <a href="../index.html">Lunar Neko</a>
+
+## 270bf6a0
+# projetos/tsumiki-bot-termos.html
+10. Tinder
+
+## 2b3fa4c5
+# projetos/tsumiki-bot-termos.html
+🧩 Funções específicas
+
+## 2e7b0af7
+# projetos/tsumiki-bot-termos.html
+Termos de Uso · Tsumiki Bot
+
+## 2ff1ee58
+# projetos/tsumiki-bot-termos.html
+5. Conteúdo
+
+## 3736920c
+# projetos/tsumiki-bot-termos.html
+📘 Tsumiki Bot
+
+## 40e64c99
+# projetos/tsumiki-bot-termos.html
+<span>2</span>Quem pode usar
+
+## 47845444
+# projetos/tsumiki-bot-termos.html
+11. Boas-vindas e avisos
+
+## 4ad4f2e5
+# projetos/tsumiki-bot-termos.html
+1. O que é a Tsumiki
+
+## 4af96b37
+# projetos/tsumiki-bot-termos.html
+📌 Fim
+
+## 4ddcb42a
+# projetos/tsumiki-bot-termos.html
+<span>1</span>O que é a Tsumiki
+
+## 4f5fb498
+# projetos/tsumiki-bot-termos.html
+<span>12</span>Manutenção e mudanças
+
+## 4fe9b51d
+# projetos/tsumiki-bot-termos.html
+Usuários ou servidores que quebrarem estes termos ou as regras do Discord podem perder acesso a comandos ou ao bot inteiro, e ter seus dados do bot apagados.
+
+## 51b34f07
+# projetos/tsumiki-bot-termos.html
+<span>💌</span>Contato
+
+## 5781f784
+# projetos/tsumiki-bot-termos.html
+4. Uso abusivo
+
+## 5a46f854
+# projetos/tsumiki-bot-termos.html
+18. Conformidade
+
+## 5f878362
+# projetos/tsumiki-bot-termos.html
+Um bot de Discord com jogos, economia virtual, social (<code>.ship</code>, <code>.tinder</code>), música, utilidades (<code>.calc</code>, <code>.notificar</code>...) e mais. Ela responde a comandos com o prefixo <code>.</code> e também aos comandos de barra do Discord.
+
+## 604c67ac
+# projetos/tsumiki-bot-termos.html
+<span>9</span>Notificações
+
+## 642694b3
+# projetos/tsumiki-bot-termos.html
+<span>11</span>Boas-vindas e avisos
+
+## 64695d23
+# projetos/tsumiki-bot-termos.html
+Spam de comandos, automação (selfbot, macro) ou tentar derrubar o bot;
+
+## 67ccc32c
+# projetos/tsumiki-bot-termos.html
+9. Notificações
+
+## 67f87354
+# projetos/tsumiki-bot-termos.html
+O bot não cria convites e a desenvolvedora não entra em servidores através dele. Ela só entra num servidor se for convidada pela própria staff, por exemplo para dar suporte.
+
+## 6a156178
+# projetos/tsumiki-bot-termos.html
+© <span id="year"></span> Tsumiki · Termos de Uso
+
+## 6ecca3fd
+# projetos/tsumiki-bot-termos.html
+<span>4</span>Uso abusivo
+
+## 7c10bea4
+# projetos/tsumiki-bot-termos.html
+<span>10</span>Tinder
+
+## 7cc3fc11
+# projetos/tsumiki-bot-termos.html
+Moedas, ações, carros e itens são só de brincadeira e não valem dinheiro real. É proibido vender ou comprar coisas do bot por dinheiro de verdade. Saldos podem ser ajustados para corrigir bugs ou abusos.
+
+## 7f2c922a
+# projetos/tsumiki-bot-termos.html
+<span>7</span>Comandos da staff
+
+## 82750206
+# projetos/tsumiki-bot-termos.html
+Explorar bugs pra ganhar moedas, itens ou vantagem. Achou um bug? Avise no suporte;
+
+## 8507bad8
+# projetos/tsumiki-bot-termos.html
+O <code>.tocar</code> toca áudio no canal de voz usando servidores Lavalink. Buscar pelo nome é livre; tocar por link exige um voto no top.gg (vale 12h). A disponibilidade depende desses servidores e das plataformas de música. Use só conteúdo que você tem o direito de ouvir.
+
+## 8a09f60b
+# projetos/tsumiki-bot-termos.html
+Privacidade
+
+## 90be6ca7
+# projetos/tsumiki-bot-termos.html
+<span>6</span>Economia virtual
+
+## 912ec2e3
+# projetos/tsumiki-bot-termos.html
+A Tsumiki é um projeto feito com carinho, sem garantia de funcionar 24h. Ela depende do Discord, da hospedagem e de serviços externos, que podem cair ou mudar.
+
+## 924d47ae
+# projetos/tsumiki-bot-termos.html
+O <code>.tinder</code> é global: seu perfil pode aparecer pra gente de outros servidores. A idade é obrigatória e separa os grupos: menores de 18 só veem menores de 18, e adultos só veem adultos. Mentir a idade, usar foto de outra pessoa ou assediar alguém pode levar à remoção do perfil e ao bloqueio no bot.
+
+## 93752a3d
+# projetos/tsumiki-bot-termos.html
+Comandos como <code>.clear</code>, <code>.pv</code> e <code>.notificar</code> exigem permissão no servidor. A staff que os usa é responsável pelo que manda (por exemplo, DMs em massa com <code>.pv</code> precisam respeitar as regras do Discord).
+
+## 93c8084f
+# projetos/tsumiki-bot-termos.html
+7. Comandos da staff
+
+## 9f749251
+# projetos/tsumiki-bot-termos.html
+8. Música
+
+## a498671b
+# projetos/tsumiki-bot-termos.html
+Não é permitido colocar no bot (perfis do <code>.tinder</code>, memes, bios, mensagens do <code>.notificar</code>) conteúdo ilegal, sexual envolvendo menores, de ódio, ou dados pessoais de outra pessoa.
+
+## a9b9b509
+# projetos/tsumiki-bot-termos.html
+O bot recebe atualizações a qualquer momento: comandos podem ser criados, mudados, pausados ou removidos, e ele pode entrar em modo manutenção pra corrigir problemas.
+
+## ab0df7b5
+# projetos/tsumiki-bot-termos.html
+Pra todo mundo se divertir, algumas coisas não são permitidas:
+
+## b47e20fb
+# projetos/tsumiki-bot-termos.html
+<span>13</span>Disponibilidade
+
+## b6f89419
+# projetos/tsumiki-bot-termos.html
+<span>18</span>Conformidade
+
+## b788ebf9
+# projetos/tsumiki-bot-termos.html
+2. Quem pode usar
+
+## b8505c5c
+# projetos/tsumiki-bot-termos.html
+<span>5</span>Conteúdo
+
+## ba1e31ce
+# projetos/tsumiki-bot-termos.html
+17. Mudanças nos termos
+
+## bff5e02e
+# projetos/tsumiki-bot-termos.html
+12. Manutenção e mudanças
+
+## c03749c8
+# projetos/tsumiki-bot-termos.html
+Usar o bot pra assediar, ameaçar ou expor outras pessoas.
+
+## c2af3b08
+# projetos/tsumiki-bot-termos.html
+Como a Tsumiki funciona e o que é esperado de quem usa o bot no Discord.
+
+## d3dab255
+# projetos/tsumiki-bot-termos.html
+16. Suspensão
+
+## d87fcb01
+# projetos/tsumiki-bot-termos.html
+A desenvolvedora vê estatísticas gerais de uso (comandos mais usados, horários, servidores e usuários mais ativos) para decidir o que melhorar. Detalhes na <a href="tsumiki-bot-privacidade.html"><code>.politica</code></a>.
+
+## e01f9602
+# projetos/tsumiki-bot-termos.html
+<span>17</span>Mudanças nos termos
+
+## e2d87dba
+# projetos/tsumiki-bot-termos.html
+13. Disponibilidade
+
+## e3fd16ef
+# projetos/tsumiki-bot-termos.html
+6. Economia virtual
+
+## ea6208c3
+# projetos/tsumiki-bot-termos.html
+14. Métricas
+
+## ef315fc5
+# projetos/tsumiki-bot-termos.html
+<span>15</span>Acesso aos servidores
+
+## f0ca3166
+# projetos/tsumiki-bot-termos.html
+Ao entrar num servidor, a Tsumiki manda uma mensagem de apresentação no canal de comandos. Quando estes termos mudam, ela pode avisar o dono do servidor por DM.
+
+## f4b93399
+# projetos/tsumiki-bot-termos.html
+📏 Regras de uso
+
+## f5a6df12
+# projetos/tsumiki-bot-termos.html
+<span>8</span>Música
+
+## f694dd8e
+# projetos/tsumiki-bot-termos.html
+Qualquer pessoa que siga os Termos de Serviço e Diretrizes do Discord, incluindo a idade mínima exigida por ele. Alguns comandos têm regras próprias de idade (veja a parte <a href="#musica">Funções específicas</a>).
+
+## f85026c9
+# projetos/tsumiki-bot-termos.html
+Estes termos explicam como a Tsumiki funciona e o que é esperado de quem usa.
+
+## fb4ea359
+# projetos/tsumiki-bot-termos.html
+O <code>.notificar</code> avisa quando sai vídeo, live ou post novo (YouTube, Twitch, Bluesky, RSS). Ele confere de tempos em tempos, então pode haver atraso, e pode falhar se a plataforma mudar ou ficar fora do ar.
+
+## fbe07c76
+# projetos/tsumiki-bot-termos.html
+Ao adicionar ou usar o bot, você concorda com eles e com a nossa <a href="tsumiki-bot-privacidade.html">política de privacidade</a>.
+
+## 005ba5ef
+# projetos/tsumiki-bot.html
+Duelo multiplayer
+
+## 0263f25d
+# projetos/tsumiki-bot.html
+Versão 11.0 「Deredere」 <small>Mais recente</small>
+
+## 03668d0e
+# projetos/tsumiki-bot.html
+Tinder no Discord
+
+## 0493a9f1
+# projetos/tsumiki-bot.html
+<b><code>.shitori</code>:</b> jogo de palavras inspirado no <a class="inline-link" href="https://youtu.be/uMvGtf60-pU" target="_blank" rel="noopener">Shiritori</a>, popularizado por No Game No Life. Cada palavra precisa começar com a última letra da anterior, sem repetir.
+
+## 053df91b
+# projetos/tsumiki-bot.html
+Aviso de vídeo novo
+
+## 0771f853
+# projetos/tsumiki-bot.html
+Avaliar no Top.gg
+
+## 081113eb
+# projetos/tsumiki-bot.html
+Pesquise animes e mangás com sinopse em português, capas HD, trailer e navegador de temporadas integrado.
+
+## 0882bbdb
+# projetos/tsumiki-bot.html
+<b>Comandos com <code>/</code>:</b> todos os comandos agora também funcionam com <code>/</code>, com opções prontas. O <code>.</code> continua igualzinho.
+
+## 091c7d20
+# projetos/tsumiki-bot.html
+<b><code>.adivinhe</code>:</b> jogo de adivinhar o número com régua que vai fechando a cada chute e termômetro de quente ou frio. Tem 3 níveis (fácil de 1 a 50, normal de 1 a 100 e difícil de 1 a 1000), botão de dica (custa uma tentativa) e botão de desistir. Use <code>.adivinhe todos</code> para abrir uma rodada para o chat inteiro, onde quem acertar primeiro leva, e <code>.adivinhe ranking</code> para ver quem mais ganhou no servidor.
+
+## 0c3e00fe
+# projetos/tsumiki-bot.html
+Comandos
+
+## 106389fa
+# projetos/tsumiki-bot.html
+Versão 6.0
+
+## 10f490cc
+# projetos/tsumiki-bot.html
+<b><code>.meme</code>:</b> agora puxa imagens e vídeos de qualquer servidor.
+
+## 16da19a3
+# projetos/tsumiki-bot.html
+Ficha detalhada do servidor atual com estatísticas de membros, canais, boosts e links de mídia.
+
+## 1ca2c84d
+# projetos/tsumiki-bot.html
+Comandos que você dificilmente encontra reunidos em outro bot.
+
+## 1d684e66
+# projetos/tsumiki-bot.html
+<b><code>.profile</code>:</b> novo comando para visualizar o perfil de usuários.
+
+## 1f187db2
+# projetos/tsumiki-bot.html
+<strong>E ainda:</strong> ship, beijos, abraços e outras interações, letras de música traduzidas com o <code>.spotifly</code>, corrida de carros tunados, Jogos Vorazes, bolsa de valores com ações da B3, Adivinhe o Número, Blackjack, Forca, Quiz, Trivia, Caça-Níquel e muito mais.
+
+## 21b0967a
+# projetos/tsumiki-bot.html
+Foco em diversão e comunidade.
+
+## 22ed8ab1
+# projetos/tsumiki-bot.html
+A versão mais carinhosa da Tsumiki: agora ela entra na call com você, avisa quando seu criador favorito posta e ficou ainda mais bonita.
+
+## 258a50aa
+# projetos/tsumiki-bot.html
+Comandos de informações e utilidades
+
+## 25afe53b
+# projetos/tsumiki-bot.html
+<b><code>.hug e .pat</code>:</b> abraços e cafunés funcionando certinho.
+
+## 269ab831
+# projetos/tsumiki-bot.html
+Novos comandos, um sistema de memes reformulado e várias melhorias de informação.
+
+## 2c56a3fe
+# projetos/tsumiki-bot.html
+A Tsumiki não para de crescer. Veja o que mudou em cada versão.
+
+## 2ce911ed
+# projetos/tsumiki-bot.html
+<b><code>.investidor</code>:</b> novo comando para investir na bolsa de valores, ainda em testes para a futura economia do bot.
+
+## 2dbc2fd2
+# projetos/tsumiki-bot.html
+online
+
+## 2e58b918
+# projetos/tsumiki-bot.html
+<b><code>.upscale</code>:</b> voltou a funcionar, mas ainda precisa de alguns ajustes.
+
+## 2ee680aa
+# projetos/tsumiki-bot.html
+Letras de músicas compatíveis, com tradução para o português brasileiro quando desejado.
+
+## 2fa5b96b
+# projetos/tsumiki-bot.html
+Adicionar ao Discord
+
+## 31e36c81
+# projetos/tsumiki-bot.html
+O que só a Tsumiki faz
+
+## 32dabe16
+# projetos/tsumiki-bot.html
+Enfrente outros jogadores em batalhas estratégicas usando ações e defesa em tempo real. Um dos sistemas de PvP mais completos em bots brasileiros.
+
+## 3a215daf
+# projetos/tsumiki-bot.html
+<b><code>.la ele</code>:</b> para quando alguém for lá ele.
+
+## 40544736
+# projetos/tsumiki-bot.html
+<b><code>.bolsa</code>:</b> ações reais da B3, compradas e vendidas com as moedas da sua carteira. O pregão funciona das 10h às 17h (horário de Brasília), igual à bolsa de verdade.
+
+## 41113e18
+# projetos/tsumiki-bot.html
+<a href="tsumiki-bot-termos.html">📘 Termos de Uso</a> · <a href="tsumiki-bot-privacidade.html">🛡 Política de Privacidade</a>
+
+## 4122fdce
+# projetos/tsumiki-bot.html
+<b>Host 24/7:</b> agora a Tsumiki fica online o tempo todo, 24 horas por dia, 7 dias por semana.
+
+## 48a9e4fc
+# projetos/tsumiki-bot.html
+Versão 11.0
+
+## 5023e332
+# projetos/tsumiki-bot.html
+RPG com ficha
+
+## 5035ee80
+# projetos/tsumiki-bot.html
+<b><code>.help</code>:</b> totalmente aprimorado para facilitar a navegação.
+
+## 510c9220
+# projetos/tsumiki-bot.html
+<b><code>.mal</code>:</b> otimizações internas e melhor desempenho na busca do MyAnimeList.
+
+## 5212d241
+# projetos/tsumiki-bot.html
+Já são 23 servidores se divertindo com ela. O seu pode ser o próximo! 🌸
+
+## 5863f5bb
+# projetos/tsumiki-bot.html
+✦ Grimório Neko
+
+## 5a29f323
+# projetos/tsumiki-bot.html
+Shiritori
+
+## 5a4f3c7a
+# projetos/tsumiki-bot.html
+Tsumiki Bot · Lunar Neko
+
+## 5afd9370
+# projetos/tsumiki-bot.html
+<b><code>.duelo</code>:</b> grande atualização visual e de gameplay. Cada jogador só pode se defender 3 vezes seguidas (adeus partidas travadas!), as informações foram reorganizadas e uma mensagem de status mostra o resultado completo no final.
+
+## 5c7fbf76
+# projetos/tsumiki-bot.html
+<b><code>.spotifly</code>:</b> acesso às letras de músicas compatíveis, com tradução para o português brasileiro quando desejado.
+
+## 5d12b80d
+# projetos/tsumiki-bot.html
+Com o <code>.gamer</code>, gere um card de perfil em imagem com seus jogos: Valorant, osu!, Genshin, LoL, Minecraft, Roblox, Dota 2, Overwatch 2 e mais, com contas vinculadas pelo <code>.gamer vincular</code>.
+
+## 5d39deee
+# projetos/tsumiki-bot.html
+Ver no Top.gg
+
+## 5d93a398
+# projetos/tsumiki-bot.html
+A Tsumiki passa a ficar online 24/7 e o duelo ganha uma grande reformulação.
+
+## 5de1405d
+# projetos/tsumiki-bot.html
+<b><code>.steam</code>:</b> agora busca informações em português, incluindo jogadores ativos.
+
+## 5e695fd5
+# projetos/tsumiki-bot.html
+Desenvolvido por uma criadora brasileira.
+
+## 605537c8
+# projetos/tsumiki-bot.html
+Ficha digital completa de um usuário com badges, cargos, permissões, conexões, multimídia e economia.
+
+## 623dd320
+# projetos/tsumiki-bot.html
+<b><code>.ship</code>:</b> card no estilo das redes sociais antigas, com porcentagem que muda todo dia. Agora dá para pedir em namoro, deixar depoimento e até dar um fora, e o casal oficial ganha um card só dele.
+
+## 635624a5
+# projetos/tsumiki-bot.html
+<b><code>.gamer</code>:</b> card de perfil gerado em imagem, mais jogos suportados e contas vinculadas com <code>.gamer vincular</code>.
+
+## 63573c15
+# projetos/tsumiki-bot.html
+Transforme seu servidor em um lugar onde sempre existe algo para fazer.
+
+## 6bcd57a7
+# projetos/tsumiki-bot.html
+<b><code>.21</code>:</b> Blackjack com mesa desenhada e baralho de verdade, botão de Dobrar, estatísticas com <code>.21 stats</code> e tema fofo opcional com <code>.21 tema kawaii</code>.
+
+## 6d2a3b3e
+# projetos/tsumiki-bot.html
+<b><code>.steam</code>:</b> reformulado, com cards bonitos de jogo e de perfil e o novo <code>.steam ofertas</code> com as promoções do dia. Agora também há um bloqueador: jogos +18 só aparecem em canais marcados como NSFW.
+
+## 6d7fcdae
+# projetos/tsumiki-bot.html
+Uma das maiores atualizações da Tsumiki até agora: quase todos os comandos de diversão foram refeitos do zero, com visual novo em imagem, mais interação e menos bugs.
+
+## 6ff7b512
+# projetos/tsumiki-bot.html
+Recursos inspirados na cultura gamer e otaku.
+
+## 71f84a79
+# projetos/tsumiki-bot.html
+<b><code>.21</code>:</b> novo Blackjack para testar sua sorte no mini-cassino do servidor.
+
+## 732cb4de
+# projetos/tsumiki-bot.html
+Pegou alguém larpando? O <code>.larp @amigo</code> gera a ficha de LARPER DETECTADO e abre um júri de 30 segundos no chat: culpado ou inocente. Depois é só conferir a ficha criminal.
+
+## 76290078
+# projetos/tsumiki-bot.html
+<strong class="tl-label">Correções</strong>
+
+## 7702c048
+# projetos/tsumiki-bot.html
+Aprimora e dobra a resolução de uma imagem (2x) com filtro de nitidez direto na memória.
+
+## 77b93c87
+# projetos/tsumiki-bot.html
+Mostra há quanto tempo o bot está ligado.
+
+## 7a76b371
+# projetos/tsumiki-bot.html
+<b><code>.steam</code>:</b> novo comando para buscar informações de jogos direto da Steam.
+
+## 7ae07461
+# projetos/tsumiki-bot.html
+Versão 10.1
+
+## 7b3138ee
+# projetos/tsumiki-bot.html
+Ajustes em comandos existentes, novos recursos de entretenimento e melhorias importantes na segurança dos dados.
+
+## 7cb5e03a
+# projetos/tsumiki-bot.html
+<b><code>.tinder</code>:</b> cara de app de namoro de verdade, com card de foto grande, idade, cidade e interesses em etiquetas. Interesses em comum brilham em rosa, e quem te deu superlike aparece primeiro. Novo formulário de perfil e os comandos <code>.tinder foto</code>, <code>.tinder desfazer @pessoa</code> e <code>.tinder apagar</code>. Ficou mais seguro: só aparecem perfis do mesmo servidor, e menores de 18 só veem menores de 18.
+
+## 7ff50033
+# projetos/tsumiki-bot.html
+<b><code>.corrida</code>:</b> recebeu alterações, mas ainda pode travar em softlocks em algumas partidas. A correção completa está pendente.
+
+## 81eb675c
+# projetos/tsumiki-bot.html
+Tsumiki Bot: o bot de Discord da Lunar Neko com duelos PvP, minijogos, ship, busca de animes do Mal Traduzido e muito mais.
+
+## 8384392a
+# projetos/tsumiki-bot.html
+<b><code>.book</code>:</b> visual limpinho, com sinopse, gêneros e nota em estrelas.
+
+## 855558d3
+# projetos/tsumiki-bot.html
+<b><code>.laele</code>:</b> visual novo, botão de revide, ranks de suspeita e placar de quem mais te deu Lá Ele.
+
+## 88d53bb1
+# projetos/tsumiki-bot.html
+Versão 7.0
+
+## 8a565485
+# projetos/tsumiki-bot.html
+Monte sua ficha com raça, classe, equipamentos, cristais e inventário. O progresso fica salvo para a aventura continuar.
+
+## 8b9b180d
+# projetos/tsumiki-bot.html
+<b><code>.larp</code>:</b> seu amigo está larpando? Agora ele vai a julgamento. <code>.larp @amigo</code> gera a ficha de LARPER DETECTADO e abre um júri de 30 segundos no chat (culpado ou inocente), <code>.larp</code> sozinho é para confessar e <code>.larp ficha @amigo</code> mostra a ficha criminal e o rank de larper.
+
+## 8d183383
+# projetos/tsumiki-bot.html
+<b><code>.uptime</code>:</b> arrumado e com visual refeito.
+
+## 8d6cc552
+# projetos/tsumiki-bot.html
+Bot com jogos diferentes, a Tsumiki é um bot que você não viu ainda! 🌸
+
+## 8df7e253
+# projetos/tsumiki-bot.html
+Avatar do Tsumiki Bot
+
+## 8e903187
+# projetos/tsumiki-bot.html
+Card com cara de app de namoro de verdade: foto grande, idade, cidade e interesses. Os interesses em comum brilham em rosa e quem te deu superlike aparece primeiro. Só perfis do mesmo servidor, e menores de 18 só veem menores de 18.
+
+## 92d20395
+# projetos/tsumiki-bot.html
+<b><code>.ship</code>:</b> visual melhorado para shippar crushes de forma mais bonitinha.
+
+## 9612a82f
+# projetos/tsumiki-bot.html
+Julgamento de larpers
+
+## 980b3c13
+# projetos/tsumiki-bot.html
+Com o <code>.tocar</code>, a Tsumiki entra na call e toca pelo nome da música, sem precisar de link. Tem painel com botões, fila, volume até 150% e loop da música ou da fila inteira.
+
+## 99dff6c9
+# projetos/tsumiki-bot.html
+O único bot brasileiro capaz de encontrar animes usando os nomes do famoso site Mal Traduzido. Procurou pelo nome errado? A Tsumiki entende.
+
+## 9d812ab5
+# projetos/tsumiki-bot.html
+<b><code>.serverinfo e .userinfo</code>:</b> agora exibem muito mais informações.
+
+## a0737a47
+# projetos/tsumiki-bot.html
+<b><code>.meme</code>:</b> sistema completamente reformulado, agora funciona como uma comunidade.
+
+## a2b497f4
+# projetos/tsumiki-bot.html
+Consulte jogos na loja, veja as promoções do dia com <code>.steam ofertas</code> ou exiba perfis estilizados da Comunidade Steam. Jogos +18 só aparecem em canais NSFW.
+
+## aaf6c376
+# projetos/tsumiki-bot.html
+<b>Desenvolvimento:</b> alguns comandos exclusivos de desenvolvimento foram removidos.
+
+## ab1a54fc
+# projetos/tsumiki-bot.html
+<strong class="tl-label">Melhorias</strong>
+
+## acf14226
+# projetos/tsumiki-bot.html
+<b><code>.ship</code>:</b> vários novos GIFs no estilo Orkut para deixar os resultados mais divertidos.
+
+## ad2e461b
+# projetos/tsumiki-bot.html
+<b><code>.mal</code>:</b> finalmente corrigido após a troca da API utilizada.
+
+## ae86a5e9
+# projetos/tsumiki-bot.html
+servidores
+
+## aeb1cf0e
+# projetos/tsumiki-bot.html
+Toca música na call pelo nome ou por link (link liberado por 12h para quem votar na Tsumiki no top.gg). Painel com botões, e os comandos <code>.pular</code>, <code>.pausar</code>, <code>.parar</code>, <code>.fila</code>, <code>.volume</code> e <code>.loop</code>.
+
+## af2122b3
+# projetos/tsumiki-bot.html
+✦ Recursos exclusivos
+
+## b00358d9
+# projetos/tsumiki-bot.html
+Diversão de verdade para o seu servidor
+
+## b0aa4526
+# projetos/tsumiki-bot.html
+Pesquisa livros na Open Library com sinopse traduzida, gêneros, nota em estrelas, capas em alta definição e seleção interativa.
+
+## b0c5f7f8
+# projetos/tsumiki-bot.html
+Card de perfil em imagem de um jogador em vários jogos (vincule contas com <code>.gamer vincular</code>): Valorant, osu!, Honkai: Star Rail, Brawlhalla, Genshin, LoL, Minecraft, Roblox, Chess.com, Lichess, Dota 2 e Overwatch 2.
+
+## b13aab84
+# projetos/tsumiki-bot.html
+Central interativa de feitiços do Grimório Neko, ou as instruções de uso de um comando específico.
+
+## b13cf157
+# projetos/tsumiki-bot.html
+<b><code>.userinfo</code>:</b> visual renovado, com informações mais organizadas.
+
+## b32c1ddb
+# projetos/tsumiki-bot.html
+Exibe os Termos de Uso, Política de Operação e Governança do bot. <a class="inline-link" href="tsumiki-bot-termos.html">Ler aqui →</a>
+
+## b57e5a61
+# projetos/tsumiki-bot.html
+Exibe a Política de Privacidade e Tratamento de Dados do bot. <a class="inline-link" href="tsumiki-bot-privacidade.html">Ler aqui →</a>
+
+## b87b29c9
+# projetos/tsumiki-bot.html
+Avisa no canal que você quiser quando sai vídeo no YouTube, live na Twitch, post no Bluesky ou RSS, com mensagem personalizada. Use <code>.notificar ajuda</code> para ver tudo.
+
+## ba3791fa
+# projetos/tsumiki-bot.html
+<b><code>.notificar</code>:</b> nunca mais perca um vídeo. A Tsumiki avisa no canal que você quiser quando sai vídeo novo no YouTube, e você escolhe se quer os Shorts ou não (<code>.notificar shorts 1 não</code>). Também funciona com live na Twitch, Bluesky e RSS (blogs, sites e Reddit), tudo no mesmo servidor, com até 15 avisos por servidor, cada um com canal e mensagem próprios. A mensagem fica do seu jeito com <code>{autor}</code>, <code>{titulo}</code>, <code>{link}</code>, <code>{tipo}</code> e <code>{everyone}</code>. Tem botão de testar, e ela não anuncia vídeo antigo, só o que sair dali pra frente. Use <code>.notificar ajuda</code> para ver tudo.
+
+## bdfb6524
+# projetos/tsumiki-bot.html
+<b><code>.tocar</code>:</b> música na call! Pesquise pelo nome, sem precisar de link, com <code>.tocar nome da música</code>. Link também funciona para quem votar na Tsumiki no top.gg (o voto vale por 12h). Tem painel com botões de pausar, pular, parar, repetir e ver a fila, sem precisar digitar nada, além de fila, volume até 150% e loop da música ou da fila inteira. Comandos: <code>.pular</code>, <code>.pausar</code>, <code>.parar</code>, <code>.fila</code>, <code>.volume</code> e <code>.loop</code>.
+
+## be39359c
+# projetos/tsumiki-bot.html
+<strong class="tl-label">Segurança</strong>
+
+## bf768fd2
+# projetos/tsumiki-bot.html
+Música na call
+
+## bfebdb85
+# projetos/tsumiki-bot.html
+Animes do Mal Traduzido
+
+## c1a3326b
+# projetos/tsumiki-bot.html
+Mostra os servidores em que a Tsumiki está presente, com páginas navegáveis.
+
+## c3b82a3e
+# projetos/tsumiki-bot.html
+<b><code>.hunger</code>:</b> Jogos Vorazes com colheita para entrar na arena (dá para completar com gente do servidor), rodadas narradas com muito mais frases, patrocínio da plateia, card do campeão e <code>.hunger ranking</code> com as vitórias e kills do servidor.
+
+## c40ca11b
+# projetos/tsumiki-bot.html
+A maioria dos bots oferece moderação, música e comandos básicos. O Tsumiki Bot nasceu para fazer algo diferente: criar diversão, competição e interação real entre os membros do seu servidor.
+
+## c5335111
+# projetos/tsumiki-bot.html
+<b><code>.tinder</code>:</b> comando criado, ainda em beta, mas já dá pra testar!
+
+## c70b0a7f
+# projetos/tsumiki-bot.html
+Versão 8.0.1
+
+## c9e25ca2
+# projetos/tsumiki-bot.html
+comandos de utilidade
+
+## cda5bdfa
+# projetos/tsumiki-bot.html
+Novos jogos, o Tinder em beta e vários comandos consertados.
+
+## cde41ffd
+# projetos/tsumiki-bot.html
+<b><code>.corrida</code>:</b> seu carro agora aparece desenhado do jeito que você tunou (pintura, neon, rodas, aerofólio, adesivo e rebaixado), e na oficina dá para ver a peça no carro antes de comprar. A corrida ficou mais justa: reta usa potência, curva usa aderência e largada usa torque, o rival vem no seu nível e cada botão mostra a chance de dar certo. Perder agora custa só a gasolina, há 9 chefes da cidade para derrotar com <code>.corrida chefe</code> e, no <code>.corrida vs</code>, a aposta fica travada até a bandeirada, sem calote.
+
+## cf018bde
+# projetos/tsumiki-bot.html
+Feito com carinho, por uma criadora brasileira
+
+## d21819a4
+# projetos/tsumiki-bot.html
+<b><code>.tinder</code>:</b> as fotos não somem mais depois de um dia, e o reset não apaga mais suas curtidas.
+
+## d3e1229c
+# projetos/tsumiki-bot.html
+<b><code>.banner</code>:</b> agora consegue puxar o banner do usuário pelo ID.
+
+## d5ca4e17
+# projetos/tsumiki-bot.html
+Com o <code>.shitori</code>, cada palavra começa com a última letra da anterior, sem repetir. O desafio de palavras de No Game No Life, direto no seu servidor.
+
+## d88ad882
+# projetos/tsumiki-bot.html
+<b><code>.bolsa</code>:</b> recebeu ajustes internos, mas ainda não está totalmente funcional.
+
+## daa99f14
+# projetos/tsumiki-bot.html
+Consultas, estatísticas, perfis e dados gerais. Todos os comandos funcionam com <code>.</code> ou com <code>/</code>. Digite <code>.help &lt;comando&gt;</code> no Discord para ver os argumentos completos.
+
+## db424b17
+# projetos/tsumiki-bot.html
+Mostra a temperatura de determinada região.
+
+## dbdb81b5
+# projetos/tsumiki-bot.html
+<b><code>.userinfo</code>:</b> agora mostra os últimos 10 servidores em que o usuário entrou.
+
+## dde9c2e9
+# projetos/tsumiki-bot.html
+no Top.gg
+
+## e0a786a9
+# projetos/tsumiki-bot.html
+<b>Estabilidade:</b> um erro em um comando não derruba mais o bot inteiro.
+
+## e32afd18
+# projetos/tsumiki-bot.html
+Perfil gamer
+
+## e3a753a1
+# projetos/tsumiki-bot.html
+Servidor de suporte
+
+## e59bd0da
+# projetos/tsumiki-bot.html
+Bot de Discord
+
+## ecead3f5
+# projetos/tsumiki-bot.html
+Versão 9.02
+
+## ed9bae1f
+# projetos/tsumiki-bot.html
+Leve a Tsumiki pro seu servidor
+
+## ed9e277c
+# projetos/tsumiki-bot.html
+<b>Otimizações gerais:</b> código reorganizado, remoção de processos desnecessários e mais estabilidade.
+
+## ee7e4459
+# projetos/tsumiki-bot.html
+Sistemas próprios em constante evolução.
+
+## f0b5a0ce
+# projetos/tsumiki-bot.html
+<a href="tsumiki-bot-termos.html">Termos de Uso</a> · <a href="tsumiki-bot-privacidade.html">Política de Privacidade</a> · <a href="../index.html">Voltar para o início</a>
+
+## f387df29
+# projetos/tsumiki-bot.html
+<b>Criptografia:</b> os dados do sistema agora são criptografados, com acesso protegido por chaves controladas pela Lunar Neko Software. Isso reforça a proteção do Tinder, da economia interna e dos demais sistemas.
+
+## f93c4053
+# projetos/tsumiki-bot.html
+✦ Por que a Tsumiki?
+
+## fa1984ba
+# projetos/tsumiki-bot.html
+Com o <code>.notificar</code>, a Tsumiki avisa quando sai vídeo no YouTube, live na Twitch, post no Bluesky ou novidade em RSS (blogs, sites e Reddit). Você escolhe se quer os Shorts, e são até 15 avisos por servidor, cada um com canal e mensagem próprios.
+
+## fadcf2d5
+# projetos/tsumiki-bot.html
+Adicionar
+
+## fb7f240f
+# projetos/tsumiki-bot.html
+Recursos
+
+## fc096f91
+# projetos/tsumiki-bot.html
+<strong class="tl-label">Novidades</strong>
+
+## fcd2a68c
+# projetos/tsumiki-bot.html
+Mostra a latência.
+
+## fdc697a6
+# projetos/tsumiki-bot.html
+<b><code>.corrida</code>:</b> correção dos travamentos durante as partidas.

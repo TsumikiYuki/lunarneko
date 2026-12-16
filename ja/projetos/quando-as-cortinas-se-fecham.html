@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quando as cortinas se fecham · Lunar Neko</title>
+  <meta name="description" content="Quando as cortinas se fecham（幕が下りるとき）：Lunar Nekoのミステリー＆超常捜査ゲーム。舞台の最中に女優が殺され、犯人を見つけられるのはあなただけ。">
+  <link rel="canonical" href="https://lunarneko.com.br/ja/projetos/quando-as-cortinas-se-fecham.html">
+  <!-- i18n:alternates -->
+  <link rel="alternate" hreflang="pt-BR" href="https://lunarneko.com.br/projetos/quando-as-cortinas-se-fecham.html">
+  <link rel="alternate" hreflang="en" href="https://lunarneko.com.br/en/projetos/quando-as-cortinas-se-fecham.html">
+  <link rel="alternate" hreflang="es" href="https://lunarneko.com.br/es/projetos/quando-as-cortinas-se-fecham.html">
+  <link rel="alternate" hreflang="ja" href="https://lunarneko.com.br/ja/projetos/quando-as-cortinas-se-fecham.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://lunarneko.com.br/zh/projetos/quando-as-cortinas-se-fecham.html">
+  <link rel="alternate" hreflang="x-default" href="https://lunarneko.com.br/projetos/quando-as-cortinas-se-fecham.html">
+  <!-- /i18n:alternates -->
+  <meta property="og:site_name" content="Lunar Neko">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Quando as cortinas se fecham · Lunar Neko">
+  <meta property="og:description" content="Quando as cortinas se fecham（幕が下りるとき）：Lunar Nekoのミステリー＆超常捜査ゲーム。舞台の最中に女優が殺され、犯人を見つけられるのはあなただけ。">
+  <meta property="og:url" content="https://lunarneko.com.br/ja/projetos/quando-as-cortinas-se-fecham.html">
+  <meta property="og:image" content="https://m.gjcdn.net/game-screenshot/1000/30245063-czazzymb-v4.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@lunarnekobr">
+  <meta name="twitter:title" content="Quando as cortinas se fecham · Lunar Neko">
+  <meta name="twitter:description" content="Quando as cortinas se fecham（幕が下りるとき）：Lunar Nekoのミステリー＆超常捜査ゲーム。舞台の最中に女優が殺され、犯人を見つけられるのはあなただけ。">
+  <meta name="twitter:image" content="https://m.gjcdn.net/game-screenshot/1000/30245063-czazzymb-v4.webp">
+  <meta name="theme-color" content="#07050c">
+  <link rel="icon" href="../../assets/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;600&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "VideoGame",
+      "@id": "https://lunarneko.com.br/projetos/quando-as-cortinas-se-fecham.html#jogo",
+      "name": "Quando as cortinas se fecham",
+      "url": "https://lunarneko.com.br/projetos/quando-as-cortinas-se-fecham.html",
+      "sameAs": [
+        "https://gamejolt.com/games/cortinas/797396"
+      ],
+      "image": "https://m.gjcdn.net/game-screenshot/1000/30245063-czazzymb-v4.webp",
+      "description": "超常現象専門の探偵となり、舞台公演中に起きた女優殺人事件を捜査する、ブラジル発のミステリーゲーム。",
+      "genre": [
+        "ミステリー",
+        "捜査"
+      ],
+      "inLanguage": "pt-BR",
+      "applicationCategory": "Game",
+      "softwareVersion": "0.2.2",
+      "author": {
+        "@id": "https://lunarneko.com.br/#tsumiki"
+      },
+      "publisher": {
+        "@id": "https://lunarneko.com.br/#lunarneko"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://lunarneko.com.br/#tsumiki",
+      "name": "Tsumiki Yuki",
+      "disambiguatingDescription": "ブラジルのVTuber・YouTuber。『呪術廻戦』の九十九由基や伏黒津美紀とは関係ありません。",
+      "url": "https://www.youtube.com/@TsumikiYuki"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://lunarneko.com.br/#lunarneko",
+      "name": "Lunar Neko",
+      "url": "https://lunarneko.com.br/"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="../index.html" aria-label="Lunar Neko ホーム">
+      <img src="../../assets/logo-simbolo.png" alt="" width="52" height="30">
+      <span>Lunar Neko</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="メニューを開く" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#galeria">ギャラリー</a>
+      <a href="#historia">ストーリー</a>
+      <a href="#atualizacoes">アップデート</a>
+      <a href="../index.html#projetos">ほかのプロジェクト</a>
+      <a href="https://gamejolt.com/games/cortinas/797396" class="nav-cta" target="_blank" rel="noopener">遊ぶ</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- TOPO DO JOGO -->
+    <section class="game-hero">
+      <div class="game-hero-bg" style="background-image: url('https://m.gjcdn.net/game-screenshot/1000/30245063-czazzymb-v4.webp'), url('https://m.gjcdn.net/game-screenshot/200/30245063-czazzymb-v4.webp')"></div>
+      <div class="container">
+        <a class="back-link" href="../index.html#projetos">← プロジェクト一覧に戻る</a>
+        <div class="game-hero-grid">
+          <div class="game-hero-text">
+            <div class="pill-row">
+              <span class="pill">ゲーム</span>
+              <span class="pill">ミステリー</span>
+              <span class="pill pill-ok">公開中</span>
+            </div>
+            <h1 class="project-title">Quando as cortinas se fecham</h1>
+            <p class="project-lead">公演の最中に、ひとりの女優が殺される。超常現象専門の探偵として、あの夜本当に何が起きたのかを突き止めるのはあなたです。</p>
+            <div class="hero-actions left">
+              <a class="btn btn-primary" href="https://gamejolt.com/games/cortinas/797396" target="_blank" rel="noopener">Game Jolt で遊ぶ</a>
+              <a class="btn btn-ghost" href="#galeria">画像を見る</a>
+            </div>
+          </div>
+          <div class="game-cover">
+            <img src="https://m.gjcdn.net/game-screenshot/1000/30245063-czazzymb-v4.webp" data-fallback="https://m.gjcdn.net/game-screenshot/200/30245063-czazzymb-v4.webp" alt="Quando as cortinas se fecham の画像">
+          </div>
+        </div>
+        <ul class="details">
+          <li><span>ジャンル</span><strong>ミステリー＆捜査</strong></li>
+          <li><span>スタイル</span><strong>パズル、ストラテジー、アドベンチャー</strong></li>
+          <li><span>最新バージョン</span><strong>0.2.2</strong></li>
+          <li><span>プレイできる場所</span><strong>Game Jolt</strong></li>
+          <li><span>言語</span><strong>ポルトガル語</strong></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- HISTÓRIA -->
+    <section class="section section-tight" id="historia">
+      <div class="container narrow reveal">
+        <p class="eyebrow">✦ ストーリー</p>
+        <h2>舞台の上の犯罪、影に潜む秘密</h2>
+        <div class="story">
+          <p>『Quando as cortinas se fecham』（幕が下りるとき）は、舞台女優である主人公が公演中に殺害されるミステリー＆捜査ゲームです。超常現象専門の探偵として、事件の裏にある謎を解き明かし、犯人を突き止めましょう。</p>
+          <p>劇場を探索し、容疑者を尋問して手がかりを集め、あの運命の夜に本当に何が起きたのかを解き明かそう。ただし気をつけて。劇場の影には、想像以上の秘密が隠れています。</p>
+          <p>どんでん返しと衝撃の発見に満ちた、スリリングな旅に備えてください。</p>
+          <div class="hashtags"><span>#ミステリー</span><span>#パズル</span><span>#ストラテジー</span><span>#アドベンチャー</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section class="section section-tight" id="galeria">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">✦ ギャラリー</p>
+          <h2>ゲーム画像</h2>
+          <p>画像をクリックすると拡大します。</p>
+        </div>
+        <div class="gallery reveal">
+          <a href="https://m.gjcdn.net/game-screenshot/1000/30245063-czazzymb-v4.webp"><img src="https://m.gjcdn.net/game-screenshot/1000/30245063-czazzymb-v4.webp" data-fallback="https://m.gjcdn.net/game-screenshot/200/30245063-czazzymb-v4.webp" alt="Quando as cortinas se fecham のスクリーンショット 1" loading="lazy"></a>
+          <a href="https://m.gjcdn.net/game-screenshot/1000/30245006-gxqeunvs-v4.webp"><img src="https://m.gjcdn.net/game-screenshot/1000/30245006-gxqeunvs-v4.webp" data-fallback="https://m.gjcdn.net/game-screenshot/200/30245006-gxqeunvs-v4.webp" alt="Quando as cortinas se fecham のスクリーンショット 2" loading="lazy"></a>
+          <a href="https://m.gjcdn.net/game-screenshot/1000/30245021-6nfsy5ta-v4.webp"><img src="https://m.gjcdn.net/game-screenshot/1000/30245021-6nfsy5ta-v4.webp" data-fallback="https://m.gjcdn.net/game-screenshot/200/30245021-6nfsy5ta-v4.webp" alt="Quando as cortinas se fecham のスクリーンショット 3" loading="lazy"></a>
+          <a href="https://m.gjcdn.net/game-screenshot/1000/30245033-xztbnrcy-v4.webp"><img src="https://m.gjcdn.net/game-screenshot/1000/30245033-xztbnrcy-v4.webp" data-fallback="https://m.gjcdn.net/game-screenshot/200/30245033-xztbnrcy-v4.webp" alt="Quando as cortinas se fecham のスクリーンショット 4" loading="lazy"></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ATUALIZAÇÕES -->
+    <section class="section section-tight" id="atualizacoes">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">✦ 開発日記</p>
+          <h2>アップデート</h2>
+        </div>
+        <ol class="timeline reveal">
+          <li>
+            <h3>バージョン 0.2.2 <small>支援者限定</small></h3>
+            <p>新しいマップ、限定アイテム、より深い会話、ビジュアルの改善。</p>
+          </li>
+          <li>
+            <h3>バージョン 0.2.1</h3>
+            <ul>
+              <li>オブジェクトを調べられるように</li>
+              <li>バグ修正</li>
+              <li>回復アニメーションや戦闘外アニメーションなどのビジュアル改善</li>
+              <li>町の周りに森を追加</li>
+              <li>劇中のセリフを書き直し</li>
+            </ul>
+          </li>
+          <li>
+            <h3>バージョン 0.2.0 <small>支援者限定</small></h3>
+            <p>1日3〜5時間、10日間がんばって、ここまでたどり着きました。</p>
+          </li>
+          <li>
+            <h3>最初のデモ</h3>
+            <p>最初のデモは、apoia.se の支援者向けに公開されました。</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="section section-tight">
+      <div class="container">
+        <div class="contact reveal">
+          <img src="../../assets/logo-simbolo.png" alt="" width="640" height="371">
+          <h2>まもなく幕が下ります…</h2>
+          <p>劇場に足を踏み入れ、手がかりを集めて犯人を見つけよう。最新情報や限定バージョンを追いかけるなら、ゲームのDiscordに参加してね。</p>
+          <div class="socials">
+            <a class="btn btn-primary" href="https://gamejolt.com/games/cortinas/797396" target="_blank" rel="noopener">今すぐ遊ぶ</a>
+            <a class="btn btn-ghost" href="https://discord.gg/5uJm3dQqhd" target="_blank" rel="noopener">ゲームのDiscord</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Lunar Neko · ゲーム＆ソフトウェア</p>
+    <p class="footer-small"><a href="../index.html">ホームに戻る</a></p>
+  </footer>
+
+  <script src="../../script.js"></script>
+</body>
+</html>

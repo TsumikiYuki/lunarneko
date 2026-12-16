@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Terms of Use · Tsumiki Bot</title>
+  <meta name="description" content="How Tsumiki works and what is expected from people who use the bot on Discord.">
+  <link rel="canonical" href="https://lunarneko.com.br/en/projetos/tsumiki-bot-termos.html">
+  <!-- i18n:alternates -->
+  <link rel="alternate" hreflang="pt-BR" href="https://lunarneko.com.br/projetos/tsumiki-bot-termos.html">
+  <link rel="alternate" hreflang="en" href="https://lunarneko.com.br/en/projetos/tsumiki-bot-termos.html">
+  <link rel="alternate" hreflang="es" href="https://lunarneko.com.br/es/projetos/tsumiki-bot-termos.html">
+  <link rel="alternate" hreflang="ja" href="https://lunarneko.com.br/ja/projetos/tsumiki-bot-termos.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://lunarneko.com.br/zh/projetos/tsumiki-bot-termos.html">
+  <link rel="alternate" hreflang="x-default" href="https://lunarneko.com.br/projetos/tsumiki-bot-termos.html">
+  <!-- /i18n:alternates -->
+  <meta property="og:site_name" content="Lunar Neko">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Terms of Use · Tsumiki Bot">
+  <meta property="og:description" content="How Tsumiki works and what is expected from people who use the bot on Discord.">
+  <meta property="og:url" content="https://lunarneko.com.br/en/projetos/tsumiki-bot-termos.html">
+  <meta property="og:image" content="https://lunarneko.com.br/assets/projetos/tsumiki-bot.jpg">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@lunarnekobr">
+  <meta name="twitter:title" content="Terms of Use · Tsumiki Bot">
+  <meta name="twitter:description" content="How Tsumiki works and what is expected from people who use the bot on Discord.">
+  <meta name="twitter:image" content="https://lunarneko.com.br/assets/projetos/tsumiki-bot.jpg">
+  <meta name="theme-color" content="#07050c">
+  <link rel="icon" href="../../assets/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;600&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="../index.html" aria-label="Lunar Neko, home">
+      <img src="../../assets/logo-simbolo.png" alt="" width="52" height="30">
+      <span>Lunar Neko</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks">
+      <a href="tsumiki-bot.html">Tsumiki Bot</a>
+      <a href="tsumiki-bot-privacidade.html">Privacy</a>
+      <a href="https://discord.gg/6gRttcK2J" class="nav-cta" target="_blank" rel="noopener">Support</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="project-hero legal-hero">
+      <div class="container narrow">
+        <a class="back-link" href="tsumiki-bot.html">← Back to Tsumiki Bot</a>
+        <p class="eyebrow">📘 Tsumiki Bot</p>
+        <h1 class="project-title legal-title">Terms of Use</h1>
+        <p class="project-lead">These terms explain how Tsumiki works and what is expected from people who use it.</p>
+        <p class="legal-updated">Last updated: December 4, 2026</p>
+        <p class="legal-note">This is an English translation provided for convenience. The <a href="https://lunarneko.com.br/projetos/tsumiki-bot-termos.html" hreflang="pt-BR">Portuguese version</a> is the official one and prevails in case of any difference. The bot itself is in Portuguese.</p>
+      </div>
+    </section>
+
+    <section class="section-tight legal-section">
+      <div class="container narrow">
+        <div class="legal-note">
+          By adding or using the bot, you agree to them and to our <a href="tsumiki-bot-privacidade.html">privacy policy</a>.
+        </div>
+
+        <nav class="legal-toc" aria-label="Sections">
+          <a href="#o-que-e">1. What Tsumiki is</a>
+          <a href="#quem-pode">2. Who can use it</a>
+          <a href="#administradores">3. Administrators</a>
+          <a href="#uso-abusivo">4. Abusive use</a>
+          <a href="#conteudo">5. Content</a>
+          <a href="#economia">6. Virtual economy</a>
+          <a href="#staff">7. Staff commands</a>
+          <a href="#musica">8. Music</a>
+          <a href="#notificacoes">9. Notifications</a>
+          <a href="#tinder">10. Tinder</a>
+          <a href="#boas-vindas">11. Welcome message and notices</a>
+          <a href="#manutencao">12. Maintenance and changes</a>
+          <a href="#disponibilidade">13. Availability</a>
+          <a href="#metricas">14. Metrics</a>
+          <a href="#acesso">15. Access to servers</a>
+          <a href="#suspensao">16. Suspension</a>
+          <a href="#mudancas">17. Changes to the terms</a>
+          <a href="#conformidade">18. Compliance</a>
+          <a href="#contato">Contact</a>
+        </nav>
+
+        <article class="legal">
+          <p class="legal-group">📘 Getting started</p>
+
+          <section id="o-que-e">
+            <h2><span>1</span>What Tsumiki is</h2>
+            <p>A Discord bot with games, a virtual economy, social features (<code>.ship</code>, <code>.tinder</code>), music, utilities (<code>.calc</code>, <code>.notificar</code>...) and more. She responds to commands with the <code>.</code> prefix and also to Discord's slash commands.</p>
+          </section>
+
+          <section id="quem-pode">
+            <h2><span>2</span>Who can use it</h2>
+            <p>Anyone who follows Discord's Terms of Service and Guidelines, including the minimum age it requires. Some commands have their own age rules (see the <a href="#musica">Specific features</a> part).</p>
+          </section>
+
+          <section id="administradores">
+            <h2><span>3</span>Administrators</h2>
+            <p>Whoever adds the bot chooses its permissions and takes care of moderating their own server. If you don't agree with these terms, just remove the bot, no problem at all.</p>
+          </section>
+
+          <p class="legal-group">📏 Rules of use</p>
+
+          <section id="uso-abusivo">
+            <h2><span>4</span>Abusive use</h2>
+            <p>So everyone can have fun, some things are not allowed:</p>
+            <ul>
+              <li>Spamming commands, automation (selfbots, macros) or trying to take the bot down;</li>
+              <li>Exploiting bugs to gain coins, items or an advantage. Found a bug? Report it on the support server;</li>
+              <li>Using the bot to harass, threaten or expose other people.</li>
+            </ul>
+          </section>
+
+          <section id="conteudo">
+            <h2><span>5</span>Content</h2>
+            <p>It is not allowed to put into the bot (<code>.tinder</code> profiles, memes, bios, <code>.notificar</code> messages) illegal content, sexual content involving minors, hate content, or another person's personal data.</p>
+          </section>
+
+          <section id="economia">
+            <h2><span>6</span>Virtual economy</h2>
+            <p>Coins, stocks, cars and items are just for fun and are not worth real money. Selling or buying bot items for real money is forbidden. Balances may be adjusted to fix bugs or abuse.</p>
+          </section>
+
+          <section id="staff">
+            <h2><span>7</span>Staff commands</h2>
+            <p>Commands like <code>.clear</code>, <code>.pv</code> and <code>.notificar</code> require server permissions. Staff who use them are responsible for what they send (for example, mass DMs with <code>.pv</code> must follow Discord's rules).</p>
+          </section>
+
+          <p class="legal-group">🧩 Specific features</p>
+
+          <section id="musica">
+            <h2><span>8</span>Music</h2>
+            <p><code>.tocar</code> plays audio in the voice channel using Lavalink servers. Searching by name is free; playing from a link requires a vote on top.gg (valid for 12h). Availability depends on those servers and on the music platforms. Only use content you have the right to listen to.</p>
+          </section>
+
+          <section id="notificacoes">
+            <h2><span>9</span>Notifications</h2>
+            <p><code>.notificar</code> announces new videos, streams or posts (YouTube, Twitch, Bluesky, RSS). It checks periodically, so there may be a delay, and it may fail if the platform changes or goes down.</p>
+          </section>
+
+          <section id="tinder">
+            <h2><span>10</span>Tinder</h2>
+            <p><code>.tinder</code> is global: your profile may be shown to people from other servers. Age is mandatory and separates the groups: under-18s only see under-18s, and adults only see adults. Lying about your age, using someone else's photo or harassing someone can lead to your profile being removed and to a ban from the bot.</p>
+          </section>
+
+          <section id="boas-vindas">
+            <h2><span>11</span>Welcome message and notices</h2>
+            <p>When she joins a server, Tsumiki sends an introduction message in the commands channel. When these terms change, she may notify the server owner by DM.</p>
+          </section>
+
+          <p class="legal-group">⚙️ How it works</p>
+
+          <section id="manutencao">
+            <h2><span>12</span>Maintenance and changes</h2>
+            <p>The bot gets updates at any time: commands may be created, changed, paused or removed, and it may enter maintenance mode to fix problems.</p>
+          </section>
+
+          <section id="disponibilidade">
+            <h2><span>13</span>Availability</h2>
+            <p>Tsumiki is a project made with love, with no guarantee of working 24/7. She depends on Discord, the hosting and external services, which may go down or change.</p>
+          </section>
+
+          <section id="metricas">
+            <h2><span>14</span>Metrics</h2>
+            <p>The developer sees general usage statistics (most used commands, times, most active servers and users) to decide what to improve. Details in <a href="tsumiki-bot-privacidade.html"><code>.politica</code></a>.</p>
+          </section>
+
+          <section id="acesso">
+            <h2><span>15</span>Access to servers</h2>
+            <p>The bot does not create invites and the developer does not join servers through it. She only joins a server if invited by its own staff, for example to provide support.</p>
+          </section>
+
+          <p class="legal-group">📌 Final provisions</p>
+
+          <section id="suspensao">
+            <h2><span>16</span>Suspension</h2>
+            <p>Users or servers that break these terms or Discord's rules may lose access to commands or to the whole bot, and have their bot data deleted.</p>
+          </section>
+
+          <section id="mudancas">
+            <h2><span>17</span>Changes to the terms</h2>
+            <p>These terms may change to keep up with new features or rules. The date at the top shows the latest version. Continuing to use the bot after a change means you agree to the new version.</p>
+          </section>
+
+          <section id="conformidade">
+            <h2><span>18</span>Compliance</h2>
+            <p>The bot follows the <a href="https://discord.com/terms" target="_blank" rel="noopener">Discord Terms of Service</a>, the <a href="https://discord.com/developers/docs/policies-and-agreements/developer-policy" target="_blank" rel="noopener">Discord Developer Policy</a> and the LGPD (Brazil's data protection law).</p>
+          </section>
+
+          <section id="contato">
+            <h2><span>💌</span>Contact</h2>
+            <p>Questions, reports or suggestions: <a href="https://discord.gg/6gRttcK2J" target="_blank" rel="noopener">support server</a>. About your data, see <a href="tsumiki-bot-privacidade.html"><code>.politica</code></a>.</p>
+          </section>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Tsumiki · Terms of Use</p>
+    <p class="footer-small"><a href="tsumiki-bot.html">Tsumiki Bot</a> · <a href="tsumiki-bot-privacidade.html">Privacy Policy</a> · <a href="../index.html">Lunar Neko</a></p>
+  </footer>
+
+  <script src="../../script.js"></script>
+</body>
+</html>

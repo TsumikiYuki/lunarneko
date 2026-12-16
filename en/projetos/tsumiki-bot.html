@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tsumiki Bot · Lunar Neko</title>
+  <meta name="description" content="Tsumiki Bot: Lunar Neko's Discord bot with PvP duels, minigames, ship, anime search and much more. The bot is in Portuguese.">
+  <link rel="canonical" href="https://lunarneko.com.br/en/projetos/tsumiki-bot.html">
+  <!-- i18n:alternates -->
+  <link rel="alternate" hreflang="pt-BR" href="https://lunarneko.com.br/projetos/tsumiki-bot.html">
+  <link rel="alternate" hreflang="en" href="https://lunarneko.com.br/en/projetos/tsumiki-bot.html">
+  <link rel="alternate" hreflang="es" href="https://lunarneko.com.br/es/projetos/tsumiki-bot.html">
+  <link rel="alternate" hreflang="ja" href="https://lunarneko.com.br/ja/projetos/tsumiki-bot.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://lunarneko.com.br/zh/projetos/tsumiki-bot.html">
+  <link rel="alternate" hreflang="x-default" href="https://lunarneko.com.br/projetos/tsumiki-bot.html">
+  <!-- /i18n:alternates -->
+  <meta property="og:site_name" content="Lunar Neko">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tsumiki Bot · Lunar Neko">
+  <meta property="og:description" content="Tsumiki Bot: Lunar Neko's Discord bot with PvP duels, minigames, ship, anime search and much more. The bot is in Portuguese.">
+  <meta property="og:url" content="https://lunarneko.com.br/en/projetos/tsumiki-bot.html">
+  <meta property="og:image" content="https://lunarneko.com.br/assets/projetos/tsumiki-bot.jpg">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@lunarnekobr">
+  <meta name="twitter:title" content="Tsumiki Bot · Lunar Neko">
+  <meta name="twitter:description" content="Tsumiki Bot: Lunar Neko's Discord bot with PvP duels, minigames, ship, anime search and much more. The bot is in Portuguese.">
+  <meta name="twitter:image" content="https://lunarneko.com.br/assets/projetos/tsumiki-bot.jpg">
+  <meta name="theme-color" content="#07050c">
+  <link rel="icon" href="../../assets/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;600&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://lunarneko.com.br/projetos/tsumiki-bot.html#bot",
+      "name": "Tsumiki Bot",
+      "alternateName": "Tsumiki",
+      "url": "https://lunarneko.com.br/projetos/tsumiki-bot.html",
+      "description": "Brazilian Discord bot by Lunar Neko, with PvP duels, minigames, social features and anime search. Used by more than 10,000 people.",
+      "softwareVersion": "11.0",
+      "applicationCategory": "CommunicationApplication",
+      "applicationSubCategory": "Discord bot",
+      "operatingSystem": "Discord",
+      "inLanguage": "pt-BR",
+      "installUrl": "https://discord.com/oauth2/authorize?client_id=826428423219052584",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "BRL"
+      },
+      "sameAs": [
+        "https://top.gg/bot/826428423219052584"
+      ],
+      "author": {
+        "@id": "https://lunarneko.com.br/#tsumiki"
+      },
+      "publisher": {
+        "@id": "https://lunarneko.com.br/#lunarneko"
+      },
+      "subjectOf": [
+        {
+          "@type": "WebPage",
+          "name": "Tsumiki Bot Privacy Policy",
+          "url": "https://lunarneko.com.br/projetos/tsumiki-bot-privacidade.html"
+        },
+        {
+          "@type": "WebPage",
+          "name": "Tsumiki Bot Terms of Use",
+          "url": "https://lunarneko.com.br/projetos/tsumiki-bot-termos.html"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://lunarneko.com.br/#tsumiki",
+      "name": "Tsumiki Yuki",
+      "disambiguatingDescription": "Brazilian VTuber and YouTuber, not related to the characters Yuki Tsukumo or Tsumiki Fushiguro from Jujutsu Kaisen.",
+      "url": "https://www.youtube.com/@TsumikiYuki"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://lunarneko.com.br/#lunarneko",
+      "name": "Lunar Neko",
+      "url": "https://lunarneko.com.br/"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="../index.html" aria-label="Lunar Neko, home">
+      <img src="../../assets/logo-simbolo.png" alt="" width="52" height="30">
+      <span>Lunar Neko</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#recursos">Features</a>
+      <a href="#comandos">Commands</a>
+      <a href="#atualizacoes">Updates</a>
+      <a href="../index.html#projetos">Other projects</a>
+      <a href="https://discord.com/api/oauth2/authorize?client_id=826428423219052584&amp;permissions=27648&amp;scope=bot%20applications.commands" class="nav-cta" target="_blank" rel="noopener">Add</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- TOPO DO PROJETO -->
+    <section class="project-hero">
+      <div class="container">
+        <a class="back-link" href="../index.html#projetos">← Back to projects</a>
+        <div class="project-hero-grid">
+          <div class="project-avatar">
+            <img src="../../assets/projetos/tsumiki-bot.jpg" alt="Tsumiki Bot avatar" width="735" height="735">
+          </div>
+          <div class="project-hero-text">
+            <div class="pill-row">
+              <span class="pill">Discord bot · in Portuguese</span>
+              <span class="pill pill-ok">Released</span>
+              <span class="pill">Version 11.0</span>
+            </div>
+            <h1 class="project-title">Tsumiki Bot</h1>
+            <p class="project-lead">A bot with different games: Tsumiki is a bot like you've never seen! 🌸</p>
+            <div class="hero-actions left">
+              <a class="btn btn-primary" href="https://discord.com/api/oauth2/authorize?client_id=826428423219052584&amp;permissions=27648&amp;scope=bot%20applications.commands" target="_blank" rel="noopener">Add to Discord</a>
+              <a class="btn btn-ghost" href="https://top.gg/bot/826428423219052584" target="_blank" rel="noopener">See on Top.gg</a>
+            </div>
+            <ul class="mini-stats">
+              <li><strong>23</strong><span>servers</span></li>
+              <li><strong>5,0 ★</strong><span>on Top.gg</span></li>
+              <li><strong>24/7</strong><span>online</span></li>
+              <li><strong>15+</strong><span>utility commands</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE O BOT -->
+    <section class="section section-tight">
+      <div class="container narrow reveal">
+        <p class="eyebrow">✦ About</p>
+        <h2>Real fun for your server</h2>
+        <p class="body-lg">Most bots offer moderation, music and basic commands. Tsumiki Bot was born to do something different: create fun, competition and real interaction between the members of your server.</p>
+        <p class="body-lg">Turn your server into a place where there's always something to do.</p>
+      </div>
+    </section>
+
+    <!-- RECURSOS -->
+    <section class="section section-tight" id="recursos">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">✦ Exclusive features</p>
+          <h2>What only Tsumiki does</h2>
+        </div>
+        <div class="features">
+          <article class="feature reveal">
+            <span class="feature-icon" aria-hidden="true">🇯🇵</span>
+            <h3>"Mal Traduzido" anime</h3>
+            <p>The only Brazilian bot that can find anime using the names from the famous "Mal Traduzido" site (hilariously mistranslated Brazilian titles). Searched for the wrong name? Tsumiki gets it.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-icon" aria-hidden="true">⚔️</span>
+            <h3>Multiplayer duel</h3>
+            <p>Face other players in strategic battles using real-time actions and defense. One of the most complete PvP systems among Brazilian bots.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-icon" aria-hidden="true">🔤</span>
+            <h3>Shiritori</h3>
+            <p>With <code>.shitori</code>, each word starts with the last letter of the previous one, with no repeats. The word challenge from No Game No Life, right on your server.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-icon" aria-hidden="true">💖</span>
+            <h3>Tinder on Discord</h3>
+            <p>A card that looks like a real dating app: big photo, age, city and interests. Shared interests glow pink and whoever superliked you shows up first. Only profiles from the same server, and under-18s only see under-18s.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-icon" aria-hidden="true">🗡️</span>
+            <h3>RPG with character sheets</h3>
+            <p>Build your sheet with race, class, equipment, crystals and inventory. Your progress is saved so the adventure goes on.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-icon" aria-hidden="true">🎮</span>
+            <h3>Gamer profile</h3>
+            <p>With <code>.gamer</code>, generate an image profile card with your games: Valorant, osu!, Genshin, LoL, Minecraft, Roblox, Dota 2, Overwatch 2 and more, with accounts linked through <code>.gamer vincular</code>.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-icon" aria-hidden="true">🔔</span>
+            <h3>New video alerts</h3>
+            <p>With <code>.notificar</code>, Tsumiki lets you know when a YouTube video, Twitch stream, Bluesky post or RSS update (blogs, sites and Reddit) comes out. You choose whether you want Shorts, and there are up to 15 alerts per server, each with its own channel and message.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-icon" aria-hidden="true">🎵</span>
+            <h3>Music in the voice call</h3>
+            <p>With <code>.tocar</code>, Tsumiki joins the voice call and plays songs by name, no link needed. There's a button panel, a queue, volume up to 150% and loop for the song or the whole queue.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-icon" aria-hidden="true">🤡</span>
+            <h3>Larper trials</h3>
+            <p>Caught someone larping? <code>.larp @amigo</code> generates a LARPER DETECTED sheet and opens a 30-second jury in the chat: guilty or innocent. Then just check the criminal record.</p>
+          </article>
+        </div>
+        <p class="features-extra reveal"><strong>And also:</strong> ship, kisses, hugs and other interactions, translated song lyrics with <code>.spotifly</code>, tuned car races, Hunger Games, a stock market with real Brazilian (B3) stocks, Guess the Number, Blackjack, Hangman, Quiz, Trivia, Slot Machine and much more.</p>
+      </div>
+    </section>
+
+    <!-- COMANDOS -->
+    <section class="section section-tight" id="comandos">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">✦ Neko Grimoire</p>
+          <h2>Info and utility commands</h2>
+          <p>Lookups, stats, profiles and general data. Every command works with <code>.</code> or with <code>/</code>. Type <code>.help &lt;command&gt;</code> on Discord to see the full arguments. (The bot and its commands are in Portuguese.)</p>
+        </div>
+        <div class="commands reveal">
+          <div class="command"><code>.help</code><p>Interactive spell hub of the Neko Grimoire, or the usage instructions for a specific command.</p></div>
+          <div class="command"><code>.tocar</code><p>Plays music in the voice call by name or link (links unlocked for 12h for whoever votes for Tsumiki on top.gg). Button panel, plus the commands <code>.pular</code>, <code>.pausar</code>, <code>.parar</code>, <code>.fila</code>, <code>.volume</code> and <code>.loop</code>.</p></div>
+          <div class="command"><code>.notificar</code><p>Posts in the channel of your choice when a YouTube video, Twitch stream, Bluesky post or RSS item comes out, with a custom message. Use <code>.notificar ajuda</code> to see everything.</p></div>
+          <div class="command"><code>.steam</code><p>Look up games in the store, see the deals of the day with <code>.steam ofertas</code> or show styled Steam Community profiles. 18+ games only show up in NSFW channels.</p></div>
+          <div class="command"><code>.mal</code><p>Search anime and manga with synopses in Portuguese, HD covers, trailers and a built-in season browser.</p></div>
+          <div class="command"><code>.book</code><p>Searches books on Open Library with translated synopses, genres, star ratings, high-definition covers and interactive selection.</p></div>
+          <div class="command"><code>.gamer</code><p>Image profile card of a player across several games (link accounts with <code>.gamer vincular</code>): Valorant, osu!, Honkai: Star Rail, Brawlhalla, Genshin, LoL, Minecraft, Roblox, Chess.com, Lichess, Dota 2 and Overwatch 2.</p></div>
+          <div class="command"><code>.userinfo</code><p>A user's complete digital sheet with badges, roles, permissions, connections, media and economy.</p></div>
+          <div class="command"><code>.serverinfo</code><p>Detailed sheet of the current server with member, channel and boost stats and media links.</p></div>
+          <div class="command"><code>.upscale</code><p>Enhances and doubles an image's resolution (2x) with a sharpening filter, straight in memory.</p></div>
+          <div class="command"><code>.weather</code><p>Shows the temperature in a given region.</p></div>
+          <div class="command"><code>.server</code><p>Shows the servers Tsumiki is in, with browsable pages.</p></div>
+          <div class="command"><code>.spotifly</code><p>Lyrics for supported songs, with a translation into Brazilian Portuguese when you want it.</p></div>
+          <div class="command"><code>.ping</code><p>Shows the latency.</p></div>
+          <div class="command"><code>.uptime</code><p>Shows how long the bot has been up.</p></div>
+          <div class="command"><code>.politica</code><p>Shows the bot's Privacy and Data Processing Policy. <a class="inline-link" href="tsumiki-bot-privacidade.html">Read here →</a></p></div>
+          <div class="command"><code>.termos</code><p>Shows the bot's Terms of Use, Operating Policy and Governance. <a class="inline-link" href="tsumiki-bot-termos.html">Read here →</a></p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ATUALIZAÇÕES -->
+    <section class="section section-tight" id="atualizacoes">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">✦ Dev diary</p>
+          <h2>Updates</h2>
+          <p>Tsumiki never stops growing. See what changed in each version.</p>
+        </div>
+        <ol class="timeline reveal">
+          <li>
+            <h3>Version 11.0 「Deredere」 <small>Latest</small></h3>
+            <p>Tsumiki's sweetest version yet: she now joins the voice call with you, tells you when your favorite creator posts and got even prettier.</p>
+            <p><strong class="tl-label">New</strong></p>
+            <ul>
+              <li><b><code>.tocar</code>:</b> music in the voice call! Search by name, no link needed, with <code>.tocar song name</code>. Links also work for whoever votes for Tsumiki on top.gg (the vote lasts 12h). There's a panel with buttons to pause, skip, stop, repeat and see the queue without typing anything, plus a queue, volume up to 150% and loop for the song or the whole queue. Commands: <code>.pular</code>, <code>.pausar</code>, <code>.parar</code>, <code>.fila</code>, <code>.volume</code> and <code>.loop</code>.</li>
+              <li><b><code>.notificar</code>:</b> never miss a video again. Tsumiki posts in the channel of your choice when a new YouTube video comes out, and you choose whether you want Shorts or not (<code>.notificar shorts 1 não</code>). It also works with Twitch streams, Bluesky and RSS (blogs, sites and Reddit), all on the same server, with up to 15 alerts per server, each with its own channel and message. Customize the message with <code>{autor}</code>, <code>{titulo}</code>, <code>{link}</code>, <code>{tipo}</code> and <code>{everyone}</code>. There's a test button, and she doesn't announce old videos, only what comes out from then on. Use <code>.notificar ajuda</code> to see everything.</li>
+              <li><b>Commands with <code>/</code>:</b> every command now also works with <code>/</code>, with ready-made options. The <code>.</code> works exactly as before.</li>
+            </ul>
+            <p><strong class="tl-label">Improvements</strong></p>
+            <ul>
+              <li><b><code>.tinder</code>:</b> looks like a real dating app, with a big photo card, age, city and interests as tags. Shared interests glow pink, and whoever superliked you shows up first. New profile form and the commands <code>.tinder foto</code>, <code>.tinder desfazer @pessoa</code> and <code>.tinder apagar</code>. Safer too: only profiles from the same server show up, and under-18s only see under-18s.</li>
+              <li><b><code>.book</code>:</b> a clean new look, with synopsis, genres and a star rating.</li>
+            </ul>
+            <p><strong class="tl-label">Fixes</strong></p>
+            <ul>
+              <li><b><code>.tinder</code>:</b> photos no longer disappear after a day, and the reset no longer deletes your likes.</li>
+            </ul>
+          </li>
+          <li>
+            <h3>Version 10.1</h3>
+            <p>One of Tsumiki's biggest updates so far: almost every fun command was rebuilt from scratch, with a new image-based look, more interaction and fewer bugs.</p>
+            <p><strong class="tl-label">New</strong></p>
+            <ul>
+              <li><b><code>.adivinhe</code>:</b> a number-guessing game with a ruler that narrows with every guess and a hot-or-cold thermometer. It has 3 levels (easy from 1 to 50, normal from 1 to 100 and hard from 1 to 1000), a hint button (costs one attempt) and a give-up button. Use <code>.adivinhe todos</code> to open a round for the whole chat, where whoever guesses first wins, and <code>.adivinhe ranking</code> to see who has won the most on the server.</li>
+              <li><b><code>.larp</code>:</b> is your friend larping? Now they go on trial. <code>.larp @amigo</code> generates a LARPER DETECTED sheet and opens a 30-second jury in the chat (guilty or innocent), <code>.larp</code> on its own is for confessing and <code>.larp ficha @amigo</code> shows the criminal record and larper rank.</li>
+            </ul>
+            <p><strong class="tl-label">Improvements</strong></p>
+            <ul>
+              <li><b><code>.corrida</code>:</b> your car now shows up drawn exactly the way you tuned it (paint, neon, wheels, spoiler, decals and lowered), and in the garage you can see the part on the car before buying it. Races are fairer: straights use power, curves use grip and the start uses torque, the rival matches your level and each button shows your odds of success. Losing now only costs gas, there are 9 city bosses to beat with <code>.corrida chefe</code> and, in <code>.corrida vs</code>, the bet stays locked until the checkered flag, so nobody bails.</li>
+              <li><b><code>.steam</code>:</b> revamped, with nice game and profile cards and the new <code>.steam ofertas</code> with the deals of the day. There's now also a blocker: 18+ games only show up in channels marked as NSFW.</li>
+              <li><b><code>.ship</code>:</b> a card in the style of old-school social networks, with a percentage that changes every day. You can now ask someone out, leave a testimonial and even turn someone down, and the official couple gets a card of their own.</li>
+              <li><b><code>.hunger</code>:</b> Hunger Games with a reaping to enter the arena (you can fill it with people from the server), narrated rounds with many more lines, audience sponsorship, a champion card and <code>.hunger ranking</code> with the server's wins and kills.</li>
+              <li><b><code>.21</code>:</b> Blackjack with a drawn table and a real deck, a Double button, stats with <code>.21 stats</code> and an optional cute theme with <code>.21 tema kawaii</code>.</li>
+              <li><b><code>.gamer</code>:</b> profile card generated as an image, more supported games and accounts linked with <code>.gamer vincular</code>.</li>
+              <li><b><code>.laele</code>:</b> new look, a payback button, suspicion ranks and a leaderboard of who "lá ele"'d you the most.</li>
+              <li><b><code>.bolsa</code>:</b> real stocks from B3 (the Brazilian stock exchange), bought and sold with the coins in your wallet. Trading runs from 10 a.m. to 5 p.m. (Brasília time), just like the real exchange.</li>
+            </ul>
+            <p><strong class="tl-label">Fixes</strong></p>
+            <ul>
+              <li><b>Stability:</b> an error in one command no longer takes down the whole bot.</li>
+              <li><b><code>.corrida</code>:</b> fixed freezes during matches.</li>
+            </ul>
+          </li>
+          <li>
+            <h3>Version 9.02</h3>
+            <p>Tweaks to existing commands, new entertainment features and important improvements to data security.</p>
+            <p><strong class="tl-label">New</strong></p>
+            <ul>
+              <li><b><code>.shitori</code>:</b> a word game inspired by <a class="inline-link" href="https://youtu.be/uMvGtf60-pU" target="_blank" rel="noopener">Shiritori</a>, made popular by No Game No Life. Each word must start with the last letter of the previous one, with no repeats.</li>
+              <li><b><code>.spotifly</code>:</b> access to lyrics of supported songs, with a translation into Brazilian Portuguese when you want it.</li>
+              <li><b><code>.la ele</code>:</b> for when someone says something sus ("lá ele", Brazilian slang).</li>
+            </ul>
+            <p><strong class="tl-label">Improvements</strong></p>
+            <ul>
+              <li><b>Development:</b> some development-only commands were removed.</li>
+            </ul>
+            <p><strong class="tl-label">Fixes</strong></p>
+            <ul>
+              <li><b><code>.bolsa</code>:</b> got internal tweaks, but isn't fully working yet.</li>
+              <li><b><code>.corrida</code>:</b> got changes, but can still get stuck in softlocks in some matches. The full fix is pending.</li>
+            </ul>
+            <p><strong class="tl-label">Security</strong></p>
+            <ul>
+              <li><b>Encryption:</b> system data is now encrypted, with access protected by keys controlled by Lunar Neko Software. This strengthens the protection of Tinder, the internal economy and the other systems.</li>
+            </ul>
+          </li>
+          <li>
+            <h3>Version 8.0.1</h3>
+            <p>New commands, a revamped meme system and several info improvements.</p>
+            <p><strong class="tl-label">New</strong></p>
+            <ul>
+              <li><b><code>.profile</code>:</b> new command to view users' profiles.</li>
+              <li><b><code>.investidor</code>:</b> new command to invest in the stock market, still in testing for the bot's future economy.</li>
+            </ul>
+            <p><strong class="tl-label">Improvements</strong></p>
+            <ul>
+              <li><b><code>.ship</code>:</b> lots of new Orkut-style GIFs to make the results more fun.</li>
+              <li><b><code>.meme</code>:</b> completely revamped system, now it works like a community.</li>
+              <li><b><code>.serverinfo e .userinfo</code>:</b> now show much more information.</li>
+              <li><b><code>.steam</code>:</b> now fetches information in Portuguese, including active players.</li>
+              <li><b><code>.help</code>:</b> fully improved to make browsing easier.</li>
+              <li><b><code>.upscale</code>:</b> works again, but still needs some tweaks.</li>
+            </ul>
+            <p><strong class="tl-label">Fixes</strong></p>
+            <ul>
+              <li><b><code>.mal</code>:</b> finally fixed after switching the API it uses.</li>
+            </ul>
+          </li>
+          <li>
+            <h3>Version 7.0</h3>
+            <p>Tsumiki goes online 24/7 and the duel gets a big overhaul.</p>
+            <p><strong class="tl-label">New</strong></p>
+            <ul>
+              <li><b>24/7 hosting:</b> Tsumiki is now online all the time, 24 hours a day, 7 days a week.</li>
+              <li><b><code>.steam</code>:</b> new command to look up game information straight from Steam.</li>
+            </ul>
+            <p><strong class="tl-label">Improvements</strong></p>
+            <ul>
+              <li><b><code>.duelo</code>:</b> a big visual and gameplay update. Each player can only defend 3 times in a row (goodbye, stuck matches!), the information was reorganized and a status message shows the full result at the end.</li>
+              <li><b><code>.mal</code>:</b> internal optimizations and better performance when searching MyAnimeList.</li>
+              <li><b><code>.userinfo</code>:</b> refreshed look, with better organized information.</li>
+              <li><b>General optimizations:</b> reorganized code, removal of unnecessary processes and more stability.</li>
+            </ul>
+          </li>
+          <li>
+            <h3>Version 6.0</h3>
+            <p>New games, Tinder in beta and several fixed commands.</p>
+            <p><strong class="tl-label">New</strong></p>
+            <ul>
+              <li><b><code>.tinder</code>:</b> command created, still in beta, but you can already try it!</li>
+              <li><b><code>.21</code>:</b> a new Blackjack to test your luck at the server's mini casino.</li>
+            </ul>
+            <p><strong class="tl-label">Improvements</strong></p>
+            <ul>
+              <li><b><code>.ship</code>:</b> improved look to ship your crushes more cutely.</li>
+              <li><b><code>.meme</code>:</b> now pulls images and videos from any server.</li>
+              <li><b><code>.userinfo</code>:</b> now shows the last 10 servers the user joined.</li>
+              <li><b><code>.banner</code>:</b> can now fetch a user's banner by ID.</li>
+            </ul>
+            <p><strong class="tl-label">Fixes</strong></p>
+            <ul>
+              <li><b><code>.hug e .pat</code>:</b> hugs and head pats working just right.</li>
+              <li><b><code>.uptime</code>:</b> fixed and with a redesigned look.</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- POR QUE -->
+    <section class="section section-tight">
+      <div class="container">
+        <div class="why reveal">
+          <div>
+            <p class="eyebrow">✦ Why Tsumiki?</p>
+            <h2>Made with love by a Brazilian creator</h2>
+          </div>
+          <ul class="why-list">
+            <li>Developed by a Brazilian creator.</li>
+            <li>Focused on fun and community.</li>
+            <li>In-house systems that keep evolving.</li>
+            <li>Commands you'll hardly find together in any other bot.</li>
+            <li>Features inspired by gamer and otaku culture.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="section section-tight">
+      <div class="container">
+        <div class="contact reveal">
+          <img src="../../assets/projetos/tsumiki-bot.jpg" alt="" class="cta-avatar" width="735" height="735">
+          <h2>Bring Tsumiki to your server</h2>
+          <p>23 servers are already having fun with her. Yours could be next! 🌸</p>
+          <div class="socials">
+            <a class="btn btn-primary" href="https://discord.com/api/oauth2/authorize?client_id=826428423219052584&amp;permissions=27648&amp;scope=bot%20applications.commands" target="_blank" rel="noopener">Add to Discord</a>
+            <a class="btn btn-ghost" href="https://top.gg/bot/826428423219052584" target="_blank" rel="noopener">Rate on Top.gg</a>
+            <a class="btn btn-ghost" href="https://discord.gg/6gRttcK2J" target="_blank" rel="noopener">Support server</a>
+          </div>
+          <p class="legal-links"><a href="tsumiki-bot-termos.html">📘 Terms of Use</a> · <a href="tsumiki-bot-privacidade.html">🛡 Privacy Policy</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Lunar Neko · Games & Software</p>
+    <p class="footer-small"><a href="tsumiki-bot-termos.html">Terms of Use</a> · <a href="tsumiki-bot-privacidade.html">Privacy Policy</a> · <a href="../index.html">Back to home</a></p>
+  </footer>
+
+  <script src="../../script.js"></script>
+</body>
+</html>
