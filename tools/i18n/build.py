@@ -92,7 +92,7 @@ def seg_id(text: str) -> str:
 
 # Textos que ficam iguais em todos os idiomas (nomes próprios, marcas).
 KEEP = {
-    "Lunar Neko", "Lunar Neko Games", "YouTube", "TikTok", "Bilibili", "Discord", "@lunarnekobr", "Game Jolt",
+    "Lunar Neko", "Lunar Neko Games", "YouTube", "TikTok", "Bilibili", "RedNote", "Niconico", "Discord", "@lunarnekobr", "Game Jolt",
     "Lunar Awards", "Lunar Awards 2026", "Game Lunar Awards 2026", "Tsumiki Bot", "RPG", "VTuber", "Top.gg",
     "R", "A", "I", "II", "III", "Trailer",
 }
