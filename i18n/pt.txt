@@ -37,6 +37,10 @@ A Lunar Neko nasceu da vontade de criar coisas bonitas e divertidas: jogos com p
 # index.html, projetos/as-coisas-que-nao-dizemos.html
 Terceiro trailer de As coisas que não dizemos, agora em português, inglês, espanhol, japonês e chinês.
 
+## 20252484
+# index.html, projetos/ficha-lunar.html
+Criador e ficha de personagem de D&D 5e (SRD 5.1) grátis, sem cadastro e feito para o celular.
+
 ## 2033c865
 # index.html
 Games e Software
@@ -126,11 +130,11 @@ Contato
 Psicológico
 
 ## 5abbf99a
-# index.html, projetos/a-cavaleira-da-tavola-redonda.html, projetos/as-coisas-que-nao-dizemos.html, projetos/quando-as-cortinas-se-fecham.html, projetos/tsumiki-bot.html
+# index.html, projetos/a-cavaleira-da-tavola-redonda.html, projetos/as-coisas-que-nao-dizemos.html, projetos/ficha-lunar.html, projetos/quando-as-cortinas-se-fecham.html, projetos/tsumiki-bot.html
 VTuber e youtuber brasileira, sem relação com as personagens Yuki Tsukumo ou Tsumiki Fushiguro de Jujutsu Kaisen.
 
 ## 5bec1d9b
-# index.html, lunar-awards.html, projetos/a-cavaleira-da-tavola-redonda.html, projetos/as-coisas-que-nao-dizemos.html, projetos/quando-as-cortinas-se-fecham.html, projetos/tsumiki-bot-privacidade.html, projetos/tsumiki-bot-termos.html, projetos/tsumiki-bot.html
+# index.html, lunar-awards.html, projetos/a-cavaleira-da-tavola-redonda.html, projetos/as-coisas-que-nao-dizemos.html, projetos/ficha-lunar.html, projetos/quando-as-cortinas-se-fecham.html, projetos/tsumiki-bot-privacidade.html, projetos/tsumiki-bot-termos.html, projetos/tsumiki-bot.html
 Lunar Neko, início
 
 ## 5e6d300a
@@ -146,7 +150,7 @@ O awards que premia os indie de verdade. Veja os indicados, os vencedores e o re
 Tsumiki Yuki é uma VTuber e youtuber brasileira, criadora da Lunar Neko e do Lunar Awards.
 
 ## 63c34e38
-# index.html, lunar-awards.html, projetos/a-cavaleira-da-tavola-redonda.html, projetos/as-coisas-que-nao-dizemos.html, projetos/quando-as-cortinas-se-fecham.html, projetos/tsumiki-bot.html
+# index.html, lunar-awards.html, projetos/a-cavaleira-da-tavola-redonda.html, projetos/as-coisas-que-nao-dizemos.html, projetos/ficha-lunar.html, projetos/quando-as-cortinas-se-fecham.html, projetos/tsumiki-bot.html
 © <span id="year"></span> Lunar Neko · Games e Software
 
 ## 65436e56
@@ -226,7 +230,7 @@ Conhecer o estúdio
 Investigação
 
 ## 9ad05227
-# index.html
+# index.html, projetos/ficha-lunar.html
 Software
 
 ## 9e485af3
@@ -278,7 +282,7 @@ Jogo brasileiro de mistério em que você é um detetive paranormal investigando
 As coisas que não dizemos | Agora em 5 idiomas | Trailer
 
 ## b78430fc
-# index.html, lunar-awards.html, projetos/a-cavaleira-da-tavola-redonda.html, projetos/as-coisas-que-nao-dizemos.html, projetos/quando-as-cortinas-se-fecham.html, projetos/tsumiki-bot-privacidade.html, projetos/tsumiki-bot-termos.html, projetos/tsumiki-bot.html
+# index.html, lunar-awards.html, projetos/a-cavaleira-da-tavola-redonda.html, projetos/as-coisas-que-nao-dizemos.html, projetos/ficha-lunar.html, projetos/quando-as-cortinas-se-fecham.html, projetos/tsumiki-bot-privacidade.html, projetos/tsumiki-bot-termos.html, projetos/tsumiki-bot.html
 Abrir menu
 
 ## c03e3800
@@ -570,7 +574,7 @@ O que estão dizendo
 jotaveArtz · Game Jolt
 
 ## 46007731
-# projetos/a-cavaleira-da-tavola-redonda.html, projetos/quando-as-cortinas-se-fecham.html
+# projetos/a-cavaleira-da-tavola-redonda.html, projetos/ficha-lunar.html, projetos/quando-as-cortinas-se-fecham.html
 Clique em uma imagem para ampliar.
 
 ## 4acb771e
@@ -590,7 +594,7 @@ Jogo
 Em um mundo medieval fictício, uma mulher chamada Saber tem um objetivo muito ambicioso: se tornar a próxima rainha. No entanto, as coisas não são tão simples quanto parecem.
 
 ## 50976b46
-# projetos/a-cavaleira-da-tavola-redonda.html, projetos/as-coisas-que-nao-dizemos.html, projetos/quando-as-cortinas-se-fecham.html, projetos/tsumiki-bot.html
+# projetos/a-cavaleira-da-tavola-redonda.html, projetos/as-coisas-que-nao-dizemos.html, projetos/ficha-lunar.html, projetos/quando-as-cortinas-se-fecham.html, projetos/tsumiki-bot.html
 ← Voltar aos projetos
 
 ## 51dc38c0
@@ -598,7 +602,7 @@ Em um mundo medieval fictício, uma mulher chamada Saber tem um objetivo muito a
 Onde tudo começou
 
 ## 542ad79d
-# projetos/a-cavaleira-da-tavola-redonda.html, projetos/as-coisas-que-nao-dizemos.html, projetos/quando-as-cortinas-se-fecham.html
+# projetos/a-cavaleira-da-tavola-redonda.html, projetos/as-coisas-que-nao-dizemos.html, projetos/ficha-lunar.html, projetos/quando-as-cortinas-se-fecham.html
 <a href="../index.html">Voltar para o início</a>
 
 ## 546d13cd
@@ -606,11 +610,11 @@ Onde tudo começou
 Ação e aventura
 
 ## 5723767e
-# projetos/a-cavaleira-da-tavola-redonda.html, projetos/quando-as-cortinas-se-fecham.html
+# projetos/a-cavaleira-da-tavola-redonda.html, projetos/ficha-lunar.html, projetos/quando-as-cortinas-se-fecham.html
 ✦ Galeria
 
 ## 5be09d9c
-# projetos/a-cavaleira-da-tavola-redonda.html, projetos/quando-as-cortinas-se-fecham.html, projetos/tsumiki-bot.html
+# projetos/a-cavaleira-da-tavola-redonda.html, projetos/ficha-lunar.html, projetos/quando-as-cortinas-se-fecham.html, projetos/tsumiki-bot.html
 Lançado
 
 ## 5d73d17f
@@ -622,7 +626,7 @@ A jornada de Saber rumo ao trono
 Determinada a provar que é digna do trono, Saber parte em uma jornada perigosa e emocionante para ganhar o respeito dos líderes locais e conquistar o coração do povo. Ela enfrenta inúmeros desafios ao longo do caminho, incluindo batalhas épicas.
 
 ## 72ded581
-# projetos/a-cavaleira-da-tavola-redonda.html, projetos/quando-as-cortinas-se-fecham.html
+# projetos/a-cavaleira-da-tavola-redonda.html, projetos/ficha-lunar.html, projetos/quando-as-cortinas-se-fecham.html
 Ver imagens
 
 ## 83b3d437
@@ -634,7 +638,7 @@ Ver imagens
 Captura de tela 5 de A cavaleira da távola redonda
 
 ## 96dcc168
-# projetos/a-cavaleira-da-tavola-redonda.html, projetos/quando-as-cortinas-se-fecham.html
+# projetos/a-cavaleira-da-tavola-redonda.html, projetos/ficha-lunar.html, projetos/quando-as-cortinas-se-fecham.html
 Galeria
 
 ## 9c8af031
@@ -650,7 +654,7 @@ Captura de tela 4 de A cavaleira da távola redonda
 Jogar agora
 
 ## a21abebb
-# projetos/a-cavaleira-da-tavola-redonda.html, projetos/quando-as-cortinas-se-fecham.html, projetos/tsumiki-bot.html
+# projetos/a-cavaleira-da-tavola-redonda.html, projetos/ficha-lunar.html, projetos/quando-as-cortinas-se-fecham.html, projetos/tsumiki-bot.html
 Outros projetos
 
 ## ac849fe6
@@ -894,7 +898,7 @@ Cenários
 ✦ Rumo à Steam
 
 ## 55373365
-# projetos/as-coisas-que-nao-dizemos.html
+# projetos/as-coisas-que-nao-dizemos.html, projetos/ficha-lunar.html
 Idiomas
 
 ## 59786103
@@ -1220,6 +1224,202 @@ As coisas que não dizemos · Lunar Neko
 ## fe780f11
 # projetos/as-coisas-que-nao-dizemos.html
 ✦ Personagens
+
+## 193b0d87
+# projetos/ficha-lunar.html
+Subir de nível, descansos curtos e longos, espaços de magia, recursos da classe e um modo edição para mudar qualquer número.
+
+## 2147ebbe
+# projetos/ficha-lunar.html
+Antecedente e perícias já marcados
+
+## 2271410a
+# projetos/ficha-lunar.html
+Abra a Ficha Lunar, aperte Próximo algumas vezes e chegue na mesa com o personagem pronto.
+
+## 22b35c3e
+# projetos/ficha-lunar.html
+<b>Onde ficam salvas as minhas fichas?</b> No seu navegador, no seu aparelho. Nada vai para servidor.
+
+## 2ca65022
+# projetos/ficha-lunar.html
+Navegador, celular ou PC
+
+## 2f11b88a
+# projetos/ficha-lunar.html
+Preço
+
+## 2f598414
+# projetos/ficha-lunar.html
+<b>É um produto oficial de D&amp;D?</b> Não. A Ficha Lunar usa as regras abertas do SRD 5.1 (CC-BY-4.0) e não é um produto oficial.
+
+## 2fd1dd3a
+# projetos/ficha-lunar.html
+Crie sua ficha de D&amp;D 5e em minutos, direto no celular. Raça, classe, atributos, perícias, equipamento e magias já vêm pré-escolhidos: é só apertar Próximo e ajustar o que quiser.
+
+## 3b5c67d6
+# projetos/ficha-lunar.html
+<b>Funciona no celular?</b> Sim. Foi feita primeiro para o celular e dá para instalar como app pela opção Adicionar à tela inicial do navegador.
+
+## 3f3c05bf
+# projetos/ficha-lunar.html
+Onde usar
+
+## 4ad61fb3
+# projetos/ficha-lunar.html
+Criar minha ficha
+
+## 4f6c2f44
+# projetos/ficha-lunar.html
+Ficha Lunar
+
+## 51fc1b7f
+# projetos/ficha-lunar.html
+<b>É grátis?</b> Sim. É grátis, sem cadastro e sem anúncios. Quem quiser pode apoiar o projeto.
+
+## 57fb3b8d
+# projetos/ficha-lunar.html
+Sua próxima aventura começa aqui
+
+## 5930694f
+# projetos/ficha-lunar.html
+Regras abertas
+
+## 5ccf5828
+# projetos/ficha-lunar.html
+Ficha Lunar: criador de ficha de D&amp;D 5e grátis da Lunar Neko. Feito para o celular, sem cadastro e sem anúncios: tudo já vem pré-escolhido, é só apertar Próximo.
+
+## 6c37fc35
+# projetos/ficha-lunar.html
+Janelas passo a passo por cima da ficha, com tudo já marcado. Quem tem pressa só aperta Próximo; quem quer detalhes troca o que quiser.
+
+## 6cc6198d
+# projetos/ficha-lunar.html
+Tipo
+
+## 6e45eb36
+# projetos/ficha-lunar.html
+Atributos, perícias, salvaguardas e ataques rolam com um toque, inclusive com vantagem e desvantagem.
+
+## 7231a3bb
+# projetos/ficha-lunar.html
+Perguntas frequentes
+
+## 78d53c2e
+# projetos/ficha-lunar.html
+Baseada no SRD 5.1: 9 raças, 12 classes e mais de 300 magias. Conteúdo de outros livros entra pelos campos livres.
+
+## 78ffda1f
+# projetos/ficha-lunar.html
+Feita primeiro para o celular, com cara de app e visual de fantasia.
+
+## 8214c24e
+# projetos/ficha-lunar.html
+✦ Dúvidas
+
+## 8221c91b
+# projetos/ficha-lunar.html
+Abrir a Ficha Lunar
+
+## 854302eb
+# projetos/ficha-lunar.html
+Uma ficha que cabe na palma da mão
+
+## 99da491f
+# projetos/ficha-lunar.html
+Escolhas da classe no 1º nível
+
+## a3941fa1
+# projetos/ficha-lunar.html
+D&amp;D 5e (SRD 5.1)
+
+## a6324fe6
+# projetos/ficha-lunar.html
+Criador de ficha de RPG
+
+## a79bee68
+# projetos/ficha-lunar.html
+Tudo pré-escolhido
+
+## b100717d
+# projetos/ficha-lunar.html
+Acompanha a campanha
+
+## b7dd6d75
+# projetos/ficha-lunar.html
+Grátis, sem anúncios
+
+## bf763df7
+# projetos/ficha-lunar.html
+Abrir
+
+## c3aec159
+# projetos/ficha-lunar.html
+Regras
+
+## c403f155
+# projetos/ficha-lunar.html
+Foto do personagem, foto de fundo, temas (noite com lua, pergaminho ou neon) e download em PNG, JPG ou GIF para mandar no grupo.
+
+## c6f82c6f
+# projetos/ficha-lunar.html
+Ficha Lunar: ficha de D&amp;D 5e no celular, com fundo de noite estrelada e lua
+
+## c8720b64
+# projetos/ficha-lunar.html
+As fichas ficam salvas no seu navegador. Para levar a outro aparelho, é só baixar em JSON e importar. Dá para instalar como app.
+
+## c9158806
+# projetos/ficha-lunar.html
+D&amp;D 5e
+
+## c9cf7aa4
+# projetos/ficha-lunar.html
+✦ Recursos
+
+## dbb14804
+# projetos/ficha-lunar.html
+Escolha de raça, com a opção já marcada
+
+## e1b14038
+# projetos/ficha-lunar.html
+Sua ficha em imagem
+
+## e3b99fe5
+# projetos/ficha-lunar.html
+Toque para rolar
+
+## e473a286
+# projetos/ficha-lunar.html
+Ficha pronta com PV, CA e atributos em números grandes
+
+## e51b97af
+# projetos/ficha-lunar.html
+Apoiar o projeto
+
+## e98272b4
+# projetos/ficha-lunar.html
+Português, inglês e espanhol
+
+## f4c02607
+# projetos/ficha-lunar.html
+Dúvidas
+
+## f7ad1509
+# projetos/ficha-lunar.html
+Sem cadastro
+
+## f982e893
+# projetos/ficha-lunar.html
+Ficha Lunar · Lunar Neko
+
+## fb7f240f
+# projetos/ficha-lunar.html, projetos/tsumiki-bot.html
+Recursos
+
+## fda575c7
+# projetos/ficha-lunar.html
+Imagens da Ficha Lunar
 
 ## 040370d4
 # projetos/quando-as-cortinas-se-fecham.html
@@ -2500,10 +2700,6 @@ Com o <code>.notificar</code>, a Tsumiki avisa quando sai vídeo no YouTube, liv
 ## fadcf2d5
 # projetos/tsumiki-bot.html
 Adicionar
-
-## fb7f240f
-# projetos/tsumiki-bot.html
-Recursos
 
 ## fc096f91
 # projetos/tsumiki-bot.html

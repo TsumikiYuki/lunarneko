@@ -103,6 +103,22 @@ const PROJETOS = [
     pagina: "projetos/a-cavaleira-da-tavola-redonda.html"
   },
   {
+    nome: "Ficha Lunar",
+    traducoes: {
+      en: { descricao: "A free D&D 5e character sheet maker, built for your phone: everything comes pre-selected, just tap Next. No sign-up, no ads.", tags: ["D&D 5e", "Tabletop RPG", "Web app"] },
+      es: { descricao: "Un creador de fichas de D&D 5e gratis, hecho para el móvil: todo viene preseleccionado, solo toca Siguiente. Sin registro y sin anuncios.", tags: ["D&D 5e", "Rol de mesa", "App web"] },
+      ja: { descricao: "スマホで使える無料のD&D 5eキャラクターシート作成ツール。すべて選択済みなので「次へ」を押すだけ。登録不要・広告なし。（英語・スペイン語・ポルトガル語）", tags: ["D&D 5e", "TRPG", "Webアプリ"] },
+      zh: { descricao: "免费的 D&D 5e 角色卡制作工具，专为手机设计：所有选项都已预选，只需点“下一步”。无需注册，没有广告。（支持葡萄牙语、英语、西班牙语）", tags: ["D&D 5e", "桌面角色扮演", "网页应用"] }
+    },
+    tipo: "software",
+    status: "lancado",
+    descricao: "Criador de ficha de D&D 5e grátis e feito para o celular: tudo já vem pré-escolhido, é só apertar Próximo. Sem cadastro e sem anúncios.",
+    tags: ["D&D 5e", "RPG de mesa", "Web app"],
+    imagem: "assets/projetos/ficha-lunar/capa.jpg",
+    foco: "20% center",
+    pagina: "projetos/ficha-lunar.html"
+  },
+  {
     nome: "Tsumiki Bot",
     traducoes: {
       en: { descricao: "A Discord bot like no other: PvP duels, minigames, shipping, music, anime search and much more to liven up your server. (Bot in Portuguese)", tags: ["Discord bot", "Minigames", "Anime"] },

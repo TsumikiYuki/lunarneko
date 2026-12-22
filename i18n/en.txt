@@ -1899,3 +1899,152 @@ Shows the latency.
 
 ## fdc697a6
 <b><code>.corrida</code>:</b> fixed freezes during matches.
+
+# ---------------------------------------------------------------- projetos/ficha-lunar.html
+## 193b0d87
+Level up, short and long rests, spell slots, class resources and an edit mode to change any number.
+
+## 20252484
+Free D&D 5e (SRD 5.1) character creator and sheet, no sign-up, built for phones.
+
+## 2147ebbe
+Background and skills already checked
+
+## 2271410a
+Open Ficha Lunar, tap Next a few times and show up at the table with your character ready.
+
+## 22b35c3e
+<b>Where are my sheets saved?</b> In your browser, on your device. Nothing goes to a server.
+
+## 2ca65022
+Browser, phone or PC
+
+## 2f11b88a
+Price
+
+## 2f598414
+<b>Is it an official D&amp;D product?</b> No. Ficha Lunar uses the open SRD 5.1 rules (CC-BY-4.0) and is not an official product.
+
+## 2fd1dd3a
+Make your D&amp;D 5e character sheet in minutes, right on your phone. Race, class, ability scores, skills, equipment and spells come pre-selected: just tap Next and tweak whatever you like.
+
+## 3b5c67d6
+<b>Does it work on phones?</b> Yes. It was made for phones first, and you can install it as an app with your browser's Add to Home Screen option.
+
+## 3f3c05bf
+Where to use
+
+## 4ad61fb3
+Create my sheet
+
+## 4f6c2f44
+=
+
+## 51fc1b7f
+<b>Is it free?</b> Yes. It's free, with no sign-up and no ads. Anyone who wants to can support the project.
+
+## 57fb3b8d
+Your next adventure starts here
+
+## 5930694f
+Open rules
+
+## 5ccf5828
+Ficha Lunar: a free D&amp;D 5e character sheet maker by Lunar Neko. Built for phones, no sign-up and no ads: everything comes pre-selected, just tap Next.
+
+## 6c37fc35
+Step-by-step windows on top of the sheet, with everything already picked. In a hurry? Just tap Next. Want details? Change whatever you like.
+
+## 6cc6198d
+Type
+
+## 6e45eb36
+Ability checks, skills, saving throws and attacks roll with a single tap, with advantage and disadvantage too.
+
+## 7231a3bb
+Frequently asked questions
+
+## 78d53c2e
+Based on SRD 5.1: 9 races, 12 classes and more than 300 spells. Content from other books goes in the free-text fields.
+
+## 78ffda1f
+Made for phones first, with an app feel and a fantasy look.
+
+## 8214c24e
+✦ FAQ
+
+## 8221c91b
+Open Ficha Lunar
+
+## 854302eb
+A character sheet that fits in your hand
+
+## 99da491f
+Class choices at 1st level
+
+## a3941fa1
+=
+
+## a6324fe6
+RPG character sheet maker
+
+## a79bee68
+Everything pre-selected
+
+## b100717d
+Keeps up with your campaign
+
+## b7dd6d75
+Free, no ads
+
+## bf763df7
+Open
+
+## c3aec159
+Rules
+
+## c403f155
+Character photo, background photo, themes (moonlit night, parchment or neon) and download as PNG, JPG or GIF to share with your group.
+
+## c6f82c6f
+Ficha Lunar: a D&amp;D 5e character sheet on a phone, with a starry night and moon background
+
+## c8720b64
+Sheets are saved in your browser. To move them to another device, just download them as JSON and import. You can install it as an app.
+
+## c9158806
+=
+
+## c9cf7aa4
+✦ Features
+
+## dbb14804
+Race selection, with an option already picked
+
+## e1b14038
+Your sheet as an image
+
+## e3b99fe5
+Tap to roll
+
+## e473a286
+Finished sheet with HP, AC and ability scores in big numbers
+
+## e51b97af
+Support the project
+
+## e98272b4
+Portuguese, English and Spanish
+
+## f4c02607
+FAQ
+
+## f7ad1509
+No sign-up
+
+## f982e893
+=
+
+## fda575c7
+Ficha Lunar screenshots
+
