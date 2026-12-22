@@ -626,7 +626,7 @@ A jornada de Saber rumo ao trono
 Determinada a provar que é digna do trono, Saber parte em uma jornada perigosa e emocionante para ganhar o respeito dos líderes locais e conquistar o coração do povo. Ela enfrenta inúmeros desafios ao longo do caminho, incluindo batalhas épicas.
 
 ## 72ded581
-# projetos/a-cavaleira-da-tavola-redonda.html, projetos/ficha-lunar.html, projetos/quando-as-cortinas-se-fecham.html
+# projetos/a-cavaleira-da-tavola-redonda.html, projetos/quando-as-cortinas-se-fecham.html
 Ver imagens
 
 ## 83b3d437
@@ -1225,6 +1225,10 @@ As coisas que não dizemos · Lunar Neko
 # projetos/as-coisas-que-nao-dizemos.html
 ✦ Personagens
 
+## 08dce346
+# projetos/ficha-lunar.html
+Ficha Lunar: ficha de D&amp;D 5e no computador e no celular, com fundo de noite estrelada e lua
+
 ## 193b0d87
 # projetos/ficha-lunar.html
 Subir de nível, descansos curtos e longos, espaços de magia, recursos da classe e um modo edição para mudar qualquer número.
@@ -1260,6 +1264,10 @@ Crie sua ficha de D&amp;D 5e em minutos, direto no celular. Raça, classe, atrib
 ## 3b5c67d6
 # projetos/ficha-lunar.html
 <b>Funciona no celular?</b> Sim. Foi feita primeiro para o celular e dá para instalar como app pela opção Adicionar à tela inicial do navegador.
+
+## 3de897cf
+# projetos/ficha-lunar.html
+▶ Ver o trailer
 
 ## 3f3c05bf
 # projetos/ficha-lunar.html
@@ -1325,6 +1333,10 @@ Abrir a Ficha Lunar
 # projetos/ficha-lunar.html
 Uma ficha que cabe na palma da mão
 
+## 976e38d2
+# projetos/ficha-lunar.html
+Trailer da Ficha Lunar
+
 ## 99da491f
 # projetos/ficha-lunar.html
 Escolhas da classe no 1º nível
@@ -1361,10 +1373,6 @@ Regras
 # projetos/ficha-lunar.html
 Foto do personagem, foto de fundo, temas (noite com lua, pergaminho ou neon) e download em PNG, JPG ou GIF para mandar no grupo.
 
-## c6f82c6f
-# projetos/ficha-lunar.html
-Ficha Lunar: ficha de D&amp;D 5e no celular, com fundo de noite estrelada e lua
-
 ## c8720b64
 # projetos/ficha-lunar.html
 As fichas ficam salvas no seu navegador. Para levar a outro aparelho, é só baixar em JSON e importar. Dá para instalar como app.
@@ -1376,6 +1384,14 @@ D&amp;D 5e
 ## c9cf7aa4
 # projetos/ficha-lunar.html
 ✦ Recursos
+
+## cc554067
+# projetos/ficha-lunar.html
+✦ Trailer
+
+## d54a1b87
+# projetos/ficha-lunar.html
+A Ficha Lunar em 25 segundos
 
 ## dbb14804
 # projetos/ficha-lunar.html

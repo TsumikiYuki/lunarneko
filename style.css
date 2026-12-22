@@ -521,6 +521,9 @@ code { font-family: ui-monospace, "Cascadia Code", Consolas, monospace; color: v
 .vn-hero .project-lead { color: var(--text); }
 .trailer { position: relative; aspect-ratio: 16 / 9; border-radius: var(--radius); overflow: hidden; border: 1px solid rgba(255, 179, 225, .3); box-shadow: 0 30px 70px rgba(0, 0, 0, .6), var(--glow); background: #000; max-width: 960px; margin: 0 auto; }
 .trailer iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.trailer video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #000; }
+.trailer-v { display: none; aspect-ratio: 9 / 16; max-width: 380px; }
+@media (max-width: 700px) { .trailer-h { display: none; } .trailer-v { display: block; } }
 
 .cast { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
 .character { border-radius: var(--radius); overflow: hidden; background: var(--card); border: 1px solid var(--card-border); display: flex; flex-direction: column; transition: transform .3s, border-color .3s, box-shadow .3s; }
