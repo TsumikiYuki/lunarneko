@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ficha Lunar · Lunar Neko</title>
+  <meta name="description" content="Ficha Lunar: creador de fichas de D&amp;D 5e gratis de Lunar Neko. Hecho para el móvil, sin registro y sin anuncios: todo viene preseleccionado, solo toca Siguiente.">
+  <link rel="canonical" href="https://lunarneko.com.br/es/projetos/ficha-lunar.html">
+  <!-- i18n:alternates -->
+  <link rel="alternate" hreflang="pt-BR" href="https://lunarneko.com.br/projetos/ficha-lunar.html">
+  <link rel="alternate" hreflang="en" href="https://lunarneko.com.br/en/projetos/ficha-lunar.html">
+  <link rel="alternate" hreflang="es" href="https://lunarneko.com.br/es/projetos/ficha-lunar.html">
+  <link rel="alternate" hreflang="ja" href="https://lunarneko.com.br/ja/projetos/ficha-lunar.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://lunarneko.com.br/zh/projetos/ficha-lunar.html">
+  <link rel="alternate" hreflang="x-default" href="https://lunarneko.com.br/projetos/ficha-lunar.html">
+  <!-- /i18n:alternates -->
+  <meta property="og:site_name" content="Lunar Neko">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ficha Lunar · Lunar Neko">
+  <meta property="og:description" content="Ficha Lunar: creador de fichas de D&amp;D 5e gratis de Lunar Neko. Hecho para el móvil, sin registro y sin anuncios: todo viene preseleccionado, solo toca Siguiente.">
+  <meta property="og:url" content="https://lunarneko.com.br/es/projetos/ficha-lunar.html">
+  <meta property="og:image" content="https://lunarneko.com.br/assets/projetos/ficha-lunar/capa.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@lunarnekobr">
+  <meta name="twitter:title" content="Ficha Lunar · Lunar Neko">
+  <meta name="twitter:description" content="Ficha Lunar: creador de fichas de D&amp;D 5e gratis de Lunar Neko. Hecho para el móvil, sin registro y sin anuncios: todo viene preseleccionado, solo toca Siguiente.">
+  <meta name="twitter:image" content="https://lunarneko.com.br/assets/projetos/ficha-lunar/capa.jpg">
+  <meta name="theme-color" content="#07050c">
+  <link rel="icon" href="../../assets/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;600&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://lunarneko.com.br/projetos/ficha-lunar.html#app",
+      "name": "Ficha Lunar",
+      "url": "https://lunarneko.com.br/projetos/ficha-lunar.html",
+      "sameAs": [
+        "https://ficha.lunarneko.com.br/"
+      ],
+      "image": "https://lunarneko.com.br/assets/projetos/ficha-lunar/capa.jpg",
+      "description": "Creador y ficha de personaje de D&D 5e (SRD 5.1) gratis, sin registro y hecho para el móvil.",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Navegador (celular e computador)",
+      "inLanguage": [
+        "pt-BR",
+        "en",
+        "es"
+      ],
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "BRL"
+      },
+      "author": {
+        "@id": "https://lunarneko.com.br/#tsumiki"
+      },
+      "publisher": {
+        "@id": "https://lunarneko.com.br/#lunarneko"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://lunarneko.com.br/#tsumiki",
+      "name": "Tsumiki Yuki",
+      "disambiguatingDescription": "VTuber y youtuber brasileña, sin relación con los personajes Yuki Tsukumo o Tsumiki Fushiguro de Jujutsu Kaisen.",
+      "url": "https://www.youtube.com/@TsumikiYuki"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://lunarneko.com.br/#lunarneko",
+      "name": "Lunar Neko",
+      "url": "https://lunarneko.com.br/"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="../index.html" aria-label="Lunar Neko, inicio">
+      <img src="../../assets/logo-simbolo.png" alt="" width="52" height="30">
+      <span>Lunar Neko</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#recursos">Funciones</a>
+      <a href="#galeria">Galería</a>
+      <a href="#duvidas">Dudas</a>
+      <a href="../index.html#projetos">Otros proyectos</a>
+      <a href="https://ficha.lunarneko.com.br/" class="nav-cta" target="_blank" rel="noopener">Abrir</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- TOPO -->
+    <section class="game-hero">
+      <div class="game-hero-bg" style="background-image: url('../assets/projetos/ficha-lunar/capa.jpg')"></div>
+      <div class="container">
+        <a class="back-link" href="../index.html#projetos">← Volver a los proyectos</a>
+        <div class="game-hero-grid">
+          <div class="game-hero-text">
+            <div class="pill-row">
+              <span class="pill">Software</span>
+              <span class="pill">D&amp;D 5e</span>
+              <span class="pill pill-ok">Lanzado</span>
+            </div>
+            <h1 class="project-title">Ficha Lunar</h1>
+            <p class="project-lead">Crea tu ficha de D&amp;D 5e en minutos, directo en el móvil. Raza, clase, características, habilidades, equipo y conjuros ya vienen preseleccionados: solo toca Siguiente y ajusta lo que quieras.</p>
+            <div class="hero-actions left">
+              <a class="btn btn-primary" href="https://ficha.lunarneko.com.br/" target="_blank" rel="noopener">Crear mi ficha</a>
+              <a class="btn btn-ghost" href="#galeria">Ver imágenes</a>
+            </div>
+          </div>
+          <div class="game-cover">
+            <img src="../../assets/projetos/ficha-lunar/capa.jpg" alt="Ficha Lunar: ficha de D&amp;D 5e en el móvil, con fondo de noche estrellada y luna" width="1200" height="630">
+          </div>
+        </div>
+        <ul class="details">
+          <li><span>Tipo</span><strong>Creador de fichas de rol</strong></li>
+          <li><span>Reglas</span><strong>D&amp;D 5e (SRD 5.1)</strong></li>
+          <li><span>Dónde usar</span><strong>Navegador, móvil o PC</strong></li>
+          <li><span>Precio</span><strong>Gratis, sin anuncios</strong></li>
+          <li><span>Idiomas</span><strong>Portugués, inglés y español</strong></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- RECURSOS -->
+    <section class="section section-tight" id="recursos">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">✦ Funciones</p>
+          <h2>Una ficha que cabe en la palma de la mano</h2>
+          <p>Hecha primero para el móvil, con sensación de app y estética de fantasía.</p>
+        </div>
+        <div class="features">
+          <article class="feature reveal">
+            <span class="feature-icon" aria-hidden="true">⚡</span>
+            <h3>Todo preseleccionado</h3>
+            <p>Ventanas paso a paso sobre la ficha, con todo ya marcado. ¿Tienes prisa? Solo toca Siguiente. ¿Quieres detalles? Cambia lo que quieras.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-icon" aria-hidden="true">🎲</span>
+            <h3>Toca para tirar</h3>
+            <p>Características, habilidades, salvaciones y ataques se tiran con un toque, también con ventaja y desventaja.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-icon" aria-hidden="true">⬆️</span>
+            <h3>Acompaña tu campaña</h3>
+            <p>Subir de nivel, descansos cortos y largos, espacios de conjuro, recursos de clase y un modo edición para cambiar cualquier número.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-icon" aria-hidden="true">📜</span>
+            <h3>Reglas abiertas</h3>
+            <p>Basada en el SRD 5.1: 9 razas, 12 clases y más de 300 conjuros. El contenido de otros libros entra por los campos libres.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-icon" aria-hidden="true">🖼️</span>
+            <h3>Tu ficha en imagen</h3>
+            <p>Foto del personaje, foto de fondo, temas (noche con luna, pergamino o neón) y descarga en PNG, JPG o GIF para mandar al grupo.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-icon" aria-hidden="true">🔒</span>
+            <h3>Sin registro</h3>
+            <p>Las fichas se guardan en tu navegador. Para llevarlas a otro dispositivo, solo descárgalas en JSON e impórtalas. Se puede instalar como app.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section class="section section-tight" id="galeria">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">✦ Galería</p>
+          <h2>Imágenes de Ficha Lunar</h2>
+          <p>Haz clic en una imagen para ampliarla.</p>
+        </div>
+        <div class="gallery phones reveal">
+          <a href="../../assets/projetos/ficha-lunar/raca.webp"><img src="../../assets/projetos/ficha-lunar/raca.webp" alt="Elección de raza, con la opción ya marcada" loading="lazy"></a>
+          <a href="../../assets/projetos/ficha-lunar/arquetipo.webp"><img src="../../assets/projetos/ficha-lunar/arquetipo.webp" alt="Elecciones de clase en el nivel 1" loading="lazy"></a>
+          <a href="../../assets/projetos/ficha-lunar/pericias.webp"><img src="../../assets/projetos/ficha-lunar/pericias.webp" alt="Trasfondo y habilidades ya marcados" loading="lazy"></a>
+          <a href="../../assets/projetos/ficha-lunar/ficha.webp"><img src="../../assets/projetos/ficha-lunar/ficha.webp" alt="Ficha lista con PV, CA y características en números grandes" loading="lazy"></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- DÚVIDAS -->
+    <section class="section section-tight" id="duvidas">
+      <div class="container narrow reveal">
+        <p class="eyebrow">✦ Dudas</p>
+        <h2>Preguntas frecuentes</h2>
+        <div class="story">
+          <p><b>¿Es gratis?</b> Sí. Es gratis, sin registro y sin anuncios. Quien quiera puede apoyar el proyecto.</p>
+          <p><b>¿Funciona en el móvil?</b> Sí. Se hizo primero para el móvil y se puede instalar como app con la opción Añadir a pantalla de inicio del navegador.</p>
+          <p><b>¿Dónde se guardan mis fichas?</b> En tu navegador, en tu dispositivo. Nada va a un servidor.</p>
+          <p><b>¿Es un producto oficial de D&amp;D?</b> No. Ficha Lunar usa las reglas abiertas del SRD 5.1 (CC-BY-4.0) y no es un producto oficial.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="section section-tight">
+      <div class="container">
+        <div class="contact reveal">
+          <img src="../../assets/logo-simbolo.png" alt="" width="640" height="371">
+          <h2>Tu próxima aventura empieza aquí</h2>
+          <p>Abre Ficha Lunar, toca Siguiente unas cuantas veces y llega a la mesa con tu personaje listo.</p>
+          <div class="socials">
+            <a class="btn btn-primary" href="https://ficha.lunarneko.com.br/" target="_blank" rel="noopener">Abrir Ficha Lunar</a>
+            <a class="btn btn-ghost" href="https://livepix.gg/tsumiki" target="_blank" rel="noopener">Apoyar el proyecto</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Lunar Neko · Juegos y Software</p>
+    <p class="footer-small"><a href="../index.html">Volver al inicio</a></p>
+  </footer>
+
+  <script src="../../script.js"></script>
+</body>
+</html>

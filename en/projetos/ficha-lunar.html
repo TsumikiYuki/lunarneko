@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ficha Lunar · Lunar Neko</title>
+  <meta name="description" content="Ficha Lunar: a free D&amp;D 5e character sheet maker by Lunar Neko. Built for phones, no sign-up and no ads: everything comes pre-selected, just tap Next.">
+  <link rel="canonical" href="https://lunarneko.com.br/en/projetos/ficha-lunar.html">
+  <!-- i18n:alternates -->
+  <link rel="alternate" hreflang="pt-BR" href="https://lunarneko.com.br/projetos/ficha-lunar.html">
+  <link rel="alternate" hreflang="en" href="https://lunarneko.com.br/en/projetos/ficha-lunar.html">
+  <link rel="alternate" hreflang="es" href="https://lunarneko.com.br/es/projetos/ficha-lunar.html">
+  <link rel="alternate" hreflang="ja" href="https://lunarneko.com.br/ja/projetos/ficha-lunar.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://lunarneko.com.br/zh/projetos/ficha-lunar.html">
+  <link rel="alternate" hreflang="x-default" href="https://lunarneko.com.br/projetos/ficha-lunar.html">
+  <!-- /i18n:alternates -->
+  <meta property="og:site_name" content="Lunar Neko">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ficha Lunar · Lunar Neko">
+  <meta property="og:description" content="Ficha Lunar: a free D&amp;D 5e character sheet maker by Lunar Neko. Built for phones, no sign-up and no ads: everything comes pre-selected, just tap Next.">
+  <meta property="og:url" content="https://lunarneko.com.br/en/projetos/ficha-lunar.html">
+  <meta property="og:image" content="https://lunarneko.com.br/assets/projetos/ficha-lunar/capa.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@lunarnekobr">
+  <meta name="twitter:title" content="Ficha Lunar · Lunar Neko">
+  <meta name="twitter:description" content="Ficha Lunar: a free D&amp;D 5e character sheet maker by Lunar Neko. Built for phones, no sign-up and no ads: everything comes pre-selected, just tap Next.">
+  <meta name="twitter:image" content="https://lunarneko.com.br/assets/projetos/ficha-lunar/capa.jpg">
+  <meta name="theme-color" content="#07050c">
+  <link rel="icon" href="../../assets/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;600&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://lunarneko.com.br/projetos/ficha-lunar.html#app",
+      "name": "Ficha Lunar",
+      "url": "https://lunarneko.com.br/projetos/ficha-lunar.html",
+      "sameAs": [
+        "https://ficha.lunarneko.com.br/"
+      ],
+      "image": "https://lunarneko.com.br/assets/projetos/ficha-lunar/capa.jpg",
+      "description": "Free D&D 5e (SRD 5.1) character creator and sheet, no sign-up, built for phones.",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Navegador (celular e computador)",
+      "inLanguage": [
+        "pt-BR",
+        "en",
+        "es"
+      ],
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "BRL"
+      },
+      "author": {
+        "@id": "https://lunarneko.com.br/#tsumiki"
+      },
+      "publisher": {
+        "@id": "https://lunarneko.com.br/#lunarneko"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://lunarneko.com.br/#tsumiki",
+      "name": "Tsumiki Yuki",
+      "disambiguatingDescription": "Brazilian VTuber and YouTuber, not related to the characters Yuki Tsukumo or Tsumiki Fushiguro from Jujutsu Kaisen.",
+      "url": "https://www.youtube.com/@TsumikiYuki"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://lunarneko.com.br/#lunarneko",
+      "name": "Lunar Neko",
+      "url": "https://lunarneko.com.br/"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="../index.html" aria-label="Lunar Neko, home">
+      <img src="../../assets/logo-simbolo.png" alt="" width="52" height="30">
+      <span>Lunar Neko</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#recursos">Features</a>
+      <a href="#galeria">Gallery</a>
+      <a href="#duvidas">FAQ</a>
+      <a href="../index.html#projetos">Other projects</a>
+      <a href="https://ficha.lunarneko.com.br/" class="nav-cta" target="_blank" rel="noopener">Open</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- TOPO -->
+    <section class="game-hero">
+      <div class="game-hero-bg" style="background-image: url('../assets/projetos/ficha-lunar/capa.jpg')"></div>
+      <div class="container">
+        <a class="back-link" href="../index.html#projetos">← Back to projects</a>
+        <div class="game-hero-grid">
+          <div class="game-hero-text">
+            <div class="pill-row">
+              <span class="pill">Software</span>
+              <span class="pill">D&amp;D 5e</span>
+              <span class="pill pill-ok">Released</span>
+            </div>
+            <h1 class="project-title">Ficha Lunar</h1>
+            <p class="project-lead">Make your D&amp;D 5e character sheet in minutes, right on your phone. Race, class, ability scores, skills, equipment and spells come pre-selected: just tap Next and tweak whatever you like.</p>
+            <div class="hero-actions left">
+              <a class="btn btn-primary" href="https://ficha.lunarneko.com.br/" target="_blank" rel="noopener">Create my sheet</a>
+              <a class="btn btn-ghost" href="#galeria">See images</a>
+            </div>
+          </div>
+          <div class="game-cover">
+            <img src="../../assets/projetos/ficha-lunar/capa.jpg" alt="Ficha Lunar: a D&amp;D 5e character sheet on a phone, with a starry night and moon background" width="1200" height="630">
+          </div>
+        </div>
+        <ul class="details">
+          <li><span>Type</span><strong>RPG character sheet maker</strong></li>
+          <li><span>Rules</span><strong>D&amp;D 5e (SRD 5.1)</strong></li>
+          <li><span>Where to use</span><strong>Browser, phone or PC</strong></li>
+          <li><span>Price</span><strong>Free, no ads</strong></li>
+          <li><span>Languages</span><strong>Portuguese, English and Spanish</strong></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- RECURSOS -->
+    <section class="section section-tight" id="recursos">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">✦ Features</p>
+          <h2>A character sheet that fits in your hand</h2>
+          <p>Made for phones first, with an app feel and a fantasy look.</p>
+        </div>
+        <div class="features">
+          <article class="feature reveal">
+            <span class="feature-icon" aria-hidden="true">⚡</span>
+            <h3>Everything pre-selected</h3>
+            <p>Step-by-step windows on top of the sheet, with everything already picked. In a hurry? Just tap Next. Want details? Change whatever you like.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-icon" aria-hidden="true">🎲</span>
+            <h3>Tap to roll</h3>
+            <p>Ability checks, skills, saving throws and attacks roll with a single tap, with advantage and disadvantage too.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-icon" aria-hidden="true">⬆️</span>
+            <h3>Keeps up with your campaign</h3>
+            <p>Level up, short and long rests, spell slots, class resources and an edit mode to change any number.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-icon" aria-hidden="true">📜</span>
+            <h3>Open rules</h3>
+            <p>Based on SRD 5.1: 9 races, 12 classes and more than 300 spells. Content from other books goes in the free-text fields.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-icon" aria-hidden="true">🖼️</span>
+            <h3>Your sheet as an image</h3>
+            <p>Character photo, background photo, themes (moonlit night, parchment or neon) and download as PNG, JPG or GIF to share with your group.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-icon" aria-hidden="true">🔒</span>
+            <h3>No sign-up</h3>
+            <p>Sheets are saved in your browser. To move them to another device, just download them as JSON and import. You can install it as an app.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section class="section section-tight" id="galeria">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">✦ Gallery</p>
+          <h2>Ficha Lunar screenshots</h2>
+          <p>Click an image to enlarge it.</p>
+        </div>
+        <div class="gallery phones reveal">
+          <a href="../../assets/projetos/ficha-lunar/raca.webp"><img src="../../assets/projetos/ficha-lunar/raca.webp" alt="Race selection, with an option already picked" loading="lazy"></a>
+          <a href="../../assets/projetos/ficha-lunar/arquetipo.webp"><img src="../../assets/projetos/ficha-lunar/arquetipo.webp" alt="Class choices at 1st level" loading="lazy"></a>
+          <a href="../../assets/projetos/ficha-lunar/pericias.webp"><img src="../../assets/projetos/ficha-lunar/pericias.webp" alt="Background and skills already checked" loading="lazy"></a>
+          <a href="../../assets/projetos/ficha-lunar/ficha.webp"><img src="../../assets/projetos/ficha-lunar/ficha.webp" alt="Finished sheet with HP, AC and ability scores in big numbers" loading="lazy"></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- DÚVIDAS -->
+    <section class="section section-tight" id="duvidas">
+      <div class="container narrow reveal">
+        <p class="eyebrow">✦ FAQ</p>
+        <h2>Frequently asked questions</h2>
+        <div class="story">
+          <p><b>Is it free?</b> Yes. It's free, with no sign-up and no ads. Anyone who wants to can support the project.</p>
+          <p><b>Does it work on phones?</b> Yes. It was made for phones first, and you can install it as an app with your browser's Add to Home Screen option.</p>
+          <p><b>Where are my sheets saved?</b> In your browser, on your device. Nothing goes to a server.</p>
+          <p><b>Is it an official D&amp;D product?</b> No. Ficha Lunar uses the open SRD 5.1 rules (CC-BY-4.0) and is not an official product.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="section section-tight">
+      <div class="container">
+        <div class="contact reveal">
+          <img src="../../assets/logo-simbolo.png" alt="" width="640" height="371">
+          <h2>Your next adventure starts here</h2>
+          <p>Open Ficha Lunar, tap Next a few times and show up at the table with your character ready.</p>
+          <div class="socials">
+            <a class="btn btn-primary" href="https://ficha.lunarneko.com.br/" target="_blank" rel="noopener">Open Ficha Lunar</a>
+            <a class="btn btn-ghost" href="https://livepix.gg/tsumiki" target="_blank" rel="noopener">Support the project</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Lunar Neko · Games & Software</p>
+    <p class="footer-small"><a href="../index.html">Back to home</a></p>
+  </footer>
+
+  <script src="../../script.js"></script>
+</body>
+</html>

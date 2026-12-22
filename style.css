@@ -538,6 +538,8 @@ code { font-family: ui-monospace, "Cascadia Code", Consolas, monospace; color: v
 
 .gallery figure { margin: 0; }
 .gallery.places a { aspect-ratio: 4 / 3; }
+.gallery.phones { grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); }
+.gallery.phones a { aspect-ratio: 1 / 2; }
 .place-caption { position: absolute; left: 0; right: 0; bottom: 0; padding: 26px 14px 10px; font-size: 13px; font-weight: 600; background: linear-gradient(transparent, rgba(0, 0, 0, .8)); color: #fff; }
 .vn-features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 .content-note { max-width: 760px; margin: 0 auto; padding: 18px 22px; border-radius: 14px; border: 1px solid var(--card-border); border-left: 3px solid var(--lilac); background: rgba(217, 160, 255, .06); color: var(--muted); font-size: 15px; }

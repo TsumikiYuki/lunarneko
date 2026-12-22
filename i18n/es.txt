@@ -1899,3 +1899,152 @@ Muestra la latencia.
 
 ## fdc697a6
 <b><code>.corrida</code>:</b> corrección de los bloqueos durante las partidas.
+
+# ---------------------------------------------------------------- projetos/ficha-lunar.html
+## 193b0d87
+Subir de nivel, descansos cortos y largos, espacios de conjuro, recursos de clase y un modo edición para cambiar cualquier número.
+
+## 20252484
+Creador y ficha de personaje de D&D 5e (SRD 5.1) gratis, sin registro y hecho para el móvil.
+
+## 2147ebbe
+Trasfondo y habilidades ya marcados
+
+## 2271410a
+Abre Ficha Lunar, toca Siguiente unas cuantas veces y llega a la mesa con tu personaje listo.
+
+## 22b35c3e
+<b>¿Dónde se guardan mis fichas?</b> En tu navegador, en tu dispositivo. Nada va a un servidor.
+
+## 2ca65022
+Navegador, móvil o PC
+
+## 2f11b88a
+Precio
+
+## 2f598414
+<b>¿Es un producto oficial de D&amp;D?</b> No. Ficha Lunar usa las reglas abiertas del SRD 5.1 (CC-BY-4.0) y no es un producto oficial.
+
+## 2fd1dd3a
+Crea tu ficha de D&amp;D 5e en minutos, directo en el móvil. Raza, clase, características, habilidades, equipo y conjuros ya vienen preseleccionados: solo toca Siguiente y ajusta lo que quieras.
+
+## 3b5c67d6
+<b>¿Funciona en el móvil?</b> Sí. Se hizo primero para el móvil y se puede instalar como app con la opción Añadir a pantalla de inicio del navegador.
+
+## 3f3c05bf
+Dónde usar
+
+## 4ad61fb3
+Crear mi ficha
+
+## 4f6c2f44
+=
+
+## 51fc1b7f
+<b>¿Es gratis?</b> Sí. Es gratis, sin registro y sin anuncios. Quien quiera puede apoyar el proyecto.
+
+## 57fb3b8d
+Tu próxima aventura empieza aquí
+
+## 5930694f
+Reglas abiertas
+
+## 5ccf5828
+Ficha Lunar: creador de fichas de D&amp;D 5e gratis de Lunar Neko. Hecho para el móvil, sin registro y sin anuncios: todo viene preseleccionado, solo toca Siguiente.
+
+## 6c37fc35
+Ventanas paso a paso sobre la ficha, con todo ya marcado. ¿Tienes prisa? Solo toca Siguiente. ¿Quieres detalles? Cambia lo que quieras.
+
+## 6cc6198d
+Tipo
+
+## 6e45eb36
+Características, habilidades, salvaciones y ataques se tiran con un toque, también con ventaja y desventaja.
+
+## 7231a3bb
+Preguntas frecuentes
+
+## 78d53c2e
+Basada en el SRD 5.1: 9 razas, 12 clases y más de 300 conjuros. El contenido de otros libros entra por los campos libres.
+
+## 78ffda1f
+Hecha primero para el móvil, con sensación de app y estética de fantasía.
+
+## 8214c24e
+✦ Dudas
+
+## 8221c91b
+Abrir Ficha Lunar
+
+## 854302eb
+Una ficha que cabe en la palma de la mano
+
+## 99da491f
+Elecciones de clase en el nivel 1
+
+## a3941fa1
+=
+
+## a6324fe6
+Creador de fichas de rol
+
+## a79bee68
+Todo preseleccionado
+
+## b100717d
+Acompaña tu campaña
+
+## b7dd6d75
+Gratis, sin anuncios
+
+## bf763df7
+Abrir
+
+## c3aec159
+Reglas
+
+## c403f155
+Foto del personaje, foto de fondo, temas (noche con luna, pergamino o neón) y descarga en PNG, JPG o GIF para mandar al grupo.
+
+## c6f82c6f
+Ficha Lunar: ficha de D&amp;D 5e en el móvil, con fondo de noche estrellada y luna
+
+## c8720b64
+Las fichas se guardan en tu navegador. Para llevarlas a otro dispositivo, solo descárgalas en JSON e impórtalas. Se puede instalar como app.
+
+## c9158806
+=
+
+## c9cf7aa4
+✦ Funciones
+
+## dbb14804
+Elección de raza, con la opción ya marcada
+
+## e1b14038
+Tu ficha en imagen
+
+## e3b99fe5
+Toca para tirar
+
+## e473a286
+Ficha lista con PV, CA y características en números grandes
+
+## e51b97af
+Apoyar el proyecto
+
+## e98272b4
+Portugués, inglés y español
+
+## f4c02607
+Dudas
+
+## f7ad1509
+Sin registro
+
+## f982e893
+=
+
+## fda575c7
+Imágenes de Ficha Lunar
+

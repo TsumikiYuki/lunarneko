@@ -55,6 +55,7 @@ PAGES = [
     "projetos/as-coisas-que-nao-dizemos.html",
     "projetos/quando-as-cortinas-se-fecham.html",
     "projetos/a-cavaleira-da-tavola-redonda.html",
+    "projetos/ficha-lunar.html",
     "projetos/tsumiki-bot.html",
     "projetos/tsumiki-bot-privacidade.html",
     "projetos/tsumiki-bot-termos.html",
