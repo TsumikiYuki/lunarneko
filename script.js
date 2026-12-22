@@ -114,8 +114,8 @@ const PROJETOS = [
     status: "lancado",
     descricao: "Criador de ficha de D&D 5e grátis e feito para o celular: tudo já vem pré-escolhido, é só apertar Próximo. Sem cadastro e sem anúncios.",
     tags: ["D&D 5e", "RPG de mesa", "Web app"],
-    imagem: "assets/projetos/ficha-lunar/capa.jpg",
-    foco: "20% center",
+    imagem: "assets/projetos/ficha-lunar/divulgacao.jpg",
+    foco: "left center",
     pagina: "projetos/ficha-lunar.html"
   },
   {
