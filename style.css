@@ -204,7 +204,7 @@ h3 { font-family: var(--font-serif); font-weight: 600; font-size: 22px; letter-s
   backdrop-filter: blur(6px);
 }
 .status { position: absolute; top: 14px; right: 14px; padding: 4px 12px; border-radius: 999px; font-size: 12px; font-weight: 600; }
-.status.dev { background: rgba(217, 160, 255, .18); color: var(--lilac); }
+.status.dev { background: rgba(26, 10, 38, .85); color: #e6c4ff; border: 1px solid rgba(217, 160, 255, .45); }
 .status.breve { background: rgba(255, 143, 208, .16); color: var(--pink-soft); }
 .status.lancado { background: rgba(10, 30, 22, .8); color: #9ff0c9; border: 1px solid rgba(120, 230, 180, .3); }
 .status { backdrop-filter: blur(6px); }
